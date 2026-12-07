@@ -88,7 +88,7 @@ M = [
  ],
  'valg': [
   ('Akutt bosituasjon der de bor nå', 'Står du i fare for å miste boligen der du bor nå, er det kommunen og Nav-kontoret der du bor, som kan hjelpe deg.'),
-  ('Spør også om startlån', 'For startlån har Lørenskog kommune som hovedregel krav om at du har bodd i kommunen i minst ett år. Les mer på kommunens side om [startlån](%s).' % L['startlan_k']),
+  ('Spør også om startlån', 'For startlån har Lørenskog kommune som hovedregel krav om at du har bodd i kommunen i minst ett år. Les gjerne mer på kommunens side om [startlån](%s).' % L['startlan_k']),
  ],
  'pass': 'Skriv ikke «selvsagt» og ikke at kommunen prioriterer «våre egne innbyggere». Botidskravet står i retningslinjene, og det er nok å vise til dem. Skriv «du», ikke «man».',
  'kilde': 'Retningslinjer for tildeling punkt 2 og 2.7; BOL 2.1.1; boligsosial lov § 3 (kommunen der personen oppholder seg).'},
@@ -120,7 +120,7 @@ M = [
 {'id': 'kb-fornye', 'g': 'kb', 'tittel': 'Fornye leiekontrakt', 'sok': 'fornye ny kontrakt utløp forlenge',
  'tekst': [
   'Ønsker du å bo videre etter at leiekontrakten går ut, må du søke om ny kontrakt. Gjør det i god tid, gjerne fire til seks måneder før kontrakten utløper.',
-  'Du bruker vanlig [søknad om kommunal bolig i KOBO](%s) og krysser av for ny kontrakt. Les mer på [kommunens side om leiekontrakt](%s).' % (L['kobo'], L['kontrakt']),
+  'Du bruker vanlig [søknad om kommunal bolig i KOBO](%s) og krysser av for ny kontrakt. Les gjerne mer på [kommunens side om leiekontrakt](%s).' % (L['kobo'], L['kontrakt']),
  ],
  'valg': [
   ('Har fått varsel om utflytting', 'Har du fått varsel om utflytting fordi kontrakten ikke er fornyet, må du søke på nytt så raskt som mulig. Er ny kontrakt klar, må du signere den.'),
@@ -150,11 +150,11 @@ M = [
 # ---------------- HJELP OG AKUTT ----------------
 {'id': 'hj-akutt', 'g': 'hjelp', 'tittel': 'Står uten sted å bo', 'sok': 'akutt uten bolig natt overnatting midlertidig hjemløs',
  'tekst': [
-  'Har du ikke et sted å sove i natt, må du kontakte Nav Lørenskog med en gang. Nav har ansvaret for midlertidig overnatting. Les mer på [Har du ikke et sted å bo? (Nav)](%s) og [kontaktsiden til Nav Lørenskog](%s).' % (L['nav_ikkebolig'], L['nav_lor']),
+  'Har du ikke et sted å sove i natt, må du kontakte Nav Lørenskog med en gang. Nav har ansvaret for midlertidig overnatting. Les gjerne mer på [Har du ikke et sted å bo? (Nav)](%s) og [kontaktsiden til Nav Lørenskog](%s).' % (L['nav_ikkebolig'], L['nav_lor']),
  ],
  'valg': [
   ('Barn i husstanden', 'Si fra til Nav at du har barn med deg.'),
-  ('Videre hjelp til bolig', 'Når den akutte situasjonen er løst, kan du få hjelp til å finne en mer varig løsning. Kommunen kan gi råd og bistand til å skaffe bolig. Les mer på [kommunens side om hjelp til vanskeligstilte på boligmarkedet](%s).' % L['vanskelig']),
+  ('Videre hjelp til bolig', 'Når den akutte situasjonen er løst, kan du få hjelp til å finne en mer varig løsning. Kommunen kan gi råd og bistand til å skaffe bolig. Les gjerne mer på [kommunens side om hjelp til vanskeligstilte på boligmarkedet](%s).' % L['vanskelig']),
  ],
  'pass': 'Ring personen hvis det er mulig. E-post alene er ikke nok når noen står uten sted å sove. Henvis til Nav samme dag og journalfør henvendelsen i KOBO. Hva innbyggere skal gjøre utenom Navs åpningstid, er ikke avklart (BOL 2.1.5).',
  'kilde': 'Kommunens nettside «Midlertidig botilbud»; BOL 2.1.5; sosialtjenesteloven § 27.'},
@@ -162,7 +162,7 @@ M = [
 {'id': 'hj-miste', 'g': 'hjelp', 'tittel': 'Står i fare for å miste boligen', 'sok': 'utkastelse oppsigelse privat utleier miste bolig fravikelse',
  'tekst': [
   'Står du i fare for å miste boligen, bør du kontakte Nav Lørenskog så tidlig som mulig. Nav kan gi råd om økonomi og vurdere om du har rett til økonomisk hjelp. Se [sosiale tjenester hos Nav](%s).' % L['nav_sos'],
-  'Kommunen kan også gi råd og bistand til å beholde boligen eller finne en ny. Les mer på [kommunens side om hjelp til vanskeligstilte på boligmarkedet](%s).' % L['vanskelig'],
+  'Kommunen kan også gi råd og bistand til å beholde boligen eller finne en ny. Les gjerne mer på [kommunens side om hjelp til vanskeligstilte på boligmarkedet](%s).' % L['vanskelig'],
  ],
  'valg': [
   ('Leietaker i kommunal bolig med restanse', 'Gjelder det ubetalt husleie til kommunen, ta kontakt med Nav så raskt som mulig. Har du spørsmål om hva du skylder, kan du ringe oss på %s.' % TLF),
@@ -187,7 +187,7 @@ M = [
  'tekst': [
   'Startlån kan hjelpe deg som har langvarige problemer med å få lån i vanlig bank til å kjøpe egen bolig. Lånet kommer fra Husbanken, men det er kommunen som behandler søknaden.',
   'Vi ser på om du er i målgruppen, om du har spart det du har hatt mulighet til, og om du kan betjene lånet over tid og fortsatt ha nok å leve av. Hver søknad vurderes individuelt, og vi kan ikke gi en forhåndsvurdering på e-post.',
-  'Du søker digitalt hos Husbanken, og søknaden går automatisk til Lørenskog kommune: [Søk startlån (Husbanken)](%s). I [lånevelgeren til Husbanken](%s) kan du sjekke om startlån kan passe for deg. Les mer på kommunens side om [startlån](%s).' % (L['hb_sl'], L['hb_lanevelger'], L['startlan_k']),
+  'Du søker digitalt hos Husbanken, og søknaden går automatisk til Lørenskog kommune: [Søk startlån (Husbanken)](%s). I [lånevelgeren til Husbanken](%s) kan du sjekke om startlån kan passe for deg. Les gjerne mer på kommunens side om [startlån](%s).' % (L['hb_sl'], L['hb_lanevelger'], L['startlan_k']),
  ],
  'valg': SL_VILKAR + [
   ('Tilskudd', 'I noen saker kan startlån kombineres med tilskudd. Det vurderer vi når vi behandler søknaden, så du trenger ikke søke om det særskilt.'),
@@ -213,7 +213,7 @@ M = [
   'Takk for at du forteller om situasjonen. Det er ingen regel om at man ikke kan få startlån fordi man har hatt startlån før, eller fordi man eier bolig i dag. Startlån kan også gis når boligen ikke lenger passer for husstanden, for eksempel når familien har blitt større.',
   'Vilkårene er de samme som første gang: du må ha langvarige problemer med å få lån i vanlig bank, ha brukt mulighetene du har til å spare, og kunne betjene lånet over tid og fortsatt ha nok å leve av. Vi kan ikke vurdere dette på forhånd på e-post.',
   'Ved bytte av bolig må boligen du eier i dag, være solgt først. Når salget er gjennomført og dagens lån er innfridd, vet du hvor mye egenkapital du har. Det er først da vi kan vurdere om du har behov for startlån, og hvor mye. Startlånet beregnes ut fra hva som er en nøktern og egnet bolig for husstanden.',
-  'Når boligen er solgt, søker du digitalt hos Husbanken: [Søk startlån (Husbanken)](%s). Legg ved oppgjøret fra salget, slik at vi ser hvor mye egenkapital du har. Les mer på kommunens side om [startlån](%s).' % (L['hb_sl'], L['startlan_k']),
+  'Når boligen er solgt, søker du digitalt hos Husbanken: [Søk startlån (Husbanken)](%s). Legg ved oppgjøret fra salget, slik at vi ser hvor mye egenkapital du har. Les gjerne mer på kommunens side om [startlån](%s).' % (L['hb_sl'], L['startlan_k']),
  ],
  'valg': [
   ('Kontakt banken først', 'Med egenkapitalen fra salget kan det hende du får lån i vanlig bank. Vi anbefaler at du tar kontakt med banken først. Får du avslag eller et lån som ikke er stort nok til en nøktern og egnet bolig, legger du ved svaret fra banken når du søker startlån.'),
@@ -292,7 +292,7 @@ M = [
 
 {'id': 'bs-klage', 'g': 'bs', 'tittel': 'Klage på vedtak om bostøtte', 'sok': 'bostøtte klage vedtak',
  'tekst': [
-  'Du kan klage innen tre uker fra du fikk vedtaket. Klagen må være skriftlig og underskrevet, og du må skrive hvilken måned (termin) klagen gjelder. Les mer på [husbanken.no om klage](%s).' % L['hb_klage'],
+  'Du kan klage innen tre uker fra du fikk vedtaket. Klagen må være skriftlig og underskrevet, og du må skrive hvilken måned (termin) klagen gjelder. Les gjerne mer på [husbanken.no om klage](%s).' % L['hb_klage'],
   'Kommunen forbereder klagen og sender den til Husbanken, som avgjør den.',
  ],
  'valg': [
@@ -324,7 +324,7 @@ M = [
   'Meld også fra til innboforsikringen din. Ikke bruk insektmiddel selv, og ikke sett møbler eller andre ting ut i trapp eller fellesrom. Det kan spre problemet til naboene.',
  ],
  'valg': [
-  ('Veggedyr: mer informasjon', 'Les mer om veggedyr hos [Folkehelseinstituttet](%s).' % L['fhi_veggedyr']),
+  ('Veggedyr: mer informasjon', 'Les gjerne mer om veggedyr hos [Folkehelseinstituttet](%s).' % L['fhi_veggedyr']),
  ],
  'pass': 'Se BOL 2.3.4 Veggedyr og kjerneheftet kapittel 6 og 7.',
  'kilde': 'BOL 2.3.4; BOL 3.1.1; kommunens side «Praktisk hjelp med kommunal bolig».'},
@@ -348,7 +348,7 @@ M = [
   ('Finner ikke fakturaen', 'Finner du ikke fakturaen på Min side, kan du svare på denne e-posten med kundenummeret ditt, så hjelper vi deg.'),
   ('Vil utsette eller dele betalingen', 'Det er ikke mulig å endre forfallsdato eller utsette betalingen. Har du ikke penger til husleien, ta kontakt med Nav Lørenskog så tidlig som mulig.'),
   ('Trekk i trygd', 'Du kan få husleien trukket fra trygden din. Gi oss beskjed, så sender vi deg skjema for trekk.'),
-  ('Mer om husleie', 'Les mer på [kommunens side om husleie](%s).' % L['husleie']),
+  ('Mer om husleie', 'Les gjerne mer på [kommunens side om husleie](%s).' % L['husleie']),
  ],
  'pass': 'Betalingsstatus sjekkes i Xledger (BOL 3.2.2). Saker som er sendt til inkasso, vises ikke der; da sendes spørsmålet på e-post til fakturering@lorenskog.kommune.no.',
  'kilde': 'Kommunens side «Husleie»; BOL 3.1.1; BOL 3.2.2.'},
@@ -363,7 +363,7 @@ M = [
   ('Mener fakturaen er betalt', 'Send e-post til fakturering@lorenskog.kommune.no med «betalt» og kundenummeret ditt i emnefeltet. Skriv beløpet, datoen du betalte, kontoen du betalte fra og til, og KID eller annen referanse du brukte.'),
   ('Saken er sendt til inkasso, eller vil delbetale', 'Send e-post til fakturering@lorenskog.kommune.no og oppgi kundenummeret ditt.'),
   ('Klarer ikke å betale', 'Klarer du ikke å betale, ta kontakt med Nav Lørenskog så tidlig som mulig. Ubetalt husleie kan føre til at du mister boligen.'),
-  ('Mer informasjon', 'Les mer på [kommunens side med fakturainformasjon](%s).' % L['faktinfo']),
+  ('Mer informasjon', 'Les gjerne mer på [kommunens side med fakturainformasjon](%s).' % L['faktinfo']),
  ],
  'pass': 'Fra 7.12.2026 sendes inkassovarsler automatisk. Er leietaker uenig i selve kravet, behandler Boligkontoret henvendelsen, fordi vi står som kontaktpunkt på husleiefakturaen. Kopi, betaling, inkasso og delbetaling går til fakturering@. Kommunens nettside om husleie beskriver fortsatt purring etter 15 til 20 dager og advarsel etter tre uker.',
  'kilde': 'BOL 3.1.1 (7.12.2026); guide «Henvendelser om inkassovarsler» fra økonomi 3.12.2026; kommunens side «Fakturainformasjon til innbyggere».'},
@@ -371,7 +371,7 @@ M = [
 {'id': 'le-regulering', 'g': 'leie', 'tittel': 'Endret husleie (indeksregulering)', 'sok': 'indeksregulering gjengs leie økning husleie varsel',
  'tekst': [
   'Husleien justeres hvert år. Etter ett og to år følger den prisveksten (konsumprisindeksen). Hvert tredje år justeres den etter hvordan leieprisene ellers har endret seg i markedet (gjengs leie). Du får varsel om endringen på forhånd.',
-  'Gjør endringen det vanskelig å betale husleien, kan du søke [bostøtte fra Husbanken](%s). Les mer på [kommunens side om husleie](%s).' % (L['hb_bs'], L['husleie']),
+  'Gjør endringen det vanskelig å betale husleien, kan du søke [bostøtte fra Husbanken](%s). Les gjerne mer på [kommunens side om husleie](%s).' % (L['hb_bs'], L['husleie']),
  ],
  'valg': [
   ('Har sendt innsigelse', 'Vi har mottatt innsigelsen din og ser på saken. Du får svar fra oss.'),
@@ -382,7 +382,7 @@ M = [
 {'id': 'le-oppsigelse', 'g': 'leie', 'tittel': 'Oppsigelse og utflytting', 'sok': 'si opp oppsigelse flytte ut utflytting nøkler vask',
  'tekst': [
   'Vi har mottatt oppsigelsen din. Oppsigelsestiden er tre måneder, og måneden du sier opp i, regnes med. Leieforholdet ditt avsluttes [dato]. Du betaler husleie i hele oppsigelsestiden, også hvis du flytter tidligere.',
-  'Ta kontakt med oss for å avtale utflytting. Da leverer du nøklene, vasken blir godkjent, og vi går gjennom boligen sammen. Boligen skal være ren, ryddig og tømt, også boden. Les mer på [kommunens side om leiekontrakt](%s).' % L['kontrakt'],
+  'Ta kontakt med oss for å avtale utflytting. Da leverer du nøklene, vasken blir godkjent, og vi går gjennom boligen sammen. Boligen skal være ren, ryddig og tømt, også boden. Les gjerne mer på [kommunens side om leiekontrakt](%s).' % L['kontrakt'],
  ],
  'valg': [
   ('Vil flytte før oppsigelsestiden er ute', 'Ønsker du å avslutte leieforholdet før oppsigelsestiden er ute, vurderer vi om det er mulig. Vi gir deg svar.'),
