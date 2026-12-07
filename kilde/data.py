@@ -426,7 +426,7 @@ M = [
 {'id': 'le-nabo', 'g': 'leie', 'tittel': 'Nabo, støy og bomiljø', 'sok': 'nabo støy bråk klage bomiljø trusler',
  'tekst': [
   {'t': 'Takk for at du sier fra. For at vi skal kunne følge opp klagen, trenger vi en skriftlig beskrivelse av:', 'utenom_valg': 'le-nabo:1'},
-  {'t': '- hvem klagen gjelder (adresse eller leilighetsnummer)\n- når det skjedde (dato og klokkeslett, eller hvor lenge det har pågått)\n- hva som har skjedd, og hvordan det påvirker deg\n- om du har tatt det opp med naboen', 'utenom_valg': 'le-nabo:1'},
+  {'t': '- hvem klagen gjelder (adresse eller leilighetsnummer)\n- når det skjedde (dato og klokkeslett, eller hvor lenge det har pågått)\n- hva som har skjedd, og hvordan det påvirker deg\n- om du har tatt det opp med den det gjelder', 'utenom_valg': 'le-nabo:1'},
  ],
  'valg': [
   ('Akutt bråk', 'Er det akutt bråk, kan du ringe oss på %s. Utenom åpningstiden kan du kontakte %s. Opplever du at du eller andre er i fare, ring politiet på 112.' % (TLF, VAKT)),
