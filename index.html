@@ -52,6 +52,10 @@
   .faner { display:flex; gap:8px; padding:12px 24px 0; max-width:none; }
   .faner a { flex:0 0 auto; min-width:150px; text-align:center; border:1px solid var(--linje); border-radius:6px; padding:8px 18px; font-weight:600; color:var(--bla); background:#fff; text-decoration:none; }
   .faner a.aktiv { background:var(--bla); color:#fff; border-color:var(--bla); }
+  .typevalg { display:flex; gap:8px; margin:4px 0 8px; }
+  .typevalg label { flex:1; justify-content:center; border:1px solid var(--linje); border-radius:6px; padding:6px; font-weight:600; }
+  .typevalg label:has(input:checked) { background:var(--bla); color:#fff; border-color:var(--bla); }
+  .typevalg input { display:none; }
 </style>
 </head>
 <body>
@@ -63,6 +67,7 @@
 <main>
 <section class="panel skjema" id="skjema">
   <div class="rad"><span>Hei</span><input type="text" id="navn" placeholder="fornavn (valgfritt)" autocomplete="off"></div>
+  <div class="typevalg"><label><input type="radio" name="tiltale" value="du" checked> Du</label><label><input type="radio" name="tiltale" value="dere"> Dere</label></div>
   <label><input type="checkbox" id="takk" checked> Start med «Takk for e-posten din.»</label>
   <h2>Hva gjelder henvendelsen?</h2>
   <input type="search" id="sok" placeholder="Søk, for eksempel botid, faktura, veggedyr" autocomplete="off">
@@ -121,6 +126,16 @@ function avsnittTekst(a) {
   return a.replace(LENKE, (_, t, u) => `${t} (${u})`);
 }
 
+function tiltale(t) {
+  if (!document.querySelector('input[name=tiltale][value=dere]').checked) return t;
+  const ord = { du:'dere', deg:'dere', din:'deres', ditt:'deres', dine:'deres' };
+  const bytt = x => x.replace(/(^|[^A-Za-zÆØÅæøå])(du|deg|din|ditt|dine|Du|Deg|Din|Ditt|Dine)(?=$|[^A-Za-zÆØÅæøå])/g, (m, f, w) => {
+    const n = ord[w.toLowerCase()]; return f + (w[0] === w[0].toUpperCase() ? n[0].toUpperCase() + n.slice(1) : n); });
+  let ut = '', sist = 0, m; LENKE.lastIndex = 0;
+  while ((m = LENKE.exec(t))) { ut += bytt(t.slice(sist, m.index)) + m[0]; sist = LENKE.lastIndex; }
+  return ut + bytt(t.slice(sist));
+}
+
 // Bygg skjemaet
 const emnerEl = $('emner');
 DATA.grupper.forEach(([g, navn]) => {
@@ -167,6 +182,7 @@ function bygg() {
   });
   DATA.felles.forEach(f => { if (document.querySelector(`input[data-felles="${f[0]}"]`).checked) avsnitt.push(f[2]); });
 
+  for (let i = 0; i < avsnitt.length; i++) avsnitt[i] = tiltale(avsnitt[i]);
   gjeldende = antall ? avsnitt : [];
   $('svar').innerHTML = antall ? avsnitt.map(avsnittHtml).join('') : '<p class="tom">Kryss av for det henvendelsen gjelder.</p>';
   const gule = antall ? avsnitt.map(a => a.replace(LENKE, '')).join(' ').match(/\[[^\]]*\]/g) : null;
@@ -178,7 +194,7 @@ function bygg() {
 $('skjema').addEventListener('change', bygg);
 $('navn').addEventListener('input', bygg);
 $('nullstill').addEventListener('click', () => {
-  document.querySelectorAll('#skjema input[type=checkbox]').forEach(i => { i.checked = (i.id === 'takk'); });
+  document.querySelectorAll('#skjema input[type=checkbox]').forEach(i => { i.checked = (i.id === 'takk'); }); document.querySelector('input[name=tiltale][value=du]').checked = true;
   $('navn').value = ''; $('sok').value = ''; $('sok').dispatchEvent(new Event('input')); bygg();
 });
 $('kopier').addEventListener('click', async () => {
