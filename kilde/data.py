@@ -78,7 +78,7 @@ M = [
  ],
  'valg': [
   ('Spør om ventetid', 'Vi kan ikke si hvor lang ventetiden blir. Det kommer an på når en bolig som passer for husstanden blir ledig. Boligene fordeles etter en samlet vurdering, der ventetid er ett av momentene.'),
-  ('Har ikke prøvd det private markedet', 'Kommunal bolig er ment for dem som ikke klarer å skaffe bolig selv. Vi anbefaler at du leter etter bolig på det private leiemarkedet mens du venter på svar. Har du lav inntekt og høye boutgifter, kan du ha rett til [bostøtte fra Husbanken](%s).' % L['hb_bs']),
+  ('Har ikke prøvd det private markedet', 'Kommunal bolig er ment for dem som ikke klarer å skaffe bolig selv. Vi anbefaler at du leter etter bolig på det private leiemarkedet mens du venter på svar. Har du lav inntekt og høye boutgifter, kan du ha rett til [bostøtte fra Husbanken](%s). Du kan sjekke om du kan få bostøtte i [bostøttekalkulatoren](%s), og søke på [husbanken.no](%s).' % (L['hb_bs'], L['hb_kalk'], L['hb_bs'])),
  ],
  'pass': 'Kommunal bolig er ikke lovpålagt. Ikke lov bolig eller si noe om utfallet. Vedtak fattes av Nav eller Tildelingskontoret; Boligkontoret er kontaktpunkt. Ber personen om mer hjelp mens de venter, se «Hjelp til å finne bolig selv». Søknad om kommunal bolig er et eget spor og erstatter ikke søknad om boligbistand (veiledningskortet). Kommunal bolig løser ikke et akutt behov: ved akutt behov er det Nav (midlertidig botilbud) og boligbistand som gjelder, og «Hvordan søke kommunal bolig» krysses ikke av.',
  'kilde': 'BOL 3.1.1 «Søke kommunal bolig»; kommunens nettside «Søke kommunal bolig»; retningslinjer for tildeling punkt 2, 6.1 og 7.4; BOL 2.1.1.'},
@@ -87,7 +87,7 @@ M = [
  'tekst': [
   {'t': 'Som hovedregel må du ha bodd i Lørenskog de siste tre årene for å få kommunal bolig. Les gjerne mer på kommunens side [Søke kommunal bolig](%s).' % L['kb'], 'utenom': 'kb-soke'},
   'Det kan gjøres unntak fra hovedregelen om botid ved spesielle forhold. Det vurderes når en søknad behandles, og vi kan ikke gi en forhåndsvurdering på e-post.',
-  'Flytter du til Lørenskog, må du skaffe bolig selv, enten ved å leie på det private markedet eller ved å kjøpe. Har du lav inntekt og høye boutgifter, kan du ha rett til [bostøtte fra Husbanken](%s).' % L['hb_bs'],
+  'Flytter du til Lørenskog, må du skaffe bolig selv, enten ved å leie på det private markedet eller ved å kjøpe. Har du lav inntekt og høye boutgifter, kan du ha rett til [bostøtte fra Husbanken](%s). Du kan sjekke om du kan få bostøtte i [bostøttekalkulatoren](%s), og søke på [husbanken.no](%s).' % (L['hb_bs'], L['hb_kalk'], L['hb_bs']),
  ],
  'valg': [
   ('Akutt bosituasjon der de bor nå', 'Står du i fare for å miste boligen der du bor nå, er det kommunen og Nav-kontoret der du bor, som kan hjelpe deg.'),
@@ -115,7 +115,7 @@ M = [
  'valg': [
   ('Innboforsikring', 'Du må ha innboforsikring når leieforholdet starter. Det er et krav i leiekontrakten. Innboforsikringen gir deg erstatning for det du eier, som møbler, klær og elektronikk, hvis det skjer en brann eller vannskade, også når skaden kommer fra en nabo. Vi anbefaler at du sammenligner priser og tegner forsikringen allerede nå, slik at den gjelder fra den dagen du får nøklene. Sørg for at den også dekker skadedyr.'),
   ('Borettslag godkjenner ny beboer', 'Boligen ligger i et borettslag. Når noen flytter inn i et borettslag, må styret godkjenne den nye beboeren. Det sørger vi for, og du trenger ikke gjøre noe. Styret kan bruke opptil en måned på å svare, så innflyttingsdatoen avhenger av når godkjenningen er på plass. Vi gir deg beskjed så snart vi vet datoen.'),
-  ('Husleie og bostøtte', 'Husleien er [beløp] kroner i måneden. Har du lav inntekt, kan du ha rett til [bostøtte fra Husbanken](%s).' % L['hb_bs']),
+  ('Husleie og bostøtte', 'Husleien er [beløp] kroner i måneden. Har du lav inntekt, kan du ha rett til [bostøtte fra Husbanken](%s). Du kan sjekke om du kan få bostøtte i [bostøttekalkulatoren](%s), og søke på [husbanken.no](%s).' % (L['hb_bs'], L['hb_kalk'], L['hb_bs'])),
  ],
  'pass': 'Sjekk dato for innflytting og om boligen ligger i borettslag før du svarer. Se BOL 2.2.2 Inn- og utflytting.',
  'kilde': 'BOL 2.1.1 (innsøking i borettslag); BOL 2.2.2; leiekontrakten (innboforsikring).'},
@@ -180,7 +180,7 @@ M = [
 {'id': 'hj-finne', 'g': 'hjelp', 'tittel': 'Hjelp til å finne bolig selv (generell veiledning)', 'sok': 'boligbistand finne bolig privat leie finn depositum boliglogg markedskontakt',
  'tekst': [
   'Her er noen råd når du leter etter bolig selv:',
-  '- Lag lagrede søk med varsel på Finn.no, og ta kontakt med utleiere så fort som mulig.\n- Får du økonomisk stønad fra Nav til husleien, må du avklare husleien med veilederen din før du skriver under leiekontrakt.\n- Depositum eller kommunal garanti søker du om hos Nav.\n- Du kan ha rett til [bostøtte fra Husbanken](%s) i den nye boligen.\n- Sjekk at boligen har røykvarsler, slokkeutstyr og trygg rømningsvei når du er på visning.\n- Bruk nettverket ditt, og fortell at du leter.\n- Start boligloggen som ligger vedlagt med en gang. Skriv dato, annonse, hvem du har kontaktet, visninger og svaret du fikk.' % L['hb_bs'],
+  '- Lag lagrede søk med varsel på Finn.no, og ta kontakt med utleiere så fort som mulig.\n- Får du økonomisk stønad fra Nav til husleien, må du avklare husleien med veilederen din før du skriver under leiekontrakt.\n- Depositum eller kommunal garanti søker du om hos Nav.\n- Du kan ha rett til [bostøtte fra Husbanken](%s) i den nye boligen. Sjekk det i [bostøttekalkulatoren](%s).\n- Sjekk at boligen har røykvarsler, slokkeutstyr og trygg rømningsvei når du er på visning.\n- Bruk nettverket ditt, og fortell at du leter.\n- Start boligloggen som ligger vedlagt med en gang. Skriv dato, annonse, hvem du har kontaktet, visninger og svaret du fikk.' % (L['hb_bs'], L['hb_kalk']),
   {'t': 'Prøv å finne bolig selv i minst tre uker. Finner du ikke bolig i løpet av den tiden, kan du ta kontakt med oss igjen og sende med boligloggen.', 'utenom_valg': ['hj-finne:1', 'hj-finne:2']},
  ],
  'valg': [
