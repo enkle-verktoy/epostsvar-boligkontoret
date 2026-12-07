@@ -161,26 +161,30 @@ $('sok').addEventListener('input', () => {
 
 let gjeldende = [];
 function bygg() {
-  const avsnitt = [], pass = [], adv = [];
+  const avsnitt = [], pass = [], adv = [], foran = [];
   const navn = $('navn').value.trim();
   avsnitt.push(navn ? `Hei ${navn}` : 'Hei');
   if ($('takk').checked) avsnitt.push('Takk for e-posten din.');
   let antall = 0;
+  const start = avsnitt.length;
   DATA.moduler.forEach(m => {
     const boks = document.querySelector(`input[data-mod="${m.id}"]`);
     const under = $('u-' + m.id);
     if (under) under.classList.toggle('skjult', !boks.checked);
     if (!boks.checked) return;
     antall++;
-    const valgte = m.valg.map((v, i) => [v, document.querySelector(`input[data-valg="${m.id}:${i}"]`).checked]).filter(x => x[1]).map(x => x[0][1]);
+    const alle = m.valg.map((v, i) => [v, document.querySelector(`input[data-valg="${m.id}:${i}"]`).checked]).filter(x => x[1]).map(x => x[0]);
+    alle.filter(v => v[2] === 'foran').forEach(v => { if (!foran.includes(v[1])) foran.push(v[1]); });
+    const valgte = alle.filter(v => v[2] !== 'foran').map(v => v[1]);
     const bort = x => (x.utenom && document.querySelector(`input[data-mod="${x.utenom}"]`).checked) || (x.utenom_valg && document.querySelector(`input[data-valg="${x.utenom_valg}"]`).checked);
     let tekst = m.tekst.map(x => typeof x === 'string' ? x : (bort(x) ? '' : x.t));
     if ($('takk').checked && tekst[0] && /^Takk for /.test(tekst[0])) tekst[0] = tekst[0].replace(/^Takk for [^.]*\.\s*/, '');
     tekst = tekst.filter(Boolean);
     avsnitt.push(...tekst, ...valgte);
-    if (!tekst.length && !valgte.length) adv.push(`«${m.tittel}»: kryss av for minst ett av underpunktene.`);
+    if (!tekst.length && !alle.length) adv.push(`«${m.tittel}»: kryss av for minst ett av underpunktene.`);
     if (m.pass || m.kilde) pass.push(`<div><b>${esc(m.tittel)}:</b> ${m.pass ? inline(m.pass) : ''}<span class="kilde">Kilde: ${esc(m.kilde)}</span></div>`);
   });
+  avsnitt.splice(start, 0, ...foran);
   DATA.felles.forEach(f => { if (document.querySelector(`input[data-felles="${f[0]}"]`).checked) avsnitt.push(f[2]); });
 
   for (let i = 0; i < avsnitt.length; i++) avsnitt[i] = tiltale(avsnitt[i]);

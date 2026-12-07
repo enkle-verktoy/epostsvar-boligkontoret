@@ -154,6 +154,7 @@ M = [
   'Har du ikke et sted å sove i natt, må du kontakte Nav Lørenskog med en gang. Nav har ansvaret for midlertidig overnatting. Les gjerne mer på [Har du ikke et sted å bo? (Nav)](%s) og [kontaktsiden til Nav Lørenskog](%s).' % (L['nav_ikkebolig'], L['nav_lor']),
  ],
  'valg': [
+  ('Misfornøyd med hjelpen fra Nav', 'Vi forstår at det er tungt å stå uten fast bolig. Depositum og stønad til husleie er det Nav som avgjør, og det kan ikke vi endre. Fortell gjerne veilederen din i Nav hvordan situasjonen din er nå.', 'foran'),
   ('Barn i husstanden', 'Si fra til Nav at du har barn med deg.'),
   ('Videre hjelp til bolig', 'Når den akutte situasjonen er løst, kan du få hjelp til å finne en mer varig løsning. Kommunen kan gi råd og bistand til å skaffe bolig. Les gjerne mer på [kommunens side om hjelp til vanskeligstilte på boligmarkedet](%s).' % L['vanskelig']),
  ],
@@ -175,9 +176,10 @@ M = [
  'tekst': [
   'Her er noen råd når du leter etter bolig selv:',
   '- Lag lagrede søk med varsel på Finn.no, og ta kontakt med utleiere så fort som mulig.\n- Får du økonomisk stønad fra Nav til husleien, må du avklare husleien med veilederen din før du skriver under leiekontrakt.\n- Depositum eller kommunal garanti søker du om hos Nav.\n- Du kan ha rett til [bostøtte fra Husbanken](%s) i den nye boligen.\n- Sjekk at boligen har røykvarsler, slokkeutstyr og trygg rømningsvei når du er på visning.\n- Bruk nettverket ditt, og fortell at du leter.\n- Start boligloggen som ligger vedlagt med en gang. Skriv dato, annonse, hvem du har kontaktet, visninger og svaret du fikk.' % L['hb_bs'],
-  {'t': 'Prøv å finne bolig selv i minst tre uker. Finner du ikke bolig i løpet av den tiden, kan du ta kontakt med oss igjen og sende med boligloggen.', 'utenom_valg': 'hj-finne:0'},
+  {'t': 'Prøv å finne bolig selv i minst tre uker. Finner du ikke bolig i løpet av den tiden, kan du ta kontakt med oss igjen og sende med boligloggen.', 'utenom_valg': 'hj-finne:1'},
  ],
  'valg': [
+  ('Misfornøyd med hjelpen fra Nav', 'Vi forstår at det er tungt å stå uten fast bolig. Depositum og stønad til husleie er det Nav som avgjør, og det kan ikke vi endre. Fortell gjerne veilederen din i Nav hvordan situasjonen din er nå.', 'foran'),
   ('Har prøvd i tre uker, under én måned til de står uten bolig, eller ber tydelig om hjelp', 'Du kan søke om hjelp til å skaffe bolig. Bruk det vedlagte skjemaet «Søknad om hjelp til å skaffe eller beholde bolig», og legg ved boligloggen og eventuelle avslag. Send søknaden til Nav Lørenskog, Skårersletta 61, 1473 Lørenskog, merket «NAV – søknad om boligbistand».'),
  ],
  'pass': 'Følg veiledningskortet: generell veiledning først, så egeninnsats i minst tre uker. Legg alltid ved [boligloggen](%s). [Søknadsskjemaet](%s) gis først når de har prøvd i tre uker, når det er under én måned til de står uten bolig, eller når personen tydelig ber om hjelp og vil søke. Krysser du av for underpunktet, faller avsnittet om å prøve i tre uker bort. Vurder om tipslisten passer; slett den i Outlook hvis ikke. Etter boligsosial lov § 7 har en anmodning om bistand ingen formkrav, og egeninnsatsen er ingen sperre. Ikke send interne henvisninger. Journalfør henvendelsen som boligbistandssak i KOBO.' % (INT['boliglogg'], INT['skjema_bb']),
