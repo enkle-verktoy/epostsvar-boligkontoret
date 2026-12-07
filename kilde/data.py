@@ -40,6 +40,7 @@ SP = 'https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delt
 INT = {
  'skjema_bb': SP + 'S%C3%B8knad%20boligbistand.pdf?web=1',
  'boliglogg': SP + 'Boliglogg.pdf?web=1',
+ 'kjernehefte': 'https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Boligkontoret_/Boligforvaltning/Innflyttinger%20og%20utflyttinger/Innflyttingsmappe%20%28maler%20og%20utskrift%29/1%20Kjernehefte.pdf?web=1',
 }
 TLF = 'telefon 67 49 50 41 (hverdager kl. 10.00 til 14.00)'
 VAKT = 'Bygg- og eiendomsvakt på telefon 91 30 11 89'
@@ -314,8 +315,9 @@ M = [
   ('Gjelder fellesareal i borettslag eller sameie', 'Feil i fellesarealer, som oppgang, heis, vaskeri eller utearealer, meldes til styret eller vaktmesteren i borettslaget eller sameiet.'),
   ('Hvitevarer', 'Hvitevarer, som komfyr og kjøleskap, er leietakers egne. Er de ødelagt, må du selv skaffe nye. Nav kan i noen tilfeller gi støtte.'),
   ('Tips om feilsøking', 'På kommunens side [Praktisk hjelp med kommunal bolig](%s) finner du råd om hva du kan sjekke selv, for eksempel ved tett sluk, strømbrudd eller kald bolig.' % L['praktisk']),
+  ('Legger ved kjerneheftet', 'Vi legger ved et hefte med praktisk informasjon om å bo i kommunal bolig. Alle nye leietakere får nå heftet når de flytter inn, så det er ikke sikkert du har fått det tidligere. Ta gjerne vare på det, der finner du svar på mye av det som gjelder boligen.'),
  ],
- 'pass': 'Den som mottar henvendelsen, bestiller eller gir den videre til vedlikeholdsansvarlig. Større arbeider drøftes med fagansvarlig. Ikke lov dato for utbedring. Se BOL 2.3.2.',
+ 'pass': 'Den som mottar henvendelsen, bestiller eller gir den videre til vedlikeholdsansvarlig. Større arbeider drøftes med fagansvarlig. Ikke lov dato for utbedring. Se BOL 2.3.2. Underpunktet «Legger ved kjerneheftet»: legg ved [Kjernehefte for leietakere (PDF)](%s) som vedlegg i e-posten. Lenken virker bare internt, så send aldri selve lenken.' % INT['kjernehefte'],
  'kilde': 'Kommunens side «Praktisk hjelp med kommunal bolig»; BOL 2.3.2; BOL 3.1.1.'},
 
 {'id': 'le-praktisk', 'g': 'leie', 'tittel': 'Praktiske spørsmål: hva kan jeg sjekke selv?', 'sok': 'praktisk ringeklokke porttelefon vann stoppekran lekkasjestopper tett sluk avløp toalett røykvarsler batteri brannslukker elsykkel sparkesykkel lading søppel avfall storavfall roaf mugg fukt lufting temperatur komfyr komfyrvakt sikring kjøkkenvifte filter',
@@ -329,9 +331,10 @@ M = [
   ('Røykvarsler, brannslukker og lading', 'Bytt batteri i røykvarsleren én gang i året. Er røykvarsleren gammel, kan du få en ny hos oss uten å betale for den. Sjekk at viseren på brannslukkeren står på grønt. Lad aldri elsykkel eller elsparkesykkel inne, og bruk bare originalladeren.'),
   ('Fukt og mugg', 'Luft ofte og hold ventilene åpne. Temperaturen bør være mellom 20 og 22 grader, og møbler bør stå minst 10 cm fra ytterveggene. Mugg på glatte flater kan vaskes bort med klor.'),
   ('Avfall og storavfall', 'Husholdningsavfall hentes av ROAF. Storavfall må du selv levere på en gjenvinningsstasjon. Ting som blir satt i fellesarealer, blir fjernet, og du må betale for det.'),
+  ('Legger ved kjerneheftet', 'Vi legger ved et hefte med praktisk informasjon om å bo i kommunal bolig. Alle nye leietakere får nå heftet når de flytter inn, så det er ikke sikkert du har fått det tidligere. Ta gjerne vare på det, der finner du svar på mye av det som gjelder boligen.'),
  ],
- 'pass': 'Henvisning og tips når leietaker kan løse det selv. Ved lekkasje eller andre feil som må utbedres, bruk «Feil eller skade i boligen» og gi saken videre til vedlikeholdsansvarlig (BOL 2.3.2).',
- 'kilde': 'Kommunens side «Praktisk hjelp med kommunal bolig» (oppdatert 25.09.2026).'},
+ 'pass': 'Henvisning og tips når leietaker kan løse det selv. Ved lekkasje eller andre feil som må utbedres, bruk «Feil eller skade i boligen» og gi saken videre til vedlikeholdsansvarlig (BOL 2.3.2). Underpunktet «Legger ved kjerneheftet»: legg ved [Kjernehefte for leietakere (PDF)](%s) som vedlegg i e-posten. Lenken virker bare internt, så send aldri selve lenken.' % INT['kjernehefte'],
+ 'kilde': 'Kommunens side «Praktisk hjelp med kommunal bolig» (oppdatert 25.09.2026); Innflyttingsmappen: Kjernehefte for leietakere (Compilo 34395).'},
 
 {'id': 'le-skadedyr', 'g': 'leie', 'tittel': 'Skadedyr og veggedyr', 'sok': 'skadedyr veggedyr kakerlakk mus rotter insekter',
  'tekst': [
