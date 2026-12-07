@@ -25,7 +25,7 @@ Q = [
 # ---------- HVEM ----------
 ('hvem', 'Hvem kan få bostøtte?', 'vilkår rett alder 18 under 18 lovlig bosatt',
  ['- Over 18 år, eller under 18 år med egne barn som bor i boligen.\n- Søker må bo i boligen selv, og det må være søkers faste bolig.\n- Søker er den som er ansvarlig for boutgiftene.\n- Søker må være registrert i Folkeregisteret og lovlig bosatt i Norge.',
-  'Personer som bare har D-nummer eller DUF-nummer, regnes ikke som lovlig bosatt og har ikke rett til bostøtte.'],
+  'Personer som bare har D-nummer eller DUF-nummer, har ikke rett til bostøtte fordi de ikke er registrert som bosatt i Folkeregisteret. Det betyr ikke at de oppholder seg ulovlig i Norge. Får de fødselsnummer, kan de søke bostøtte fra da.'],
  'Veilederen 2.3.1; bustøttelova §§ 2 og 3', SO + 'hvem-har-rett-til-bostotte/'),
 
 ('hvem', 'Kan studenter få bostøtte?', 'student elev lærling lånekassen studere',
