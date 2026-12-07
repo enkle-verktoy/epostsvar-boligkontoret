@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bostøtte: oppslag for saksbehandlere</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1F4E79">
+<link rel="icon" href="ikon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root { --bla:#1F4E79; --lysbla:#EEF3F8; --gra:#595959; --linje:#D0D7DE; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: Calibri, "Segoe UI", Arial, sans-serif; color:#222; background:#F6F8FA; font-size:15px; }
+  header { background:var(--bla); color:#fff; padding:14px 24px; }
+  header h1 { margin:0; font-size:20px; font-weight:600; }
+  header p { margin:4px 0 0; font-size:13px; opacity:.85; }
+  header a { color:#fff; }
+  main { max-width:900px; margin:0 auto; padding:20px 24px; }
+  .sok { position:sticky; top:0; background:#F6F8FA; padding:8px 0 12px; z-index:2; }
+  input[type=search] { width:100%; padding:10px 12px; border:1px solid var(--linje); border-radius:6px; font:inherit; font-size:16px; }
+  .info { font-size:13px; color:var(--gra); margin-top:6px; display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+  .info button { background:none; border:0; color:#0563C1; cursor:pointer; font:inherit; padding:0; }
+  h2 { font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--gra); margin:22px 0 6px; }
+  details { background:#fff; border:1px solid var(--linje); border-radius:8px; margin-bottom:8px; }
+  summary { cursor:pointer; padding:10px 14px; font-weight:600; color:var(--bla); list-style:none; }
+  summary::-webkit-details-marker { display:none; }
+  summary::before { content:'▸'; display:inline-block; width:16px; color:var(--gra); }
+  details[open] summary::before { content:'▾'; }
+  .svar { padding:0 16px 12px 30px; line-height:1.45; }
+  .svar p { margin:0 0 8px; }
+  .svar ul { margin:0 0 8px; padding-left:20px; }
+  .svar a { color:#0563C1; }
+  .svar mark { background:#FFF176; padding:0 1px; }
+  .kilde { font-size:12px; color:var(--gra); border-top:1px solid #eee; padding-top:6px; margin-top:6px; }
+  .skjult { display:none; }
+  .ingen { color:var(--gra); font-style:italic; }
+  footer { font-size:12px; color:var(--gra); padding:10px 24px 24px; max-width:900px; margin:0 auto; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Bostøtte: oppslag for saksbehandlere</h1>
+  <p>Korte svar fra Husbankens veileder i regelverk for bostøtte og BOL 2.5.5. Sjekk veilederen ved tvil. <a href="index.html">E-postsvar Boligkontoret</a></p>
+</header>
+<main>
+  <div class="sok">
+    <input type="search" id="sok" placeholder="Søk, for eksempel student, bokollektiv, folkeregistrert, inntektsgrense, klage" autocomplete="off" autofocus>
+    <div class="info"><span id="antall"></span><span><button id="apne">Åpne alle</button> · <button id="lukk">Lukk alle</button></span></div>
+  </div>
+  <div id="liste"></div>
+</main>
+<footer id="versjon"></footer>
+<script>
+const DATA = __DATA__;
+const $ = id => document.getElementById(id);
+const esc = t => t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const LENKE = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
+function inline(t){const d=[];let s=0,m;LENKE.lastIndex=0;while((m=LENKE.exec(t))){d.push(['t',t.slice(s,m.index)]);d.push(['a',m[1],m[2]]);s=LENKE.lastIndex;}d.push(['t',t.slice(s)]);
+ return d.map(x=>x[0]==='a'?`<a href="${esc(x[2])}" target="_blank" rel="noopener">${esc(x[1])}</a>`:esc(x[1]).replace(/\[([^\]]*)\]/g,'<mark>[$1]</mark>')).join('');}
+function avsnitt(a){const l=a.split('\n');return l.every(x=>x.startsWith('- '))?'<ul>'+l.map(x=>'<li>'+inline(x.slice(2))+'</li>').join('')+'</ul>':'<p>'+inline(a)+'</p>';}
+const norm = s => s.toLowerCase();
+$('liste').innerHTML = DATA.grupper.map(([g,navn]) => `<section class="gruppe" data-g="${g}"><h2>${esc(navn)}</h2>` +
+  DATA.q.filter(q=>q[0]===g).map(q=>`<details data-sok="${esc(norm(q[1]+' '+q[2]+' '+q[3].join(' ')+' '+navn))}"><summary>${esc(q[1])}</summary><div class="svar">${q[3].map(avsnitt).join('')}<div class="kilde">Kilde: ${esc(q[4])}${q[5]?` · <a href="${esc(q[5])}" target="_blank" rel="noopener">Les i veilederen</a>`:''}</div></div></details>`).join('') + '</section>').join('')
+  + '<p class="ingen skjult" id="ingen">Ingen treff. Prøv et annet ord, eller søk i <a href="https://www.husbanken.no/kommune/bostotte/veileder-i-regelverk-for-bostotte/" target="_blank" rel="noopener">veilederen</a>.</p>';
+function filtrer(){const q=norm($('sok').value.trim());const ord=q.split(/\s+/).filter(Boolean);let n=0;
+ document.querySelectorAll('details').forEach(d=>{const ok=!ord.length||ord.every(o=>d.dataset.sok.includes(o));d.classList.toggle('skjult',!ok);if(ok)n++;d.open=!!ord.length&&ok&&n<=3;});
+ document.querySelectorAll('.gruppe').forEach(s=>s.classList.toggle('skjult',!s.querySelector('details:not(.skjult)')));
+ $('ingen').classList.toggle('skjult',n>0);$('antall').textContent=ord.length?`${n} treff`:`${n} spørsmål`;}
+$('sok').addEventListener('input',filtrer);
+$('apne').onclick=()=>document.querySelectorAll('details:not(.skjult)').forEach(d=>d.open=true);
+$('lukk').onclick=()=>document.querySelectorAll('details').forEach(d=>d.open=false);
+$('versjon').textContent=DATA.versjon; filtrer();
+</script>
+</body>
+</html>
