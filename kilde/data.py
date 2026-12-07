@@ -86,8 +86,8 @@ M = [
 {'id': 'kb-botid', 'g': 'kb', 'tittel': 'Bor ikke i Lørenskog / kort botid', 'sok': 'flytte botid tre år unntak bor i annen kommune',
  'tekst': [
   {'t': 'Som hovedregel må du ha bodd i Lørenskog de siste tre årene for å få kommunal bolig. Les gjerne mer på kommunens side [Søke kommunal bolig](%s).' % L['kb'], 'utenom': 'kb-soke'},
-  'Det kan gjøres unntak fra hovedregelen om botid ved spesielle forhold. Det vurderes når en søknad behandles, og vi kan ikke gi en forhåndsvurdering på e-post.',
-  'Flytter du til Lørenskog, må du skaffe bolig selv, enten ved å leie på det private markedet eller ved å kjøpe. Har du lav inntekt og høye boutgifter, kan du ha rett til [bostøtte fra Husbanken](%s). Du kan sjekke om du kan få bostøtte i [bostøttekalkulatoren](%s), og søke på [husbanken.no](%s).' % (L['hb_bs'], L['hb_kalk'], L['hb_bs']),
+  'Det kan gjøres unntak fra hovedregelen ved spesielle forhold. Det vurderes når en søknad behandles, og vi kan ikke gi en forhåndsvurdering på e-post. Det er også lang ventetid på kommunal bolig, selv for dem som har bodd her i mange år.',
+  'Planlegger du å flytte til Lørenskog, bør du derfor regne med å skaffe bolig selv, enten ved å leie på det private markedet eller ved å kjøpe. Har du lav inntekt og høye boutgifter, kan du ha rett til [bostøtte fra Husbanken](%s). Du kan sjekke om du kan få bostøtte i [bostøttekalkulatoren](%s), og søke på [husbanken.no](%s).' % (L['hb_bs'], L['hb_kalk'], L['hb_bs']),
  ],
  'valg': [
   ('Akutt bosituasjon der de bor nå', 'Står du i fare for å miste boligen der du bor nå, er det kommunen og Nav-kontoret der du bor, som kan hjelpe deg.'),
