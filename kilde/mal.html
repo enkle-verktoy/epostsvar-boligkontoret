@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-postsvar Boligkontoret</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1F4E79">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root { --bla:#1F4E79; --lysbla:#EEF3F8; --gra:#595959; --linje:#D0D7DE; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: Calibri, "Segoe UI", Arial, sans-serif; color:#222; background:#F6F8FA; font-size:15px; }
+  header { background:var(--bla); color:#fff; padding:14px 24px; }
+  header h1 { margin:0; font-size:20px; font-weight:600; }
+  header p { margin:4px 0 0; font-size:13px; opacity:.85; }
+  main { display:grid; grid-template-columns: 380px 1fr; gap:20px; padding:20px 24px; align-items:start; }
+  @media (max-width: 860px) { main { grid-template-columns: 1fr; } .skjema { position:static !important; max-height:none !important; } }
+  .panel { background:#fff; border:1px solid var(--linje); border-radius:8px; padding:16px 18px; margin-bottom:16px; }
+  .skjema { position:sticky; top:12px; max-height:calc(100vh - 24px); overflow:auto; }
+  h2 { font-size:15px; color:var(--bla); margin:16px 0 6px; }
+  h2:first-child { margin-top:0; }
+  h3 { font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--gra); margin:14px 0 4px; }
+  label { display:flex; gap:8px; align-items:flex-start; padding:3px 0; cursor:pointer; line-height:1.3; }
+  label input { margin-top:3px; }
+  .under { margin:2px 0 6px 24px; border-left:2px solid var(--lysbla); padding-left:10px; font-size:14px; }
+  .skjult { display:none !important; }
+  input[type=search], input[type=text] { width:100%; padding:7px 9px; border:1px solid var(--linje); border-radius:6px; font:inherit; }
+  .rad { display:flex; gap:8px; align-items:center; margin-bottom:6px; }
+  .rad span { white-space:nowrap; font-size:14px; }
+  .felthode { display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; gap:10px; }
+  .felthode h2 { margin:0; }
+  button { background:var(--bla); color:#fff; border:0; border-radius:6px; padding:7px 16px; font-size:14px; cursor:pointer; font-family:inherit; }
+  button.kopiert { background:#2E7D32; }
+  button.lys { background:#fff; color:var(--bla); border:1px solid var(--linje); }
+  .tekst p { margin:0 0 10px; line-height:1.45; }
+  .tekst ul { margin:0 0 10px; padding-left:22px; line-height:1.45; }
+  .tekst a { color:#0563C1; }
+  .tekst mark { background:#FFF176; padding:0 1px; }
+  .tom { color:var(--gra); font-style:italic; }
+  .passpaa { font-size:13px; color:#333; }
+  .passpaa div { padding:6px 0; border-top:1px solid #eee; }
+  .passpaa div:first-child { border-top:0; }
+  .passpaa b { color:var(--bla); }
+  .passpaa a, .huske a { color:#0563C1; }
+  .kilde { color:var(--gra); font-size:12px; display:block; margin-top:2px; }
+  .advarsel { background:#FFF4E5; border:1px solid #F0C58A; border-radius:6px; padding:8px 10px; font-size:13px; margin-top:10px; }
+  .huske { font-size:13px; margin:0; padding-left:18px; line-height:1.45; }
+  footer { font-size:12px; color:var(--gra); padding:0 24px 20px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>E-postsvar Boligkontoret</h1>
+  <p>Kryss av for det henvendelsen gjelder. Svaret settes sammen til høyre og kopieres inn i Outlook. [Gule felt] fylles ut før du sender. Avslutt med signaturen «Bolig – med lenker».</p>
+</header>
+<main>
+<section class="panel skjema" id="skjema">
+  <div class="rad"><span>Hei</span><input type="text" id="navn" placeholder="fornavn (valgfritt)" autocomplete="off"></div>
+  <label><input type="checkbox" id="takk" checked> Start med «Takk for e-posten din.»</label>
+  <h2>Hva gjelder henvendelsen?</h2>
+  <input type="search" id="sok" placeholder="Søk, for eksempel botid, faktura, veggedyr" autocomplete="off">
+  <div id="emner"></div>
+  <h2>Kan legges til i alle svar</h2>
+  <div id="felles"></div>
+</section>
+
+<section>
+  <div class="panel">
+    <div class="felthode"><h2>Svar</h2><div><button class="lys" id="nullstill">Nullstill</button> <button id="kopier">Kopier svaret</button></div></div>
+    <div class="tekst" id="svar"></div>
+    <div id="advarsler"></div>
+  </div>
+  <div class="panel">
+    <h2>Pass på (kommer ikke med i svaret)</h2>
+    <div class="passpaa" id="passpaa"></div>
+  </div>
+  <div class="panel">
+    <h2>Før du sender</h2>
+    <ul class="huske">
+      <li>Svar på det personen spør om, i den rekkefølgen de spør.</li>
+      <li>Skriv «du», ikke «man». Unngå «selvsagt», «dessverre» og forklaringer om hvem kommunen prioriterer.</li>
+      <li>Ikke lov bolig, lån eller tidspunkt, og ikke gjett på utfallet av en søknad.</li>
+      <li>Sett inn signaturen «Bolig – med lenker» (Sett inn → Signatur). Den har «Vennlig hilsen», telefontiden og lenkene til bolig, kommunal bolig, bostøtte, startlån, husleiefaktura og praktisk hjelp, som svarene viser til. <a href="https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Boligkontoret_/Nyttig_informasjonsmateriell/Signaturer_epost.docx?web=1" target="_blank" rel="noopener">Mal for e-postsignatur</a> (BOL 3.1.4).</li>
+      <li>Spør noen om hjelp til å finne bolig: gi generell veiledning først og legg ved boligloggen (veiledningskortet). Ber de tydelig om hjelp, skal henvendelsen journalføres og vurderes, også på e-post.</li>
+    </ul>
+  </div>
+</section>
+</main>
+<section class="panel skjult" id="alle" style="margin:0 24px 20px"></section>
+<footer><span id="versjon"></span> <button class="lys" id="visalle" style="margin-left:10px">Vis hele tekstbanken</button></footer>
+
+<script>
+const DATA = __DATA__;
+const $ = id => document.getElementById(id);
+const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const LENKE = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
+
+function inline(t) {
+  // lenker først, så gule felt
+  const deler = []; let sist = 0, m;
+  LENKE.lastIndex = 0;
+  while ((m = LENKE.exec(t))) { deler.push(['t', t.slice(sist, m.index)]); deler.push(['a', m[1], m[2]]); sist = LENKE.lastIndex; }
+  deler.push(['t', t.slice(sist)]);
+  return deler.map(d => d[0] === 'a'
+    ? `<a href="${esc(d[2])}" target="_blank" rel="noopener">${esc(d[1])}</a>`
+    : esc(d[1]).replace(/\[([^\]]*)\]/g, '<mark>[$1]</mark>')).join('');
+}
+function avsnittHtml(a) {
+  const linjer = a.split('\n');
+  if (linjer.every(l => l.startsWith('- '))) return '<ul>' + linjer.map(l => '<li>' + inline(l.slice(2)) + '</li>').join('') + '</ul>';
+  return '<p>' + inline(a) + '</p>';
+}
+function avsnittTekst(a) {
+  return a.replace(LENKE, (_, t, u) => `${t} (${u})`);
+}
+
+// Bygg skjemaet
+const emnerEl = $('emner');
+DATA.grupper.forEach(([g, navn]) => {
+  const mod = DATA.moduler.filter(m => m.g === g);
+  const boks = document.createElement('div'); boks.className = 'gruppe'; boks.dataset.g = g;
+  boks.innerHTML = `<h3>${navn}</h3>` + mod.map(m => `
+    <div class="emne" data-sok="${esc((m.tittel + ' ' + m.sok + ' ' + navn).toLowerCase())}">
+      <label><input type="checkbox" data-mod="${m.id}"> ${esc(m.tittel)}</label>
+      ${m.valg.length ? `<div class="under skjult" id="u-${m.id}">${m.valg.map((v, i) => `<label><input type="checkbox" data-valg="${m.id}:${i}"> ${esc(v[0])}</label>`).join('')}</div>` : ''}
+    </div>`).join('');
+  emnerEl.appendChild(boks);
+});
+$('felles').innerHTML = DATA.felles.map(f => `<label><input type="checkbox" data-felles="${f[0]}"> ${esc(f[1])}</label>`).join('');
+
+$('sok').addEventListener('input', () => {
+  const q = $('sok').value.trim().toLowerCase();
+  document.querySelectorAll('.emne').forEach(e => {
+    const valgt = e.querySelector('input[data-mod]').checked;
+    e.classList.toggle('skjult', !!q && !valgt && !q.split(/\s+/).every(o => e.dataset.sok.includes(o)));
+  });
+  document.querySelectorAll('.gruppe').forEach(gr => gr.classList.toggle('skjult', !gr.querySelector('.emne:not(.skjult)')));
+});
+
+let gjeldende = [];
+function bygg() {
+  const avsnitt = [], pass = [], adv = [];
+  const navn = $('navn').value.trim();
+  avsnitt.push(navn ? `Hei ${navn}` : 'Hei');
+  if ($('takk').checked) avsnitt.push('Takk for e-posten din.');
+  let antall = 0;
+  DATA.moduler.forEach(m => {
+    const boks = document.querySelector(`input[data-mod="${m.id}"]`);
+    const under = $('u-' + m.id);
+    if (under) under.classList.toggle('skjult', !boks.checked);
+    if (!boks.checked) return;
+    antall++;
+    const valgte = m.valg.map((v, i) => [v, document.querySelector(`input[data-valg="${m.id}:${i}"]`).checked]).filter(x => x[1]).map(x => x[0][1]);
+    let tekst = m.tekst.slice();
+    if ($('takk').checked && tekst[0] && /^Takk for /.test(tekst[0])) tekst[0] = tekst[0].replace(/^Takk for [^.]*\.\s*/, '');
+    tekst = tekst.filter(Boolean);
+    avsnitt.push(...tekst, ...valgte);
+    if (!tekst.length && !valgte.length) adv.push(`«${m.tittel}»: kryss av for minst ett av underpunktene.`);
+    if (m.pass || m.kilde) pass.push(`<div><b>${esc(m.tittel)}:</b> ${m.pass ? inline(m.pass) : ''}<span class="kilde">Kilde: ${esc(m.kilde)}</span></div>`);
+  });
+  DATA.felles.forEach(f => { if (document.querySelector(`input[data-felles="${f[0]}"]`).checked) avsnitt.push(f[2]); });
+
+  gjeldende = antall ? avsnitt : [];
+  $('svar').innerHTML = antall ? avsnitt.map(avsnittHtml).join('') : '<p class="tom">Kryss av for det henvendelsen gjelder.</p>';
+  const gule = antall ? avsnitt.map(a => a.replace(LENKE, '')).join(' ').match(/\[[^\]]*\]/g) : null;
+  if (gule) adv.push('Fyll ut før du sender: ' + [...new Set(gule)].join(', '));
+  $('advarsler').innerHTML = adv.map(a => '<div class="advarsel">' + esc(a) + '</div>').join('');
+  $('passpaa').innerHTML = pass.join('') || '<p class="tom">Ingen merknader.</p>';
+}
+
+$('skjema').addEventListener('change', bygg);
+$('navn').addEventListener('input', bygg);
+$('nullstill').addEventListener('click', () => {
+  document.querySelectorAll('#skjema input[type=checkbox]').forEach(i => { i.checked = (i.id === 'takk'); });
+  $('navn').value = ''; $('sok').value = ''; $('sok').dispatchEvent(new Event('input')); bygg();
+});
+$('kopier').addEventListener('click', async () => {
+  if (!gjeldende.length) return;
+  const html = '<div style="font-family:Calibri,Arial,sans-serif;font-size:11pt">' + gjeldende.map(a => avsnittHtml(a).replace(/<\/?mark>/g, '')).join('') + '</div>';
+  const tekst = gjeldende.map(avsnittTekst).join('\n\n');
+  const b = $('kopier');
+  try {
+    await navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([html], { type: 'text/html' }), 'text/plain': new Blob([tekst], { type: 'text/plain' }) })]);
+  } catch (e) {
+    try { await navigator.clipboard.writeText(tekst); }
+    catch (e2) { const t = document.createElement('textarea'); t.value = tekst; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); }
+  }
+  b.textContent = 'Kopiert'; b.classList.add('kopiert');
+  setTimeout(() => { b.textContent = 'Kopier svaret'; b.classList.remove('kopiert'); }, 1500);
+});
+$('versjon').textContent = DATA.versjon;
+$('visalle').addEventListener('click', () => {
+  const el = $('alle'), skjul = el.classList.toggle('skjult');
+  $('visalle').textContent = skjul ? 'Vis hele tekstbanken' : 'Skjul hele tekstbanken';
+  if (!skjul) {
+    el.innerHTML = '<h2>Hele tekstbanken</h2>' + DATA.grupper.map(([g, navn]) => '<h3>' + esc(navn) + '</h3>' + DATA.moduler.filter(m => m.g === g).map(m => `
+      <div class="tekst" style="border-top:1px solid #eee;padding-top:8px;margin-top:8px">
+        <p><b>${esc(m.tittel)}</b></p>
+        ${m.tekst.map(avsnittHtml).join('')}
+        ${m.valg.map(v => '<p style="margin-left:16px"><i>' + esc(v[0]) + ':</i> ' + inline(v[1]) + '</p>').join('')}
+        <div class="passpaa"><b>Pass på:</b> ${m.pass ? inline(m.pass) : 'Ingen.'}<span class="kilde">Kilde: ${esc(m.kilde)}</span></div>
+      </div>`).join('')).join('')
+      + '<h3>Kan legges til i alle svar</h3>' + DATA.felles.map(f => '<p><i>' + esc(f[1]) + ':</i> ' + inline(f[2]) + '</p>').join('');
+    el.scrollIntoView({ behavior: 'smooth' });
+  }
+});
+bygg();
+</script>
+</body>
+</html>
