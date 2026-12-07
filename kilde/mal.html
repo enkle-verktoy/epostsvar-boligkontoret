@@ -173,7 +173,8 @@ function bygg() {
     if (!boks.checked) return;
     antall++;
     const valgte = m.valg.map((v, i) => [v, document.querySelector(`input[data-valg="${m.id}:${i}"]`).checked]).filter(x => x[1]).map(x => x[0][1]);
-    let tekst = m.tekst.map(x => typeof x === 'string' ? x : (document.querySelector(`input[data-mod="${x.utenom}"]`).checked ? '' : x.t));
+    const bort = x => (x.utenom && document.querySelector(`input[data-mod="${x.utenom}"]`).checked) || (x.utenom_valg && document.querySelector(`input[data-valg="${x.utenom_valg}"]`).checked);
+    let tekst = m.tekst.map(x => typeof x === 'string' ? x : (bort(x) ? '' : x.t));
     if ($('takk').checked && tekst[0] && /^Takk for /.test(tekst[0])) tekst[0] = tekst[0].replace(/^Takk for [^.]*\.\s*/, '');
     tekst = tekst.filter(Boolean);
     avsnitt.push(...tekst, ...valgte);

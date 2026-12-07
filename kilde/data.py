@@ -175,12 +175,12 @@ M = [
  'tekst': [
   'Her er noen råd når du leter etter bolig selv:',
   '- Lag lagrede søk med varsel på Finn.no, og ta kontakt med utleiere så fort som mulig.\n- Får du økonomisk stønad fra Nav til husleien, må du avklare husleien med veilederen din før du skriver under leiekontrakt.\n- Depositum eller kommunal garanti søker du om hos Nav.\n- Du kan ha rett til [bostøtte fra Husbanken](%s) i den nye boligen.\n- Sjekk at boligen har røykvarsler, slokkeutstyr og trygg rømningsvei når du er på visning.\n- Bruk nettverket ditt, og fortell at du leter.\n- Start boligloggen som ligger vedlagt med en gang. Skriv dato, annonse, hvem du har kontaktet, visninger og svaret du fikk.' % L['hb_bs'],
-  'Prøv å finne bolig selv i minst tre uker. Finner du ikke bolig i løpet av den tiden, kan du ta kontakt med oss igjen og sende med boligloggen.',
+  {'t': 'Prøv å finne bolig selv i minst tre uker. Finner du ikke bolig i løpet av den tiden, kan du ta kontakt med oss igjen og sende med boligloggen.', 'utenom_valg': 'hj-finne:0'},
  ],
  'valg': [
-  ('Har prøvd i tre uker, eller under én måned til de står uten bolig', 'Du kan søke om hjelp til å skaffe bolig. Bruk det vedlagte skjemaet «Søknad om hjelp til å skaffe eller beholde bolig», og legg ved boligloggen og eventuelle avslag. Send søknaden til Nav Lørenskog, Skårersletta 61, 1473 Lørenskog, merket «NAV – søknad om boligbistand».'),
+  ('Har prøvd i tre uker, under én måned til de står uten bolig, eller ber tydelig om hjelp', 'Du kan søke om hjelp til å skaffe bolig. Bruk det vedlagte skjemaet «Søknad om hjelp til å skaffe eller beholde bolig», og legg ved boligloggen og eventuelle avslag. Send søknaden til Nav Lørenskog, Skårersletta 61, 1473 Lørenskog, merket «NAV – søknad om boligbistand».'),
  ],
- 'pass': 'Følg veiledningskortet: generell veiledning først, så egeninnsats i minst tre uker. Legg alltid ved [boligloggen](%s). [Søknadsskjemaet](%s) gis først når de har prøvd i tre uker, når det er under én måned til de står uten bolig, eller når personen tydelig ber om hjelp og vil søke. Etter boligsosial lov § 7 har en anmodning om bistand ingen formkrav, og egeninnsatsen er ingen sperre. Ikke send interne henvisninger. Journalfør henvendelsen som boligbistandssak i KOBO.' % (INT['boliglogg'], INT['skjema_bb']),
+ 'pass': 'Følg veiledningskortet: generell veiledning først, så egeninnsats i minst tre uker. Legg alltid ved [boligloggen](%s). [Søknadsskjemaet](%s) gis først når de har prøvd i tre uker, når det er under én måned til de står uten bolig, eller når personen tydelig ber om hjelp og vil søke. Krysser du av for underpunktet, faller avsnittet om å prøve i tre uker bort. Vurder om tipslisten passer; slett den i Outlook hvis ikke. Etter boligsosial lov § 7 har en anmodning om bistand ingen formkrav, og egeninnsatsen er ingen sperre. Ikke send interne henvisninger. Journalfør henvendelsen som boligbistandssak i KOBO.' % (INT['boliglogg'], INT['skjema_bb']),
  'kilde': 'Veiledningskort for boligbistand; BOL 2.1.4; BOL 3.1.1 «Hvem kan hjelpe meg mens jeg venter?».'},
 
 # ---------------- STARTLÅN ----------------
