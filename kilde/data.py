@@ -425,12 +425,12 @@ M = [
 
 {'id': 'le-nabo', 'g': 'leie', 'tittel': 'Nabo, støy og bomiljø', 'sok': 'nabo støy bråk klage bomiljø trusler',
  'tekst': [
-  'Takk for at du sier fra. For at vi skal kunne følge opp, ber vi deg beskrive så konkret som mulig:',
-  '- hvem klagen gjelder (navn eller adresse og leilighetsnummer)\n- når det skjedde (dato og klokkeslett, eller hvor lenge det har pågått)\n- hva du klager på, og hvordan det påvirker deg\n- om du har tatt det opp med naboen selv',
+  {'t': 'Takk for at du sier fra. For at vi skal kunne følge opp klagen, trenger vi en skriftlig beskrivelse av:', 'utenom_valg': 'le-nabo:1'},
+  {'t': '- hvem klagen gjelder (adresse eller leilighetsnummer)\n- når det skjedde (dato og klokkeslett, eller hvor lenge det har pågått)\n- hva som har skjedd, og hvordan det påvirker deg\n- om du har tatt det opp med naboen', 'utenom_valg': 'le-nabo:1'},
  ],
  'valg': [
   ('Akutt bråk', 'Er det akutt bråk, kan du ringe oss på %s. Utenom åpningstiden kan du kontakte %s. Opplever du at du eller andre er i fare, ring politiet på 112.' % (TLF, VAKT)),
-  ('Klagen er mottatt', 'Vi har mottatt klagen og følger opp saken. Av hensyn til taushetsplikten kan vi ikke fortelle deg hva vi gjør overfor naboen.'),
+  ('Klagen er mottatt', 'Vi har mottatt klagen og vil følge opp saken. Vi har taushetsplikt og kan derfor ikke gi opplysninger om andre leietakere eller om hvordan saken følges opp med dem.'),
   ('Bor i borettslag eller sameie', 'Bor du i et borettslag eller sameie, kan du også sende klagen til styret.'),
  ],
  'pass': 'Se BOL 2.3.7 Klager på bomiljø. Gjelder det bekymring for en beboer, se BOL 2.3.5.',
