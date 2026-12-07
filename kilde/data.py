@@ -212,16 +212,16 @@ M = [
  'tekst': [
   'Takk for at du forteller om situasjonen. Det er ingen regel om at man ikke kan få startlån fordi man har hatt startlån før, eller fordi man eier bolig i dag. Startlån kan også gis når boligen ikke lenger passer for husstanden, for eksempel når familien har blitt større.',
   'Vilkårene er de samme som første gang: du må ha langvarige problemer med å få lån i vanlig bank, ha brukt mulighetene du har til å spare, og kunne betjene lånet over tid og fortsatt ha nok å leve av. Vi kan ikke vurdere dette på forhånd på e-post.',
-  'Ved bytte av bolig regner vi med egenkapitalen fra salget av boligen du eier i dag, og lånet du har nå, må innfris når boligen selges. Startlånet beregnes ut fra hva som er en nøktern og egnet bolig for husstanden.',
-  'Du søker digitalt hos Husbanken: [Søk startlån (Husbanken)](%s). Legg ved oversikt over dagens lån og gjerne en verdivurdering av boligen du eier. Les mer på kommunens side om [startlån](%s).' % (L['hb_sl'], L['startlan_k']),
+  'Ved bytte av bolig må boligen du eier i dag, være solgt først. Når salget er gjennomført og dagens lån er innfridd, vet du hvor mye egenkapital du har. Det er først da vi kan vurdere om du har behov for startlån, og hvor mye. Startlånet beregnes ut fra hva som er en nøktern og egnet bolig for husstanden.',
+  'Når boligen er solgt, søker du digitalt hos Husbanken: [Søk startlån (Husbanken)](%s). Legg ved oppgjøret fra salget, slik at vi ser hvor mye egenkapital du har. Les mer på kommunens side om [startlån](%s).' % (L['hb_sl'], L['startlan_k']),
  ],
  'valg': [
   ('Kontakt banken først', 'Med egenkapitalen fra salget kan det hende du får lån i vanlig bank. Vi anbefaler at du tar kontakt med banken først. Får du avslag eller et lån som ikke er stort nok til en nøktern og egnet bolig, legger du ved svaret fra banken når du søker startlån.'),
-  ('Salg og kjøp: rekkefølge', 'Startlån gis som utgangspunkt ikke til mellomfinansiering. Snakk med oss før du legger ut boligen for salg eller gir bud, slik at salg og kjøp skjer i riktig rekkefølge.'),
+  ('Må leie i en overgangsperiode', 'Vi forstår at det kan bety at du må leie en periode mellom salg og kjøp, og at det er krevende. Ingen vet på forhånd hvor lang tid et salg tar eller hva boligen blir solgt for, og markedet varierer. Derfor gis startlån som utgangspunkt ikke til mellomfinansiering, og derfor må salget være gjennomført før vi kan behandle en søknad.'),
   ('Ber om skriftlig begrunnelse', 'Sender du en søknad, får du et skriftlig vedtak med begrunnelse og informasjon om klageadgang.'),
  ],
- 'pass': 'Ikke vurder økonomien eller om de får lån. Trangboddhet er et relevant behov, men det er ikke krav om eget rom til hvert barn (BOL 2.5.1, Vurdering av boligen). Lånet gjelder en nøktern og egnet bolig, ikke ønsket størrelse (tekstbank startlån 8.2). Startlån gis som utgangspunkt ikke til mellomfinansiering. Gi saken til saksbehandler for startlån hvis de har konkrete spørsmål om dagens lån (Intrum).',
- 'kilde': 'Husbanken: ordinært startlån, boligen trenger ikke å være den første; BOL 2.5.1; tekstbank startlån 6.2 og 8.2.'},
+ 'pass': 'Praksis hos oss: boligen må være solgt og salgssum og egenkapital avklart før de søker. Ikke vurder økonomien eller om de får lån, og ikke gå inn på unntak fra vilkårene. Trangboddhet er et relevant behov, men det er ikke krav om eget rom til hvert barn (BOL 2.5.1, Vurdering av boligen). Lånet gjelder en nøktern og egnet bolig, ikke ønsket størrelse (tekstbank startlån 8.2). Gi saken til saksbehandler for startlån hvis de har konkrete spørsmål om dagens lån (Intrum).',
+ 'kilde': 'Husbanken: ordinært startlån, boligen trenger ikke å være den første; BOL 2.5.1; tekstbank startlån 6.2 og 8.2; praksis i Lørenskog (salg før søknad), avklart 7.12.2026.'},
 
 {'id': 'sl-status', 'g': 'sl', 'tittel': 'Har søkt: status og spørsmål om saken', 'sok': 'status behandlingstid søknad startskudd dokumentasjon',
  'tekst': [
