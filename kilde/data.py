@@ -281,9 +281,10 @@ M = [
   'Kommunen forbereder klagen og sender den til Husbanken, som avgjør den.',
  ],
  'valg': [
-  ('Klagen er mottatt', 'Vi har mottatt klagen din og sender den til Husbanken, som behandler den. Du får svar fra Husbanken.'),
+  ('Klager på inntekten', 'Inntekten hentes automatisk fra Skatteetaten, ut fra det arbeidsgiver eller Nav har meldt inn. Det er måneden inntekten ble utbetalt, som teller. Du kan se hva som er meldt inn ved å logge inn på [skatteetaten.no](https://www.skatteetaten.no/) og velge «Meg selv» og «Inntekter og arbeidsforhold». Er inntekten feil, må du kontakte arbeidsgiveren eller Nav og få den rettet. Blir den rettet, beregnes bostøtten på nytt automatisk, og du trenger ikke å klage.'),
+  ('Klagen er mottatt', 'Vi har mottatt klagen din. Vi ser på saken og sender den videre til Husbanken, som behandler den. Du får svar fra Husbanken.'),
  ],
- 'pass': 'Kommunen avviser ikke klager som kommer for sent; de sendes Husbanken med forklaring. Klager sendes ikke på e-post til Husbanken. Se BOL 2.5.5, «Klage».',
+ 'pass': 'Vurder klagen først: er den dokumentert og reell? Gjelder den inntekten, veiled først (underpunktet «Klager på inntekten»). Kommunen avviser ikke klager som kommer for sent. Se bostøttearket og BOL 2.5.5, «Klage».',
  'kilde': 'BOL 2.5.5; bustøttelova; forvaltningsloven § 29.'},
 
 # ---------------- LEIETAKERE ----------------

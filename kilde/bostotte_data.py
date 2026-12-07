@@ -142,6 +142,13 @@ Q = [
  ['- Månedlig inntekt hentes fra a-ordningen, brutto. Det er utbetalingstidspunktet som teller, også for feriepenger og etterbetalinger.\n- Inntekten til barn under 18 år teller ikke. Inntekten til voksne under 20 år teller ikke når de ikke er hovedsøker.\n- Søker kan ikke endre inntekt fra a-ordningen. Endres inntekten i a-ordningen etter vedtak, beregnes saken på nytt automatisk.\n- Meldepliktige inntekter (kapitalinntekt, næringsinntekt, inntekt fra utlandet) og netto formue oppgir søker som forventet årsbeløp. Ellers brukes siste skatteoppgjør.\n- Skattefrie leieinntekter, for eksempel fra utleie av rom, regnes som inntekt. Sjekk da at det faktisk er to husstander, og at leietaker ikke er i nær relasjon til søker.\n- Hver person kan ha 6 886 kr i kapitalinntekt per år uten at det teller.'],
  'Veilederen 2.5 og 2.5.1; forskrift om bostøtte § 5', SI + 'inntekt/'),
 
+('inntekt', 'Søker mener inntekten er feil', 'feil inntekt klage inntekt arbeidsgiver a-ordningen skatteetaten for høy inntekt inntektsberegning hb 9.s.12',
+ ['Inntekten hentes automatisk fra a-ordningen hos Skatteetaten. Kommunen og Husbanken kan ikke endre den. Det er utbetalingsmåneden som teller, ikke når inntekten ble opptjent.',
+  'Mener søker at inntekten er feil, må hun eller han først kontakte den som har utbetalt inntekten (arbeidsgiver eller Nav) og få den rettet. Blir inntekten rettet i a-ordningen, beregnes bostøtten på nytt automatisk, og søker trenger ikke å klage.',
+  'Søker kan selv se hva som er meldt inn: logg inn på [skatteetaten.no](https://www.skatteetaten.no/), velg «Meg selv», gå til «Våre opplysninger om deg» og «Inntekter og arbeidsforhold». Under hver arbeidsgiver viser «Se mer om inntekt» hva som er meldt inn per måned.',
+  'Er inntekten fortsatt feil etter at søker har tatt kontakt, kan søker klage. Husbanken har eget skjema: [HB 9.S.12 Bostøtte – klage på månedlige inntekter](https://nedlasting.husbanken.no/Filer/9s12.pdf).'],
+ 'Veilederen 2.5.1 og 3.8; HB 9.S.12', SI + 'inntekt/'),
+
 ('inntekt', 'AAP og dagpenger: tre utbetalinger i én måned', 'aap dagpenger meldekort tre utbetalinger to tredeler',
  ['AAP og dagpenger utbetales hver 14. dag. I måneder med tre utbetalinger regnes bare to tredeler av ytelsen med.'],
  'Veilederen 2.5.1; forskrift om bostøtte § 5', SI + 'inntekt/'),
@@ -206,7 +213,7 @@ Q = [
 
 # ---------- KLAGE OG KONTROLL ----------
 ('klage', 'Klage på vedtak', 'klage frist tre uker for sent ett år husbanken bodø digitalt',
- ['- Frist: tre uker fra søker mottok vedtaket. Klagen må være skriftlig og undertegnet, si hvilken termin den gjelder, og ha navn, fødselsnummer eller person-ID, adresse og kommune.\n- Søkere med eID klager digitalt i Min bostøtte. Klagen kommer da til kommunen i bostøttesystemet.\n- Søkere som har søkt på papir, sender klagen til Boligkontoret. Vi journalfører den i bostøttesystemet og oppretter den digitalt. Journalfør bare når klagen er kommet skriftlig. Gir du utsatt frist, noter det på terminen.\n- Vi behandler klagen først: opplys saken, legg ved dokumentasjon, og bekreft eller avkreft det som står i klagen. Skyldes vedtaket manglende opplysninger eller feil registrering, kan saken rettes (rettet sak). Ellers sendes den videre til Husbanken i bostøttesystemet.\n- Klager og vedlegg sendes aldri på e-post.',
+ ['- Frist: tre uker fra søker mottok vedtaket. Klagen må være skriftlig og undertegnet, si hvilken termin den gjelder, og ha navn, fødselsnummer eller person-ID, adresse og kommune.\n- Søkere med eID klager digitalt i Min bostøtte. Klagen kommer da til kommunen i bostøttesystemet.\n- Søkere som har søkt på papir, sender klagen til Boligkontoret. Vi journalfører den i bostøttesystemet og oppretter den digitalt. Journalfør bare når klagen er kommet skriftlig. Gir du utsatt frist, noter det på terminen.\n- Vi vurderer klagen først: er den dokumentert, og er det en reell klage på vedtaket? Gjelder den noe søker selv kan få rettet, for eksempel feil inntekt meldt fra arbeidsgiver eller Nav, veileder vi søker om det (se «Søker mener inntekten er feil»). Skyldes vedtaket manglende opplysninger eller at biperson ikke var registrert på adressen, kan saken rettes (rettet sak). Ellers opplyser vi saken, bekrefter eller avkrefter det klager skriver, og sender klagen videre til Husbanken i bostøttesystemet.\n- Klager og vedlegg sendes aldri på e-post.',
   'For sene klager skal ikke avvises. De sendes Husbanken med årsaken til forsinkelsen. Klager som kommer mer enn ett år etter vedtaket, behandles ikke som klagesak, men forberedes og sendes likevel.',
   'Husbanken er klageinstans. Kommunen gir ikke medhold selv. Etter andre klagebehandling kan søker få saken prøvd i en uavhengig klagenemnd.'],
  'Veilederen 3.3; forvaltningsloven §§ 29 og 31; BOL 2.5.5', A + 'klage-pa-vedtak-om-bostotte/'),
@@ -215,8 +222,8 @@ Q = [
  ['- Henlegg: når søker vil trekke klagen, eller saksgrunnlaget mangler (send først varselbrev fra «Brev» i hurtigmenyen).\n- Slett: bare når klagen er registrert på feil person eller termin, og bare papirklager.\n- Trekk: søker kan selv trekke klagen i Min bostøtte før den er overført til Husbanken.'],
  'Veilederen 3.3', A + 'klage-pa-vedtak-om-bostotte/'),
 
-('klage', 'Kommunen eller Husbanken har registrert feil', 'feil registrert offentlig feil rettet sak v48',
- ['Har kommunen eller Husbanken registrert noe feil, eller latt være å registrere noe som sto i søknaden, kan Husbanken rette det, også etter klagefristen. Journalfør som klage og velg rettet sak.'],
+('klage', 'Rettet sak, og når kommunen eller Husbanken har registrert feil', 'feil registrert offentlig feil rettet sak v48 v09 hb 9.s.06 skjema',
+ ['Har kommunen eller Husbanken registrert noe feil, eller latt være å registrere noe som sto i søknaden, kan Husbanken rette det, også etter klagefristen. Journalfør som klage og velg rettet sak.', 'Rettet sak gjelder saker med V09 (manglende opplysninger eller dokumentasjon) eller V48 (biperson ikke registrert på adressen). Bruk [skjemaet for rettet sak, HB 9.S.06, utfylt for Lørenskog](https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Boligkontoret_/Skjemaer%20og%20s%C3%B8knader/Bost%C3%B8tte/Rettet%20sak%20HB%209.S.06%20L%C3%B8renskog.pdf?web=1). Oppgi alle felt som var feilmarkert eller feil registrert, og hva søker har levert, for eksempel husleie, antall rom og om oppvarming er inkludert. Send skjemaet til post@husbanken.no, merket «Bostøtte – rettet sak». Vedlegg som viser søkers navn, skal ikke sendes på e-post.'],
  'Veilederen 3.3', A + 'klage-pa-vedtak-om-bostotte/'),
 
 ('klage', 'Hva kan kommunen kontrollere, og når må søker varsles?', 'kontroll mistanke utleier posten facebook varsel paragraf 8',
