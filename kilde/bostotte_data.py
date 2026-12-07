@@ -73,8 +73,9 @@ Q = [
 ('husstand', 'Når kan Folkeregisteret overstyres?', 'overstyring overstyre folkeregisteret unntak flyttemelding',
  ['Husbanken kan i særlige tilfeller se bort fra Folkeregisteret og vurderer det i hver sak. Det krever dokumentasjon av den faktiske situasjonen. Eksempler fra veilederen:',
   '- søker er svekket av alder eller sykdom og har ikke fått meldt flytting\n- sosiale årsaker: sykdom eller død i nærmeste familie, traumatiske familieforhold, rehabilitering\n- institusjonsopphold har hindret søker i å ivareta sine interesser\n- én ektefelle flytter til omsorgsbolig: begge kan søke og få bostøtte\n- samlivsbrudd der en forelder nekter å skrive under flyttemelding for barnet, når det dokumenteres hvor barnet bor\n- husstandsmedlem i utlandet, når det dokumenteres at fraværet er varig\n- verge eller pårørende burde ha meldt flytting\n- en person nekter å melde flytting, når det er bevist at hun eller han har flyttet',
-  'At søker er innvandrer, er ikke nok i seg selv. Særlig dårlig kjennskap til norske regler kan vurderes.'],
- 'Veilederen 2.3.5; forskrift om bostøtte § 10', SO + 'overstyring-av-folkeregisteret/'),
+  'At søker er innvandrer, er ikke nok i seg selv. Særlig dårlig kjennskap til norske regler kan vurderes.',
+  'Samlivsbrudd og barn: Har den ene forelderen nektet å skrive under på flyttemeldingen, avviser Folkeregisteret meldingen. Folkeregisteret kan likevel endre adressen ved vedtak når barnet har bodd bare på den nye adressen i mer enn seks måneder, eller mest der i en periode på tolv måneder. Før det kan Husbanken overstyre i bostøttesaken når det dokumenteres hvor barnet faktisk bor.'],
+ 'Veilederen 2.3.5; forskrift om bostøtte § 10; Folkeregisterhåndboken § 6-5', SO + 'overstyring-av-folkeregisteret/'),
 
 ('husstand', 'Delt fast bosted eller samvær?', 'delt fast bosted barn samvær begge foreldre',
  ['Barn med delt fast bosted kan være med på begge foreldrenes søknad. Avtalen må være registrert i Folkeregisteret. Søker trenger ikke dokumentere den, Husbanken henter den selv. Hvor mye barnet overnatter hos hver, har ingen betydning.',
