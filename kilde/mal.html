@@ -173,7 +173,7 @@ function bygg() {
     if (!boks.checked) return;
     antall++;
     const valgte = m.valg.map((v, i) => [v, document.querySelector(`input[data-valg="${m.id}:${i}"]`).checked]).filter(x => x[1]).map(x => x[0][1]);
-    let tekst = m.tekst.slice();
+    let tekst = m.tekst.map(x => typeof x === 'string' ? x : (document.querySelector(`input[data-mod="${x.utenom}"]`).checked ? '' : x.t));
     if ($('takk').checked && tekst[0] && /^Takk for /.test(tekst[0])) tekst[0] = tekst[0].replace(/^Takk for [^.]*\.\s*/, '');
     tekst = tekst.filter(Boolean);
     avsnitt.push(...tekst, ...valgte);
@@ -219,7 +219,7 @@ $('visalle').addEventListener('click', () => {
     el.innerHTML = '<h2>Hele tekstbanken</h2>' + DATA.grupper.map(([g, navn]) => '<h3>' + esc(navn) + '</h3>' + DATA.moduler.filter(m => m.g === g).map(m => `
       <div class="tekst" style="border-top:1px solid #eee;padding-top:8px;margin-top:8px">
         <p><b>${esc(m.tittel)}</b></p>
-        ${m.tekst.map(avsnittHtml).join('')}
+        ${m.tekst.map(x => typeof x === 'string' ? x : x.t).map(avsnittHtml).join('')}
         ${m.valg.map(v => '<p style="margin-left:16px"><i>' + esc(v[0]) + ':</i> ' + inline(v[1]) + '</p>').join('')}
         <div class="passpaa"><b>Pass på:</b> ${m.pass ? inline(m.pass) : 'Ingen.'}<span class="kilde">Kilde: ${esc(m.kilde)}</span></div>
       </div>`).join('')).join('')
