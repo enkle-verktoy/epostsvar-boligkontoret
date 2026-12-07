@@ -303,7 +303,7 @@ M = [
  'kilde': 'BOL 2.5.5; bustøttelova; forvaltningsloven § 29.'},
 
 # ---------------- LEIETAKERE ----------------
-{'id': 'le-feil', 'g': 'leie', 'tittel': 'Feil eller skade i boligen', 'sok': 'feil skade vedlikehold lekkasje ovn varme ringeklokke mangel reparasjon',
+{'id': 'le-feil', 'g': 'leie', 'tittel': 'Feil eller skade i boligen', 'sok': 'feil skade vedlikehold lekkasje vannlekkasje ovn varme mangel reparasjon fikse',
  'tekst': [
   'Takk for beskjed.',
  ],
@@ -317,6 +317,21 @@ M = [
  ],
  'pass': 'Den som mottar henvendelsen, bestiller eller gir den videre til vedlikeholdsansvarlig. Større arbeider drøftes med fagansvarlig. Ikke lov dato for utbedring. Se BOL 2.3.2.',
  'kilde': 'Kommunens side «Praktisk hjelp med kommunal bolig»; BOL 2.3.2; BOL 3.1.1.'},
+
+{'id': 'le-praktisk', 'g': 'leie', 'tittel': 'Praktiske spørsmål: hva kan jeg sjekke selv?', 'sok': 'praktisk ringeklokke porttelefon vann stoppekran lekkasjestopper tett sluk avløp toalett røykvarsler batteri brannslukker elsykkel sparkesykkel lading søppel avfall storavfall roaf mugg fukt lufting temperatur komfyr komfyrvakt sikring kjøkkenvifte filter',
+ 'tekst': [
+  'Takk for henvendelsen. Som leietaker har du ansvar for det daglige vedlikeholdet inne i boligen. På kommunens side [Praktisk hjelp med kommunal bolig](%s) finner du råd om hva du kan sjekke selv, og når du skal si fra til oss.' % L['praktisk'],
+ ],
+ 'valg': [
+  ('Ringeklokke', 'Hører du ikke ringeklokken, sjekk først volumet ved å trykke to ganger på snakkeknappen. Sjekk gjerne også om ringeklokken hos naboen virker. Virker den fortsatt ikke, gi oss beskjed.'),
+  ('Ikke vann eller tett avløp', 'Har du ikke vann, sjekk om lekkasjestopperen har slått seg av. Er vasken eller toalettet tett, prøv først med stempel eller avløpsåpner. Hjelper ikke det, gi oss beskjed.'),
+  ('Komfyr og kjøkkenvifte', 'Virker ikke komfyren, sjekk komfyrvakten og sikringene. Er komfyren ødelagt, må du selv kjøpe ny. Trekker kjøkkenviften dårlig, rengjør filteret. Virker den fortsatt ikke, gi oss beskjed.'),
+  ('Røykvarsler, brannslukker og lading', 'Bytt batteri i røykvarsleren én gang i året. Er røykvarsleren gammel, kan du få en ny hos oss uten å betale for den. Sjekk at viseren på brannslukkeren står på grønt. Lad aldri elsykkel eller elsparkesykkel inne, og bruk bare originalladeren.'),
+  ('Fukt og mugg', 'Luft ofte og hold ventilene åpne. Temperaturen bør være mellom 20 og 22 grader, og møbler bør stå minst 10 cm fra ytterveggene. Mugg på glatte flater kan vaskes bort med klor.'),
+  ('Avfall og storavfall', 'Husholdningsavfall hentes av ROAF. Storavfall må du selv levere på en gjenvinningsstasjon. Ting som blir satt i fellesarealer, blir fjernet, og du må betale for det.'),
+ ],
+ 'pass': 'Henvisning og tips når leietaker kan løse det selv. Ved lekkasje eller andre feil som må utbedres, bruk «Feil eller skade i boligen» og gi saken videre til vedlikeholdsansvarlig (BOL 2.3.2).',
+ 'kilde': 'Kommunens side «Praktisk hjelp med kommunal bolig» (oppdatert 25.09.2026).'},
 
 {'id': 'le-skadedyr', 'g': 'leie', 'tittel': 'Skadedyr og veggedyr', 'sok': 'skadedyr veggedyr kakerlakk mus rotter insekter',
  'tekst': [
