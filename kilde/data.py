@@ -157,8 +157,9 @@ M = [
   ('Misfornøyd med hjelpen fra Nav', 'Vi forstår at det er tungt å stå uten fast bolig. Depositum og stønad til husleie er det Nav som avgjør, og det kan ikke vi endre. Fortell gjerne veilederen din i Nav hvordan situasjonen din er nå.', 'foran'),
   ('Barn i husstanden', 'Si fra til Nav at du har barn med deg.'),
   ('Videre hjelp til bolig', 'Når den akutte situasjonen er løst, kan du få hjelp til å finne en mer varig løsning. Kommunen kan gi råd og bistand til å skaffe bolig. Les gjerne mer på [kommunens side om hjelp til vanskeligstilte på boligmarkedet](%s).' % L['vanskelig']),
+  ('Sendt videre til markedskontakt (boligbistand)', 'Vi har gitt beskjed om henvendelsen din til markedskontakten vår. Markedskontakten tar kontakt med deg for å se på hvordan vi kan hjelpe deg med å skaffe bolig.'),
  ],
- 'pass': 'Ring personen hvis det er mulig. E-post alene er ikke nok når noen står uten sted å sove. Henvis til Nav samme dag og journalfør henvendelsen i KOBO. Hva innbyggere skal gjøre utenom Navs åpningstid, er ikke avklart (BOL 2.1.5).',
+ 'pass': 'Ring personen hvis det er mulig. E-post alene er ikke nok når noen står uten sted å sove. Henvis til Nav samme dag og journalfør henvendelsen i KOBO. Hva innbyggere skal gjøre utenom Navs åpningstid, er ikke avklart (BOL 2.1.5). Underpunktet «Sendt videre til markedskontakt»: registrer henvendelsen som boligbistandssak i KOBO og loggfør den før du gir beskjed til markedskontakt. Skriv kort i KOBO hva personen ber om og hva som er svart.',
  'kilde': 'Kommunens nettside «Midlertidig botilbud»; BOL 2.1.5; sosialtjenesteloven § 27.'},
 
 {'id': 'hj-miste', 'g': 'hjelp', 'tittel': 'Står i fare for å miste boligen', 'sok': 'utkastelse oppsigelse privat utleier miste bolig fravikelse',
@@ -168,21 +169,23 @@ M = [
  ],
  'valg': [
   ('Leietaker i kommunal bolig med restanse', 'Gjelder det ubetalt husleie til kommunen, ta kontakt med Nav så raskt som mulig. Har du spørsmål om hva du skylder, kan du ringe oss på %s.' % TLF),
+  ('Sendt videre til markedskontakt (boligbistand)', 'Vi har gitt beskjed om henvendelsen din til markedskontakten vår. Markedskontakten tar kontakt med deg for å se på hvordan vi kan hjelpe deg med å skaffe bolig.'),
  ],
- 'pass': 'En e-post der noen ber om hjelp til å beholde bolig, er en henvendelse kommunen skal ta stilling til (boligsosial lov § 7). Journalfør som boligbistandssak i KOBO. Er det under én måned til husstanden står uten fast bolig, kan søknadsskjemaet gis med en gang: kryss av for «Hjelp til å finne bolig selv» og underpunktet om under én måned. Gjelder det kommunal bolig og heving, se BOL 2.3.6.',
+ 'pass': 'En e-post der noen ber om hjelp til å beholde bolig, er en henvendelse kommunen skal ta stilling til (boligsosial lov § 7). Journalfør som boligbistandssak i KOBO. Er det under én måned til husstanden står uten fast bolig, kan søknadsskjemaet gis med en gang: kryss av for «Hjelp til å finne bolig selv» og underpunktet om under én måned. Gjelder det kommunal bolig og heving, se BOL 2.3.6. Underpunktet «Sendt videre til markedskontakt»: registrer henvendelsen som boligbistandssak i KOBO og loggfør den før du gir beskjed til markedskontakt. Skriv kort i KOBO hva personen ber om og hva som er svart.',
  'kilde': 'Boligsosial lov §§ 4, 6 og 7; veiledningskort for boligbistand; BOL 2.1.4; BOL 2.3.6.'},
 
 {'id': 'hj-finne', 'g': 'hjelp', 'tittel': 'Hjelp til å finne bolig selv (generell veiledning)', 'sok': 'boligbistand finne bolig privat leie finn depositum boliglogg markedskontakt',
  'tekst': [
   'Her er noen råd når du leter etter bolig selv:',
   '- Lag lagrede søk med varsel på Finn.no, og ta kontakt med utleiere så fort som mulig.\n- Får du økonomisk stønad fra Nav til husleien, må du avklare husleien med veilederen din før du skriver under leiekontrakt.\n- Depositum eller kommunal garanti søker du om hos Nav.\n- Du kan ha rett til [bostøtte fra Husbanken](%s) i den nye boligen.\n- Sjekk at boligen har røykvarsler, slokkeutstyr og trygg rømningsvei når du er på visning.\n- Bruk nettverket ditt, og fortell at du leter.\n- Start boligloggen som ligger vedlagt med en gang. Skriv dato, annonse, hvem du har kontaktet, visninger og svaret du fikk.' % L['hb_bs'],
-  {'t': 'Prøv å finne bolig selv i minst tre uker. Finner du ikke bolig i løpet av den tiden, kan du ta kontakt med oss igjen og sende med boligloggen.', 'utenom_valg': 'hj-finne:1'},
+  {'t': 'Prøv å finne bolig selv i minst tre uker. Finner du ikke bolig i løpet av den tiden, kan du ta kontakt med oss igjen og sende med boligloggen.', 'utenom_valg': ['hj-finne:1', 'hj-finne:2']},
  ],
  'valg': [
   ('Misfornøyd med hjelpen fra Nav', 'Vi forstår at det er tungt å stå uten fast bolig. Depositum og stønad til husleie er det Nav som avgjør, og det kan ikke vi endre. Fortell gjerne veilederen din i Nav hvordan situasjonen din er nå.', 'foran'),
   ('Har prøvd i tre uker, under én måned til de står uten bolig, eller ber tydelig om hjelp', 'Du kan søke om hjelp til å skaffe bolig. Bruk det vedlagte skjemaet «Søknad om hjelp til å skaffe eller beholde bolig», og legg ved boligloggen og eventuelle avslag. Send søknaden til Nav Lørenskog, Skårersletta 61, 1473 Lørenskog, merket «NAV – søknad om boligbistand».'),
+  ('Sendt videre til markedskontakt (boligbistand)', 'Vi har gitt beskjed om henvendelsen din til markedskontakten vår. Markedskontakten tar kontakt med deg for å se på hvordan vi kan hjelpe deg med å skaffe bolig.'),
  ],
- 'pass': 'Følg veiledningskortet: generell veiledning først, så egeninnsats i minst tre uker. Legg alltid ved [boligloggen](%s). [Søknadsskjemaet](%s) gis først når de har prøvd i tre uker, når det er under én måned til de står uten bolig, eller når personen tydelig ber om hjelp og vil søke. Krysser du av for underpunktet, faller avsnittet om å prøve i tre uker bort. Vurder om tipslisten passer; slett den i Outlook hvis ikke. Etter boligsosial lov § 7 har en anmodning om bistand ingen formkrav, og egeninnsatsen er ingen sperre. Ikke send interne henvisninger. Journalfør henvendelsen som boligbistandssak i KOBO.' % (INT['boliglogg'], INT['skjema_bb']),
+ 'pass': 'Følg veiledningskortet: generell veiledning først, så egeninnsats i minst tre uker. Legg alltid ved [boligloggen](%s). [Søknadsskjemaet](%s) gis først når de har prøvd i tre uker, når det er under én måned til de står uten bolig, eller når personen tydelig ber om hjelp og vil søke. Krysser du av for underpunktet, faller avsnittet om å prøve i tre uker bort. Vurder om tipslisten passer; slett den i Outlook hvis ikke. Etter boligsosial lov § 7 har en anmodning om bistand ingen formkrav, og egeninnsatsen er ingen sperre. Ikke send interne henvisninger. Journalfør henvendelsen som boligbistandssak i KOBO. Underpunktet «Sendt videre til markedskontakt»: registrer henvendelsen som boligbistandssak i KOBO og loggfør den før du gir beskjed til markedskontakt. Skriv kort i KOBO hva personen ber om og hva som er svart.' % (INT['boliglogg'], INT['skjema_bb']),
  'kilde': 'Veiledningskort for boligbistand; BOL 2.1.4; BOL 3.1.1 «Hvem kan hjelpe meg mens jeg venter?».'},
 
 # ---------------- STARTLÅN ----------------

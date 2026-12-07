@@ -176,11 +176,11 @@ function bygg() {
     const alle = m.valg.map((v, i) => [v, document.querySelector(`input[data-valg="${m.id}:${i}"]`).checked]).filter(x => x[1]).map(x => x[0]);
     alle.filter(v => v[2] === 'foran').forEach(v => { if (!foran.includes(v[1])) foran.push(v[1]); });
     const valgte = alle.filter(v => v[2] !== 'foran').map(v => v[1]);
-    const bort = x => (x.utenom && document.querySelector(`input[data-mod="${x.utenom}"]`).checked) || (x.utenom_valg && document.querySelector(`input[data-valg="${x.utenom_valg}"]`).checked);
+    const bort = x => (x.utenom && document.querySelector(`input[data-mod="${x.utenom}"]`).checked) || (x.utenom_valg && [].concat(x.utenom_valg).some(v => document.querySelector(`input[data-valg="${v}"]`).checked));
     let tekst = m.tekst.map(x => typeof x === 'string' ? x : (bort(x) ? '' : x.t));
     if ($('takk').checked && tekst[0] && /^Takk for /.test(tekst[0])) tekst[0] = tekst[0].replace(/^Takk for [^.]*\.\s*/, '');
     tekst = tekst.filter(Boolean);
-    avsnitt.push(...tekst, ...valgte);
+    avsnitt.push(...tekst, ...valgte.filter(v => !avsnitt.includes(v)));
     if (!tekst.length && !alle.length) adv.push(`«${m.tittel}»: kryss av for minst ett av underpunktene.`);
     if (m.pass || m.kilde) pass.push(`<div><b>${esc(m.tittel)}:</b> ${m.pass ? inline(m.pass) : ''}<span class="kilde">Kilde: ${esc(m.kilde)}</span></div>`);
   });
