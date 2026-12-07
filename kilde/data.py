@@ -70,8 +70,8 @@ M = [
 # ---------------- KOMMUNAL BOLIG ----------------
 {'id': 'kb-soke', 'g': 'kb', 'tittel': 'Hvordan søke kommunal bolig', 'sok': 'søke søknad kobo papir skjema bankid',
  'tekst': [
-  'Kommunal bolig er et tilbud til deg som ikke klarer å skaffe deg en egnet bolig selv eller med annen offentlig hjelp. For å søke må du være over 18 år og ha bodd i Lørenskog de siste tre årene. Du må også ha prøvd å finne bolig selv.',
-  'Du finner kravene og søknaden på kommunens side [Søke kommunal bolig](%s). Du søker enklest digitalt i [KOBO](%s).' % (L['kb'], L['kobo']) + ' Har du ikke BankID, kan du bruke papirskjemaet på samme side og sende det med dokumentasjon til Lørenskog kommune v/Boligkontoret, postboks 304, 1471 Lørenskog.',
+  'Kommunal bolig er et tilbud til deg som ikke klarer å skaffe deg en egnet bolig selv eller med annen offentlig hjelp. For å søke må du være over 18 år og som hovedregel ha bodd i Lørenskog de siste tre årene. Du må også ha prøvd å finne bolig selv.',
+  'Du finner vilkårene og søknaden på kommunens side [Søke kommunal bolig](%s). Du søker enklest digitalt i [KOBO](%s).' % (L['kb'], L['kobo']) + ' Har du ikke BankID, kan du bruke papirskjemaet på samme side og sende det med dokumentasjon til Lørenskog kommune v/Boligkontoret, postboks 304, 1471 Lørenskog.',
   'Vedtak fattes av Nav eller Tildelingskontoret. Får du innvilget kommunal bolig og det ikke finnes en ledig bolig som passer, settes du på venteliste. Vi kontakter deg når vi har en bolig.',
  ],
  'valg': [
@@ -83,15 +83,15 @@ M = [
 
 {'id': 'kb-botid', 'g': 'kb', 'tittel': 'Bor ikke i Lørenskog / kort botid', 'sok': 'flytte botid tre år unntak bor i annen kommune',
  'tekst': [
-  {'t': 'For å få kommunal bolig i Lørenskog må du ha bodd i kommunen de siste tre årene. Les gjerne mer på kommunens side [Søke kommunal bolig](%s).' % L['kb'], 'utenom': 'kb-soke'},
-  'Det kan gjøres unntak fra botidskravet ved spesielle forhold. Det vurderes når en søknad behandles, og vi kan ikke gi en forhåndsvurdering på e-post.',
+  {'t': 'Som hovedregel må du ha bodd i Lørenskog de siste tre årene for å få kommunal bolig. Les gjerne mer på kommunens side [Søke kommunal bolig](%s).' % L['kb'], 'utenom': 'kb-soke'},
+  'Det kan gjøres unntak fra hovedregelen om botid ved spesielle forhold. Det vurderes når en søknad behandles, og vi kan ikke gi en forhåndsvurdering på e-post.',
   'Flytter du til Lørenskog, må du skaffe bolig selv, enten ved å leie på det private markedet eller ved å kjøpe. Har du lav inntekt og høye boutgifter, kan du ha rett til [bostøtte fra Husbanken](%s).' % L['hb_bs'],
  ],
  'valg': [
   ('Akutt bosituasjon der de bor nå', 'Står du i fare for å miste boligen der du bor nå, er det kommunen og Nav-kontoret der du bor, som kan hjelpe deg.'),
   ('Spør også om startlån', 'For startlån har Lørenskog kommune som hovedregel krav om at du har bodd i kommunen i minst ett år. Les gjerne mer på kommunens side om [startlån](%s).' % L['startlan_k']),
  ],
- 'pass': 'Skriv ikke «selvsagt» og ikke at kommunen prioriterer «våre egne innbyggere». Botidskravet står på kommunens side «Søke kommunal bolig» og i retningslinjene (punkt 2). Vis til nettsiden; retningslinjene trenger ikke lenkes i svaret. Krysser du også av for «Hvordan søke kommunal bolig», faller første avsnitt bort, fordi botid og lenke står der. Skriv «du», ikke «man».',
+ 'pass': 'Skriv ikke «selvsagt» og ikke at kommunen prioriterer «våre egne innbyggere». Hovedregelen om botid står på kommunens side «Søke kommunal bolig» og i retningslinjene (punkt 2). Vis til nettsiden; retningslinjene trenger ikke lenkes i svaret. Krysser du også av for «Hvordan søke kommunal bolig», faller første avsnitt bort, fordi botid og lenke står der. Skriv «du», ikke «man».',
  'kilde': 'Retningslinjer for tildeling punkt 2 og 2.7; BOL 2.1.1; boligsosial lov § 3 (kommunen der personen oppholder seg).'},
 
 {'id': 'kb-status', 'g': 'kb', 'tittel': 'Status på søknad og venteliste', 'sok': 'status venteliste vedtak når',
