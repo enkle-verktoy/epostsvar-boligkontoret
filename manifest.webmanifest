@@ -1,7 +1,7 @@
 {
-  "name": "E-postsvar Boligkontoret",
-  "short_name": "E-postsvar",
-  "description": "Setter sammen svar på e-post til Boligkontoret fra tekstbanken.",
+  "name": "Boligkontoret: e-postsvar og bostøtte",
+  "short_name": "E-post og bostøtte",
+  "description": "Svar på e-post til Boligkontoret og oppslag i regelverket for bostøtte.",
   "lang": "no",
   "start_url": "./",
   "scope": "./",

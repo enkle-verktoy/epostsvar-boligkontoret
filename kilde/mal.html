@@ -49,6 +49,9 @@
   .advarsel { background:#FFF4E5; border:1px solid #F0C58A; border-radius:6px; padding:8px 10px; font-size:13px; margin-top:10px; }
   .huske { font-size:13px; margin:0; padding-left:18px; line-height:1.45; }
   footer { font-size:12px; color:var(--gra); padding:0 24px 20px; }
+  .faner { display:flex; gap:8px; padding:12px 24px 0; max-width:none; }
+  .faner a { flex:0 0 auto; min-width:150px; text-align:center; border:1px solid var(--linje); border-radius:6px; padding:8px 18px; font-weight:600; color:var(--bla); background:#fff; text-decoration:none; }
+  .faner a.aktiv { background:var(--bla); color:#fff; border-color:var(--bla); }
 </style>
 </head>
 <body>
@@ -56,6 +59,7 @@
   <h1>E-postsvar Boligkontoret</h1>
   <p>Kryss av for det henvendelsen gjelder. Svaret settes sammen til høyre og kopieres inn i Outlook. [Gule felt] fylles ut før du sender. Avslutt med signaturen «Bolig – med lenker».</p>
 </header>
+<nav class="faner"><a class="aktiv" aria-current="page" href="./">E-postsvar</a><a href="bostotte.html">Bostøtte</a></nav>
 <main>
 <section class="panel skjema" id="skjema">
   <div class="rad"><span>Hei</span><input type="text" id="navn" placeholder="fornavn (valgfritt)" autocomplete="off"></div>
@@ -90,7 +94,7 @@
 </section>
 </main>
 <section class="panel skjult" id="alle" style="margin:0 24px 20px"></section>
-<footer><span id="versjon"></span> <a href="bostotte.html" style="margin-left:10px;color:#0563C1">Bostøtte: oppslag for saksbehandlere</a> <button class="lys" id="visalle" style="margin-left:10px">Vis hele tekstbanken</button></footer>
+<footer><span id="versjon"></span> <button class="lys" id="visalle" style="margin-left:10px">Vis hele tekstbanken</button></footer>
 
 <script>
 const DATA = __DATA__;

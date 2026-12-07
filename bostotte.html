@@ -6,6 +6,7 @@
 <title>Bostøtte: oppslag for saksbehandlere</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#1F4E79">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="ikon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
@@ -16,7 +17,7 @@
   header h1 { margin:0; font-size:20px; font-weight:600; }
   header p { margin:4px 0 0; font-size:13px; opacity:.85; }
   header a { color:#fff; }
-  main { max-width:900px; margin:0 auto; padding:20px 24px; }
+  main { max-width:900px; margin:0 auto; padding:12px 24px 20px; }
   .sok { position:sticky; top:0; background:#F6F8FA; padding:8px 0 12px; z-index:2; }
   input[type=search] { width:100%; padding:10px 12px; border:1px solid var(--linje); border-radius:6px; font:inherit; font-size:16px; }
   .info { font-size:13px; color:var(--gra); margin-top:6px; display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; }
@@ -36,13 +37,17 @@
   .skjult { display:none; }
   .ingen { color:var(--gra); font-style:italic; }
   footer { font-size:12px; color:var(--gra); padding:10px 24px 24px; max-width:900px; margin:0 auto; }
+  .faner { display:flex; gap:8px; padding:12px 24px 0; max-width:900px; margin:0 auto; max-width:none; }
+  .faner a { flex:0 0 auto; min-width:150px; text-align:center; border:1px solid var(--linje); border-radius:6px; padding:8px 18px; font-weight:600; color:var(--bla); background:#fff; text-decoration:none; }
+  .faner a.aktiv { background:var(--bla); color:#fff; border-color:var(--bla); }
 </style>
 </head>
 <body>
 <header>
   <h1>Bostøtte: oppslag for saksbehandlere</h1>
-  <p>Korte svar fra Husbankens veileder i regelverk for bostøtte og BOL 2.5.5. Sjekk veilederen ved tvil. <a href="index.html">E-postsvar Boligkontoret</a></p>
+  <p>Korte svar fra Husbankens veileder i regelverk for bostøtte og BOL 2.5.5. Sjekk veilederen ved tvil.</p>
 </header>
+<nav class="faner"><a href="./">E-postsvar</a><a class="aktiv" aria-current="page" href="bostotte.html">Bostøtte</a></nav>
 <main>
   <div class="sok">
     <input type="search" id="sok" placeholder="Søk, for eksempel student, bokollektiv, folkeregistrert, inntektsgrense, klage" autocomplete="off" autofocus>
