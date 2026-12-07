@@ -91,7 +91,7 @@ M = [
  ],
  'valg': [
   ('Akutt bosituasjon der de bor nå', 'Står du i fare for å miste boligen der du bor nå, er det kommunen og Nav-kontoret der du bor, som kan hjelpe deg.'),
-  ('Spør også om startlån', 'Startlån er for deg som har langvarige problemer med å få lån i vanlig bank. Vi ser på om du er i målgruppen, om du har spart det du har hatt mulighet til, og om du kan betjene lånet over tid og fortsatt ha nok å leve av. I [lånevelgeren til Husbanken](%s) kan du sjekke om startlån kan passe for deg.\n\nSom hovedregel må du ha bodd i Lørenskog i minst ett år for å få startlån fra oss. Det kan gjøres unntak når du har sterk tilknytning til kommunen, for eksempel fast arbeid her, og det vurderes når søknaden behandles. Bor du i en annen kommune, anbefaler vi at du søker startlån der. Les gjerne mer på kommunens side om [startlån](%s).' % (L['hb_lanevelger'], L['startlan_k'])),
+  ('Spør også om startlån', 'Startlån er for deg som har langvarige problemer med å få lån i vanlig bank. Vi ser på om du er i målgruppen, om du har spart det du har hatt mulighet til, og om du kan betjene lånet over tid og fortsatt ha nok å leve av. Hos Husbanken kan du lese mer om [hvem startlån passer for, og hvordan du søker](%s).\n\nSom hovedregel må du ha bodd i Lørenskog i minst ett år for å få startlån fra oss. Det kan gjøres unntak når du har sterk tilknytning til kommunen, for eksempel fast arbeid her, og det vurderes når søknaden behandles. Bor du i en annen kommune, anbefaler vi at du søker startlån der. Les gjerne mer på kommunens side om [startlån](%s).' % (L['hb_sl'], L['startlan_k'])),
  ],
  'pass': 'Skriv ikke «selvsagt» og ikke at kommunen prioriterer «våre egne innbyggere». Hovedregelen om botid står på kommunens side «Søke kommunal bolig» og i retningslinjene (punkt 2). Vis til nettsiden; retningslinjene trenger ikke lenkes i svaret. Krysser du også av for «Hvordan søke kommunal bolig», faller første avsnitt bort, fordi botid og lenke står der. Skriv «du», ikke «man».',
  'kilde': 'Retningslinjer for tildeling punkt 2 og 2.7; BOL 2.1.1; boligsosial lov § 3 (kommunen der personen oppholder seg).'},
@@ -198,7 +198,7 @@ M = [
  'tekst': [
   'Startlån kan hjelpe deg som har langvarige problemer med å få lån i vanlig bank til å kjøpe egen bolig. Lånet kommer fra Husbanken, men det er kommunen som behandler søknaden.',
   'Vi ser på om du er i målgruppen, om du har spart det du har hatt mulighet til, og om du kan betjene lånet over tid og fortsatt ha nok å leve av. Hver søknad vurderes individuelt, og vi kan ikke gi en forhåndsvurdering på e-post.',
-  'Du søker digitalt hos Husbanken, og søknaden går automatisk til Lørenskog kommune: [Søk startlån (Husbanken)](%s). I [lånevelgeren til Husbanken](%s) kan du sjekke om startlån kan passe for deg. Les gjerne mer på kommunens side om [startlån](%s).' % (L['hb_sl'], L['hb_lanevelger'], L['startlan_k']),
+  'Du søker digitalt hos Husbanken, og søknaden går automatisk til Lørenskog kommune: [Søk startlån (Husbanken)](%s). Les gjerne mer på kommunens side om [startlån](%s).' % (L['hb_sl'], L['startlan_k']),
  ],
  'valg': SL_VILKAR + [
   ('Tilskudd', 'I noen saker kan startlån kombineres med tilskudd. Det vurderer vi når vi behandler søknaden, så du trenger ikke søke om det særskilt.'),
@@ -210,7 +210,7 @@ M = [
  'tekst': [
   'Takk for at du forteller om situasjonen din. Vi kan ikke vurdere på forhånd om du kan få startlån. Vurderingen gjøres når vi har mottatt søknaden og dokumentasjonen.',
   'For å få startlån må du ha langvarige problemer med å få lån i vanlig bank, og du må ha spart det du har hatt mulighet til. Du må også kunne betjene lånet over tid og fortsatt ha nok å leve av.',
-  'Mener du at du fyller vilkårene, kan du søke digitalt hos Husbanken: [Søk startlån (Husbanken)](%s). Der kan du også beskrive situasjonen din og legge ved dokumentasjon. I [lånevelgeren til Husbanken](%s) kan du sjekke om startlån kan passe for deg.' % (L['hb_sl'], L['hb_lanevelger']),
+  'Mener du at du fyller vilkårene, kan du søke digitalt hos Husbanken: [Søk startlån (Husbanken)](%s). Der kan du også beskrive situasjonen din og legge ved dokumentasjon.' % L['hb_sl'],
  ],
  'valg': SL_VILKAR + [
   ('Dokumentasjon som trengs', 'Vanligvis trenger vi siste skattemelding, de tre siste lønnsslippene eller dokumentasjon på ytelser fra Nav, oversikt over gjeld og egenkapital og dokumentasjon på botid. Alle voksne som skal bo i boligen, må være med i søknaden.'),
