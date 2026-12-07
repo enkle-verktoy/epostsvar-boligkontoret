@@ -175,7 +175,7 @@ function bygg() {
     antall++;
     const alle = m.valg.map((v, i) => [v, document.querySelector(`input[data-valg="${m.id}:${i}"]`).checked]).filter(x => x[1]).map(x => x[0]);
     alle.filter(v => v[2] === 'foran').forEach(v => { if (!foran.includes(v[1])) foran.push(v[1]); });
-    const valgte = alle.filter(v => v[2] !== 'foran').map(v => v[1]);
+    const valgte = alle.filter(v => v[2] !== 'foran').flatMap(v => v[1].split('\n\n'));
     const bort = x => (x.utenom && document.querySelector(`input[data-mod="${x.utenom}"]`).checked) || (x.utenom_valg && [].concat(x.utenom_valg).some(v => document.querySelector(`input[data-valg="${v}"]`).checked));
     let tekst = m.tekst.map(x => typeof x === 'string' ? x : (bort(x) ? '' : x.t));
     if ($('takk').checked && tekst[0] && /^Takk for /.test(tekst[0])) tekst[0] = tekst[0].replace(/^Takk for [^.]*\.\s*/, '');
@@ -225,7 +225,7 @@ $('visalle').addEventListener('click', () => {
       <div class="tekst" style="border-top:1px solid #eee;padding-top:8px;margin-top:8px">
         <p><b>${esc(m.tittel)}</b></p>
         ${m.tekst.map(x => typeof x === 'string' ? x : x.t).map(avsnittHtml).join('')}
-        ${m.valg.map(v => '<p style="margin-left:16px"><i>' + esc(v[0]) + ':</i> ' + inline(v[1]) + '</p>').join('')}
+        ${m.valg.map(v => '<p style="margin-left:16px"><i>' + esc(v[0]) + ':</i> ' + inline(v[1]).replace(/\n\n/g, '<br><br>') + '</p>').join('')}
         <div class="passpaa"><b>Pass på:</b> ${m.pass ? inline(m.pass) : 'Ingen.'}<span class="kilde">Kilde: ${esc(m.kilde)}</span></div>
       </div>`).join('')).join('')
       + '<h3>Kan legges til i alle svar</h3>' + DATA.felles.map(f => '<p><i>' + esc(f[1]) + ':</i> ' + inline(f[2]) + '</p>').join('');
