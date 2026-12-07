@@ -313,7 +313,7 @@ M = [
   ('Trenger mer informasjon', 'For at vi skal kunne hjelpe deg, ber vi deg sende adresse, leilighetsnummer og gjerne bilde av feilen.'),
   ('Akutt skade utenom åpningstid', 'Er det en akutt skade som ikke kan vente, for eksempel vannlekkasje, ring oss på %s. På kveld og i helger kontakter du %s. Steng stoppekranen mens du venter hvis det renner vann.' % (TLF, VAKT)),
   ('Gjelder fellesareal i borettslag eller sameie', 'Feil i fellesarealer, som oppgang, heis, vaskeri eller utearealer, meldes til styret eller vaktmesteren i borettslaget eller sameiet.'),
-  ('Hvitevarer', 'Hvitevarer, som komfyr og kjøleskap, er leietakers egne. Er de ødelagt, må du selv skaffe nye. Nav kan i noen tilfeller gi støtte.'),
+  ('Hvitevarer', 'Vi har ansvar for utstyr som hører til boligen og er utslitt. Hvitevarer, som komfyr og kjøleskap, og annet løsøre som ikke er med i leiekontrakten, er ditt eget. Er det ødelagt, må du selv skaffe nytt. Nav kan i noen tilfeller gi støtte.'),
   ('Tips om feilsøking', 'På kommunens side [Praktisk hjelp med kommunal bolig](%s) finner du råd om hva du kan sjekke selv, for eksempel ved tett sluk, strømbrudd eller kald bolig.' % L['praktisk']),
   ('Legger ved kjerneheftet', 'Vi legger ved et hefte med praktisk informasjon om å bo i kommunal bolig. Alle nye leietakere får nå heftet når de flytter inn, så det er ikke sikkert du har fått det tidligere. I heftet finner du blant annet hvem som har ansvar for hva, råd om inneklima og brannsikkerhet, hva du gjør ved skadedyr, og hva som gjelder når du flytter ut. Ta gjerne vare på det.'),
  ],
@@ -328,7 +328,7 @@ M = [
   ('Ringeklokke', 'Hører du ikke ringeklokken, sjekk først volumet ved å trykke to ganger på snakkeknappen. Sjekk gjerne også om ringeklokken hos naboen virker. Virker den fortsatt ikke, gi oss beskjed.'),
   ('Ikke vann eller tett avløp', 'Har du ikke vann, sjekk om lekkasjestopperen har slått seg av. Er vasken eller toalettet tett, prøv først med stempel eller avløpsåpner. Hjelper ikke det, gi oss beskjed.'),
   ('Komfyr og kjøkkenvifte', 'Virker ikke komfyren, sjekk komfyrvakten og sikringene. Er komfyren ødelagt, må du selv kjøpe ny. Trekker kjøkkenviften dårlig, rengjør filteret. Virker den fortsatt ikke, gi oss beskjed.'),
-  ('Røykvarsler, brannslukker og lading', 'Test røykvarsleren hver måned med testknappen, og bytt batteri én gang i året. Trenger du batteri eller ny røykvarsler, kan du få det hos oss. Sjekk at viseren på brannslukkeren står på grønt. Står den på rødt, gi oss beskjed. Lad aldri elsykkel eller elsparkesykkel inne, og bruk bare originalladeren.'),
+  ('Røykvarsler, brannslukker og lading', 'Test røykvarsleren hver måned med testknappen, og bytt batteri én gang i året. Trenger du batteri eller ny røykvarsler, kan du få det hos oss. Sjekk at viseren på brannslukkeren står på grønt. Står den på rødt, gi oss beskjed. Elsykkel og elsparkesykkel bør ikke lades inne. Må du lade inne, bruk originalladeren, ha laderen på et underlag som ikke kan brenne, og lad bare på dagtid mens du er hjemme.'),
   ('Fukt og mugg', 'Luft ofte og hold ventilene åpne. Temperaturen bør være mellom 20 og 22 grader, og møbler bør stå minst 10 cm fra ytterveggene. Mugg på glatte flater kan vaskes bort med klor. Går det ikke bort, gi oss beskjed. Er boligen kald, eller trekker det fra vinduene, gi oss også beskjed.'),
   ('Avfall og storavfall', 'Husholdningsavfall hentes av ROAF. Storavfall må du selv levere på en gjenvinningsstasjon. Ting som blir satt i fellesarealer, blir fjernet, og du må betale for det.'),
   ('Legger ved kjerneheftet', 'Vi legger ved et hefte med praktisk informasjon om å bo i kommunal bolig. Alle nye leietakere får nå heftet når de flytter inn, så det er ikke sikkert du har fått det tidligere. I heftet finner du blant annet hvem som har ansvar for hva, råd om inneklima og brannsikkerhet, hva du gjør ved skadedyr, og hva som gjelder når du flytter ut. Ta gjerne vare på det.'),
@@ -338,15 +338,17 @@ M = [
 
 {'id': 'le-skadedyr', 'g': 'leie', 'tittel': 'Skadedyr og veggedyr', 'sok': 'skadedyr veggedyr kakerlakk mus rotter insekter',
  'tekst': [
-  'Takk for at du sier fra. Vi bestiller skadedyrfirma og tar kontakt med deg for å avtale tid.',
-  'Meld også fra til innboforsikringen din. Ikke bruk insektmiddel selv, og ikke sett møbler eller andre ting ut i trapp eller fellesrom. Det kan spre problemet til naboene.',
+  'Takk for at du sier fra. Ikke bruk insektmiddel selv, og ikke sett møbler eller andre ting ut i trapp eller fellesrom. Det kan spre problemet til naboene.',
  ],
  'valg': [
+  ('Veggedyr', 'Det er du som leietaker som har ansvar for å bli kvitt veggedyr. Kontakt innboforsikringen din, den dekker ofte bekjempelsen. Har du ikke innboforsikring, eller dekker den ikke skadedyr, gi oss beskjed. Da sender vi et skadedyrfirma for å undersøke boligen. Er det veggedyr, kan du bestille bekjempelse selv, eller vi bestiller den og du får faktura.'),
+  ('Kakerlakker, mus eller rotter', 'I bygg som kommunen eier, er det vi som sørger for bekjempelsen. Vi bestiller skadedyrfirma og tar kontakt med deg for å avtale tid.'),
+  ('Bor i borettslag eller sameie', 'Bor du i borettslag eller sameie, er det borettslaget eller sameiet som har ansvar for å bekjempe kakerlakker, mus og rotter. Meld også fra til styret eller vaktmesteren der du bor.'),
   ('Veggedyr: mer informasjon', 'Les gjerne mer om veggedyr hos [Folkehelseinstituttet](%s).' % L['fhi_veggedyr']),
   ('Legger ved kjerneheftet', 'Vi legger ved et hefte med praktisk informasjon om å bo i kommunal bolig. Alle nye leietakere får nå heftet når de flytter inn, så det er ikke sikkert du har fått det tidligere. I heftet finner du blant annet hvem som har ansvar for hva, råd om inneklima og brannsikkerhet, hva du gjør ved skadedyr, og hva som gjelder når du flytter ut. Ta gjerne vare på det.'),
  ],
- 'pass': 'Se BOL 2.3.4 Veggedyr og kjerneheftet kapittel 6 og 7. Underpunktet «Legger ved kjerneheftet»: legg ved [Kjernehefte for leietakere (PDF)](%s) som vedlegg i e-posten. Lenken virker bare internt, så send aldri selve lenken.' % INT['kjernehefte'],
- 'kilde': 'BOL 2.3.4; BOL 3.1.1; kommunens side «Praktisk hjelp med kommunal bolig».'},
+ 'pass': 'Spør hva slags skadedyr det er. Veggedyr er leietakers ansvar gjennom innboforsikringen; vi sender firma for å undersøke bare når de ikke har forsikring eller den ikke dekker skadedyr. Kakerlakker, mus og rotter i bygg kommunen eier: vi bestiller. I borettslag og sameie bekjemper borettslaget eller sameiet, men henvendelsen skal likevel registreres hos oss. Skyldes skadedyrene noe som er leietakers ansvar, kan leietaker måtte betale. Se BOL 2.3.4 og kjerneheftet kapittel 6 og 7. Underpunktet «Legger ved kjerneheftet»: legg ved [Kjernehefte for leietakere (PDF)](%s) som vedlegg i e-posten. Lenken virker bare internt, så send aldri selve lenken.' % INT['kjernehefte'],
+ 'kilde': 'Kjernehefte for leietakere kapittel 3, 6 og 7; BOL 2.3.4; kommunens side «Praktisk hjelp med kommunal bolig».'},
 
 {'id': 'le-nokkel', 'g': 'leie', 'tittel': 'Nøkler og lås', 'sok': 'nøkkel lås mistet nøkkelbrikke systemnøkkel',
  'tekst': [
