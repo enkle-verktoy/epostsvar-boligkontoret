@@ -338,7 +338,7 @@ M = [
 
 {'id': 'le-skadedyr', 'g': 'leie', 'tittel': 'Skadedyr og veggedyr', 'sok': 'skadedyr veggedyr kakerlakk mus rotter insekter',
  'tekst': [
-  'Takk for at du sier fra. Ikke bruk insektmiddel selv, og ikke sett møbler eller andre ting ut i trapp eller fellesrom. Det kan spre problemet til naboene.',
+  'Takk for at du sier fra. Hvem som har ansvar for å bekjempe skadedyr, avhenger av hva slags skadedyr det er og hvor du bor. Uansett bør du ikke bruke insektmiddel selv eller sette møbler eller andre ting ut i trapp eller fellesrom. Det kan spre problemet til naboene.',
  ],
  'valg': [
   ('Veggedyr', 'Det er du som leietaker som har ansvar for å bli kvitt veggedyr. Kontakt innboforsikringen din, den dekker ofte bekjempelsen. Har du ikke innboforsikring, eller dekker den ikke skadedyr, gi oss beskjed. Da sender vi et skadedyrfirma for å undersøke boligen. Er det veggedyr, kan du bestille bekjempelse selv, eller vi bestiller den og du får faktura.'),
