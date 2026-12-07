@@ -208,7 +208,7 @@ M = [
  'pass': 'Gi generell veiledning om vilkårene, ikke en vurdering. Er det tydelig ut fra e-posten at et vilkår ikke er oppfylt, kryss av for det underpunktet: det skriver «kan se ut som», ikke at personen ikke fyller vilkårene. Lenken til søknaden skal alltid være med. Ikke skriv at noen «må» søke i en annen kommune. Gå ikke dypere inn i økonomien; det gjøres i saksbehandlingen.',
  'kilde': 'Tekstbank startlån 1.3, 1.4, 1.5, 6.2, 6.3 og 6.5; BOL 2.5.1; retningslinjer for startlån punkt 2.3, 2.4 og 2.6.'},
 
-{'id': 'sl-bytte', 'g': 'sl', 'tittel': 'Eier bolig (har startlån) og trenger større bolig', 'sok': 'bytte bolig større bolig eier bolig har startlån fra før selge kjøpe trangbodd flere barn husbanklån',
+{'id': 'sl-bytte', 'g': 'sl', 'tittel': 'Eier bolig og trenger større eller annen bolig', 'sok': 'bytte bolig større bolig eier bolig har startlån fra før banklån boliglån selge kjøpe trangbodd flere barn husbanklån',
  'tekst': [
   'Takk for at du forteller om situasjonen. Det er ingen regel om at man ikke kan få startlån fordi man har hatt startlån før, eller fordi man eier bolig i dag. Startlån kan også gis når boligen ikke lenger passer for husstanden, for eksempel når familien har blitt større.',
   'Vilkårene er de samme som første gang: du må ha langvarige problemer med å få lån i vanlig bank, ha brukt mulighetene du har til å spare, og kunne betjene lånet over tid og fortsatt ha nok å leve av. Vi kan ikke vurdere dette på forhånd på e-post.',
