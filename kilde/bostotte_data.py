@@ -206,7 +206,7 @@ Q = [
 
 # ---------- KLAGE OG KONTROLL ----------
 ('klage', 'Klage på vedtak', 'klage frist tre uker for sent ett år husbanken bodø digitalt',
- ['- Frist: tre uker fra søker mottok vedtaket. Klagen må være skriftlig og undertegnet, si hvilken termin den gjelder, og ha navn, fødselsnummer eller person-ID, adresse og kommune.\n- Journalfør i bostøttesystemet bare når du har fått klagen skriftlig. Gir du utsatt frist, noter det på terminen.\n- Opplys saken, legg ved dokumentasjon, bekreft eller avkreft det som står i klagen, og ta kopi til eget arkiv.\n- Send digitalt fra saksarkivet (Husbankens org.nr. 942 114 184), eller på papir til Husbanken, Postboks 1404, 8002 Bodø. Aldri på e-post.',
+ ['- Frist: tre uker fra søker mottok vedtaket. Klagen må være skriftlig og undertegnet, si hvilken termin den gjelder, og ha navn, fødselsnummer eller person-ID, adresse og kommune.\n- Journalfør i bostøttesystemet bare når du har fått klagen skriftlig. Gir du utsatt frist, noter det på terminen.\n- Opplys saken, legg ved dokumentasjon, bekreft eller avkreft det som står i klagen, og ta kopi til eget arkiv.\n- Send på papir til Husbanken, Postboks 1404, 8002 Bodø. Aldri på e-post. (Veilederen åpner også for sending fra kommunens saksarkiv, men Lørenskog bruker ikke Websak til bostøtte.)',
   'For sene klager skal ikke avvises. De sendes Husbanken med årsaken til forsinkelsen. Klager som kommer mer enn ett år etter vedtaket, behandles ikke som klagesak, men forberedes og sendes likevel.',
   'Husbanken er klageinstans. Kommunen gir ikke medhold selv. Etter andre klagebehandling kan søker få saken prøvd i en uavhengig klagenemnd.'],
  'Veilederen 3.3; forvaltningsloven §§ 29 og 31; BOL 2.5.5', A + 'klage-pa-vedtak-om-bostotte/'),
@@ -247,7 +247,7 @@ Q = [
 ('annet', 'Transport av bostøtte til kommunen', 'transport samtykke hb 9.s.30 utbetales til kommunen sosialhjelp',
  ['Bostøtten kan utbetales til kommunen når søker har gitt skriftlig, frivillig og informert samtykke, og kommunen dekker boutgiftene for samme periode. Bruk HB 9.S.30 Avtale om utbetaling av bostøtte. Samtykket kan trekkes tilbake når som helst.',
   'Transport kan ikke brukes til å dekke gammel husleierestanse. Kommunen sender månedlig avregning, og har søker fått mer i bostøtte enn i kommunal støtte, utbetales differansen til søker.',
-  'Brukes transport i Lørenskog i dag: [avklares, se BOL 2.5.5].'],
+  'Lørenskog bruker ikke transport av bostøtte i dag.'],
  'Veilederen 3.9; bustøttelova § 9', A + 'transport-av-bostotte/'),
 
 ('annet', 'Hva kan vi gi ut til Nav og andre?', 'taushetsplikt utlevering nav sosialtjeneste opplysninger paragraf 12',
@@ -261,8 +261,8 @@ Q = [
  'Veilederen kapittel 7', V + 'oversikt-over-vedtakskoder/'),
 
 ('annet', 'Kontakt med Husbanken', 'husbanken kontakt e-post telefon sikker post',
- ['Send sikker digital post fra saksarkivet, eller vanlig e-post uten personopplysninger (bruk ID-nummeret på saken). Telefon og kontaktinformasjon finner du i bostøttesystemet.',
-  'Kontaktperson mot Husbanken i Lørenskog: [avklares, se BOL 2.5.5].'],
+ ['Ring bostøttetelefonen, eller send vanlig e-post uten personopplysninger (bruk ID-nummeret på saken). Kontaktinformasjon finner du også i bostøttesystemet.',
+  'Lørenskog bruker Husbankens brukerservice for kommuner, bostøttetelefonen: 22 96 18 81.'],
  'Veilederen kapittel 8; BOL 2.5.5', V + 'dialog-med-husbanken/'),
 
 ('annet', 'Bostøttehjelperen (KI i bostøttesystemet)', 'bostøttehjelperen ki kunstig intelligens chatbot',
@@ -272,6 +272,6 @@ Q = [
 
 ('annet', 'Arkivering', 'arkiv arkivere papir dokumentasjon ettersendt',
  ['Kommunen skal arkivere alle dokumenter søker sender til kommunen, på papir og digitalt. Har kommunen etterlyst dokumentasjon, eller søker har ettersendt på papir, last den også opp i bostøttesystemet.',
-  'Sakstype i Websak og hvem som journalfører: [avklares, se BOL 2.5.5].'],
+  'Lørenskog legger ikke bostøttesaker i Websak. Dokumentasjon som kommer inn på papir eller e-post, lastes opp i bostøttesystemet. Hvordan papiroriginaler oppbevares: [avklares].'],
  'Veilederen kapittel 4; BOL 2.5.5', V + 'arkivering-og-kassasjon/'),
 ]
