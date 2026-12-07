@@ -1,0 +1,23 @@
+<div id="nyversjon" role="status" style="display:none;position:fixed;top:0;left:0;right:0;z-index:999;background:#FFF176;color:#1d2b36;padding:12px 16px;text-align:center;font:600 15px/1.4 system-ui,sans-serif;box-shadow:0 2px 6px rgba(0,0,0,.2);cursor:pointer">Tekstbanken er oppdatert. Trykk her for å laste inn på nytt.</div>
+<script>
+(function () {
+  const STEMPEL = "__STEMPEL__";
+  let sist = 0, ny = null;
+  async function sjekk() {
+    if (ny || Date.now() - sist < 60000) return;
+    sist = Date.now();
+    try {
+      const r = await fetch(location.pathname + '?sjekk=' + Date.now(), { cache: 'no-store' });
+      if (!r.ok) return;
+      const m = (await r.text()).match(/const STEMPEL = "([^"]+)"/);
+      if (m && m[1] !== STEMPEL) { ny = m[1]; document.getElementById('nyversjon').style.display = 'block'; }
+    } catch (e) { /* uten nett: prøv igjen senere */ }
+  }
+  document.getElementById('nyversjon').addEventListener('click', () => location.replace(location.pathname + '?v=' + encodeURIComponent(ny || Date.now())));
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') sjekk(); });
+  window.addEventListener('focus', sjekk);
+  window.addEventListener('pageshow', sjekk);
+  setInterval(sjekk, 600000);
+  setTimeout(sjekk, 5000);
+})();
+</script>
