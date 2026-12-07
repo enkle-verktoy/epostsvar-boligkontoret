@@ -83,7 +83,7 @@ M = [
 
 {'id': 'kb-botid', 'g': 'kb', 'tittel': 'Bor ikke i Lørenskog / kort botid', 'sok': 'flytte botid tre år unntak bor i annen kommune',
  'tekst': [
-  'For å få kommunal bolig i Lørenskog må du ha bodd i kommunen de siste tre årene. Kravet står i [kommunens retningslinjer for tildeling av kommunal utleiebolig](%s), punkt 2.' % L['retn_kb'],
+  'For å få kommunal bolig i Lørenskog må du ha bodd i kommunen de siste tre årene. Les gjerne mer på kommunens side [Søke kommunal bolig](%s).' % L['kb'],
   'Retningslinjene åpner for unntak ved spesielle forhold. Det vurderes når en søknad behandles, og vi kan ikke gi en forhåndsvurdering på e-post. Det er Nav eller Tildelingskontoret som fatter vedtak om kommunal bolig.',
   'Flytter du til Lørenskog, må du skaffe bolig selv, enten ved å leie på det private markedet eller ved å kjøpe. Har du lav inntekt og høye boutgifter, kan du ha rett til [bostøtte fra Husbanken](%s).' % L['hb_bs'],
  ],
@@ -91,7 +91,7 @@ M = [
   ('Akutt bosituasjon der de bor nå', 'Står du i fare for å miste boligen der du bor nå, er det kommunen og Nav-kontoret der du bor, som kan hjelpe deg.'),
   ('Spør også om startlån', 'For startlån har Lørenskog kommune som hovedregel krav om at du har bodd i kommunen i minst ett år. Les gjerne mer på kommunens side om [startlån](%s).' % L['startlan_k']),
  ],
- 'pass': 'Skriv ikke «selvsagt» og ikke at kommunen prioriterer «våre egne innbyggere». Botidskravet står i retningslinjene, og det er nok å vise til dem. Skriv «du», ikke «man».',
+ 'pass': 'Skriv ikke «selvsagt» og ikke at kommunen prioriterer «våre egne innbyggere». Botidskravet står på kommunens side «Søke kommunal bolig» og i retningslinjene (punkt 2). Vis til nettsiden; retningslinjene trenger ikke lenkes i svaret. Skriv «du», ikke «man».',
  'kilde': 'Retningslinjer for tildeling punkt 2 og 2.7; BOL 2.1.1; boligsosial lov § 3 (kommunen der personen oppholder seg).'},
 
 {'id': 'kb-status', 'g': 'kb', 'tittel': 'Status på søknad og venteliste', 'sok': 'status venteliste vedtak når',
