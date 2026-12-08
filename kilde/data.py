@@ -145,7 +145,7 @@ M = [
   'Du kan klage innen tre uker fra du fikk vedtaket. Klagen må være skriftlig og underskrevet, enten på papir eller digitalt med BankID. Skriv hvilket vedtak du klager på, hvilken endring du ønsker, og hvorfor. Legg gjerne ved nye opplysninger og dokumentasjon.',
  ],
  'valg': [
-  ('Klagen er mottatt', 'Vi har mottatt klagen din. Saken blir vurdert på nytt av den som fattet vedtaket. Blir vedtaket ikke endret, sendes klagen til kommunens klagenemnd, og du får beskjed om det.'),
+  ('Klagen er mottatt', 'Vi har mottatt klagen din. Saken blir vurdert på nytt av den som fattet vedtaket. Hvis vedtaket blir stående, sendes klagen videre til kommunens klagenemnd, og du får beskjed om det.'),
  ],
  'pass': 'Journalfør klagen i Websak og sjekk at den kom inn innen fristen. Gi den til den som fattet vedtaket (Nav eller Tildelingskontoret). Se BOL 2.1.1.',
  'kilde': 'Kommunens nettside «Søke kommunal bolig»; BOL 2.1.1; forvaltningsloven §§ 28, 29 og 33.'},
@@ -251,7 +251,7 @@ M = [
  ],
  'valg': [
   ('Søke på nytt', 'Du kan søke på nytt hvis situasjonen din endrer seg, for eksempel hvis inntekten øker varig eller gjelden går vesentlig ned.'),
-  ('Klagen er mottatt', 'Vi har mottatt klagen din, og den blir registrert på søknaden din. Vi har gitt beskjed til saksbehandleren din, som behandler klagen og tar kontakt med deg hvis det trengs flere opplysninger. Blir vedtaket ikke endret, sendes klagen til kommunens klagenemnd, og du får beskjed om det.'),
+  ('Klagen er mottatt', 'Vi har mottatt klagen din, og den blir registrert på søknaden din. Vi har gitt beskjed til saksbehandleren din, som behandler klagen og tar kontakt med deg hvis det trengs flere opplysninger. Hvis vedtaket blir stående, sendes klagen videre til kommunens klagenemnd, og du får beskjed om det.'),
  ],
  'pass': 'Spør de hvordan de klager: grunnteksten forteller at klagen kan lastes opp som vedlegg i søknaden hos Husbanken. Kommer klagen på e-post: kryss av for «Klagen er mottatt» (da faller forklaringen om hvordan man klager bort), registrer klagen i Startskudd og gi beskjed til saksbehandler. Se BOL 2.5.4.',
  'kilde': 'BOL 2.5.4; BOL 3.1.1.'},
