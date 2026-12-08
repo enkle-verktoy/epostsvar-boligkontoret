@@ -256,14 +256,14 @@ M = [
  'pass': 'Registrer klagen i Startskudd og gi beskjed til saksbehandler. Se BOL 2.5.4.',
  'kilde': 'BOL 2.5.4; BOL 3.1.1.'},
 
-{'id': 'sl-har-lan', 'g': 'sl', 'tittel': 'Har startlån: avdragsfrihet, rente, bytte bolig', 'sok': 'avdragsfrihet rente intrum innfri bytte bolig pant',
+{'id': 'sl-har-lan', 'g': 'sl', 'tittel': 'Har startlån: avdragsfrihet, rente, bytte bolig', 'sok': 'avdragsfrihet avdrag termin betale rente intrum innfri bytte bolig pant',
  'tekst': [
-  'Takk for henvendelsen. Vi har mottatt den og gir den til saksbehandler for startlån, som svarer deg.',
+  'Takk for henvendelsen. Vi har sendt den videre til kollegaene våre som jobber med startlån, og de svarer deg så snart de kan.',
  ],
  'valg': [
-  ('Søker avdragsfrihet', 'Søknad om avdragsfrihet må være skriftlig. Skriv hvorfor du trenger avdragsfrihet, og hvor lenge. Vi kan be om dokumentasjon, for eksempel siste skattemelding og oversikt over inntekt og gjeld.'),
+  ('Søker avdragsfrihet', 'Søknaden blir vurdert ut fra hele økonomien din. Har du ikke sendt det allerede, kan du gjerne svare på denne e-posten med:\n\n- hvorfor du trenger avdragsfrihet, og hvor lenge\n- oversikt over inntekten din, for eksempel lønn, pensjon eller utbetalinger fra Nav\n- oversikt over faste utgifter hver måned, for eksempel felleskostnader, strøm, forsikring og andre lån\n- siste skattemelding\n\nOversikt over inntekten din finner du på skatteetaten.no under «Meg selv» og «Inntekter og arbeidsforhold». Det gjør det lettere for oss å vurdere søknaden.'),
  ],
- 'pass': 'Avdragsfrihet, pant, innfrielse og rente behandles av saksbehandler for startlån (BOL 2.5.2 og 2.5.3). Henvendelsen må komme fra låntaker selv eller noen med fullmakt.',
+ 'pass': 'Svar ikke på selve spørsmålet om avdragsfrihet, rente, pant eller innfrielse. Send e-posten videre til kollegaene som jobber med startlån; de behandler dette (BOL 2.5.2 og 2.5.3). Kryss av for «Søker avdragsfrihet» når søknaden mangler begrunnelse eller opplysninger om inntekt og utgifter. Henvendelsen må komme fra låntaker selv eller noen med fullmakt.',
  'kilde': 'BOL 2.5.2; BOL 2.5.3.'},
 
 # ---------------- BOSTØTTE ----------------
