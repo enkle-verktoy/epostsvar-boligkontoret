@@ -251,7 +251,7 @@ M = [
  ],
  'valg': [
   ('Søke på nytt', 'Du kan søke på nytt hvis situasjonen din endrer seg, for eksempel hvis inntekten øker varig eller gjelden går vesentlig ned.'),
-  ('Klagen er mottatt', 'Vi har mottatt klagen din, og den blir registrert på søknaden din. Vi har gitt beskjed til saksbehandleren din. Saken blir vurdert på nytt. Blir vedtaket ikke endret, sendes klagen til kommunens klagenemnd, og du får beskjed om det.'),
+  ('Klagen er mottatt', 'Vi har mottatt klagen din, og den blir registrert på søknaden din. Vi har gitt beskjed til saksbehandleren din, som behandler klagen og tar kontakt med deg hvis det trengs flere opplysninger. Blir vedtaket ikke endret, sendes klagen til kommunens klagenemnd, og du får beskjed om det.'),
  ],
  'pass': 'Spør de hvordan de klager: grunnteksten forteller at klagen kan lastes opp som vedlegg i søknaden hos Husbanken. Kommer klagen på e-post: kryss av for «Klagen er mottatt» (da faller forklaringen om hvordan man klager bort), registrer klagen i Startskudd og gi beskjed til saksbehandler. Se BOL 2.5.4.',
  'kilde': 'BOL 2.5.4; BOL 3.1.1.'},
