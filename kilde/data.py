@@ -247,10 +247,10 @@ M = [
 
 {'id': 'sl-avslag', 'g': 'sl', 'tittel': 'Avslag: klage eller søke på nytt', 'sok': 'avslag klage søke på nytt',
  'tekst': [
-  {'t': 'Begrunnelsen for avslaget står i vedtaket. Du kan klage innen tre uker fra du fikk vedtaket. Klagen må være skriftlig, og du bør skrive hvorfor du mener vedtaket er feil. Du kan laste opp klagen som vedlegg i søknaden din. [Logg inn hos Husbanken](%s) og finn søknaden din der.' % L['hb_logginn'], 'utenom_valg': 'sl-avslag:1'},
+  {'t': 'Begrunnelsen for avslaget står i vedtaket. Du kan klage innen tre uker fra du fikk vedtaket. Klagen må være skriftlig, og du bør skrive hvorfor du mener vedtaket er feil. Du kan laste opp klagen som vedlegg i søknaden din. [Logg inn hos Husbanken](%s) og finn søknaden din der. Mens en klage er til behandling, kan du ikke sende ny søknad.' % L['hb_logginn'], 'utenom_valg': 'sl-avslag:1'},
  ],
  'valg': [
-  ('Søke på nytt', 'Du kan søke på nytt hvis situasjonen din endrer seg, for eksempel hvis inntekten øker varig eller gjelden går vesentlig ned. Mens en klage er til behandling, kan du ikke sende ny søknad.'),
+  ('Søke på nytt', 'Du kan søke på nytt hvis situasjonen din endrer seg, for eksempel hvis inntekten øker varig eller gjelden går vesentlig ned.'),
   ('Klagen er mottatt', 'Vi har mottatt klagen din, og den blir registrert på søknaden din. Vi har gitt beskjed til saksbehandleren din. Saken blir vurdert på nytt. Blir vedtaket ikke endret, sendes klagen til kommunens klagenemnd, og du får beskjed om det.'),
  ],
  'pass': 'Spør de hvordan de klager: grunnteksten forteller at klagen kan lastes opp som vedlegg i søknaden hos Husbanken. Kommer klagen på e-post: kryss av for «Klagen er mottatt» (da faller forklaringen om hvordan man klager bort), registrer klagen i Startskudd og gi beskjed til saksbehandler. Se BOL 2.5.4.',
