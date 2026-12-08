@@ -360,15 +360,18 @@ M = [
  'pass': 'Spør hva slags skadedyr det er. Veggedyr er leietakers ansvar gjennom innboforsikringen; vi sender firma for å undersøke bare når de ikke har forsikring eller den ikke dekker skadedyr. Kakerlakker, mus og rotter i bygg kommunen eier: vi bestiller. I borettslag og sameie bekjemper borettslaget eller sameiet, men henvendelsen skal likevel registreres hos oss. Skyldes skadedyrene noe som er leietakers ansvar, kan leietaker måtte betale. Se BOL 2.3.4 og kjerneheftet kapittel 6 og 7. Underpunktet «Legger ved kjerneheftet»: legg ved [Kjernehefte for leietakere (PDF)](%s) som vedlegg i e-posten. Lenken virker bare internt, så send aldri selve lenken.' % INT['kjernehefte'],
  'kilde': 'Kjernehefte for leietakere kapittel 3, 6 og 7; BOL 2.3.4; kommunens side «Praktisk hjelp med kommunal bolig».'},
 
-{'id': 'le-nokkel', 'g': 'leie', 'tittel': 'Nøkler og lås', 'sok': 'nøkkel lås mistet nøkkelbrikke systemnøkkel',
+{'id': 'le-nokkel', 'g': 'leie', 'tittel': 'Nøkler og lås', 'sok': 'pris koster nøkkel lås mistet nøkkelbrikke systemnøkkel',
  'tekst': [
-  'Vi kan bestille nye nøkler til deg. Nummerert systemnøkkel koster 500 kroner, og andre nøkler og nøkkelbrikker koster 200 kroner. Gi oss beskjed om hvilke nøkler du trenger, så tar vi kontakt når de er klare.',
+  'Mister du en nøkkel, må du betale for ny. Gi oss beskjed om hvilke nøkler du trenger, så bestiller vi dem og tar kontakt når de er klare.',
  ],
  'valg': [
+  ('Veiledende priser', 'Prisene er veiledende. En vanlig nøkkel eller brikke koster fra 200 kroner, og en nummerert systemnøkkel fra 500 kroner. Går nøkkelen også til oppgang, postkasse eller fellesrom i borettslaget eller sameiet, gjelder borettslagets eller sameiets pris. Den kan være høyere.'),
+  ('Egen pris', 'Den nye nøkkelen koster [beløp] kroner.'),
+  ('Tips om reservenøkkel', 'Det er lurt å ha en reservenøkkel til boligen og postkassen hos familie eller en nabo du stoler på.'),
   ('Har mistet alle nøkler', 'Har du mistet alle nøklene til boligen, må låsen byttes. Det bestiller og betaler du selv hos en låsesmed. Gi oss beskjed når det er gjort, og lever ett eksemplar av den nye nøkkelen til oss.'),
   ('Lås virker ikke', 'Takk for beskjed. Vi gir saken videre til vedlikeholdsansvarlig, som tar kontakt med deg.'),
  ],
- 'pass': 'Se BOL 2.2.3 Nøkkelhåndtering.',
+ 'pass': 'Pris er valgfritt. Kryss av for «Veiledende priser», bruk «Egen pris» når du vet hva akkurat denne nøkkelen koster, eller send svaret uten pris. Prisene følger prislisten i kjerneheftet (oktober 2026). Se BOL 2.2.3 Nøkkelhåndtering.',
  'kilde': 'Kommunens side «Praktisk hjelp med kommunal bolig»; BOL 2.2.3.'},
 
 {'id': 'le-faktura', 'g': 'leie', 'tittel': 'Husleie og faktura', 'sok': 'faktura husleie betale min side avtalegiro efaktura kopi utsette',
