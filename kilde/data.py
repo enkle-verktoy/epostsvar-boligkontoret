@@ -426,7 +426,7 @@ M = [
  'pass': 'Regn ut sluttdato: oppsigelse 10. mars gir slutt 31. mai. Tidligere avslutning avklares med fagansvarlig før du svarer ja; skriv ikke «vi er ikke så strenge». Se BOL 2.2.2. Underpunktet «Legger ved kjerneheftet»: legg ved [Kjernehefte for leietakere (PDF)](%s) som vedlegg i e-posten. Lenken virker bare internt, så send aldri selve lenken.' % INT['kjernehefte'],
  'kilde': 'Kommunens side «Leiekontrakt»; BOL 2.2.2; BOL 3.1.1.'},
 
-{'id': 'le-nabo', 'g': 'leie', 'tittel': 'Nabo, støy og bomiljø', 'sok': 'nabo støy bråk klage bomiljø trusler rus politi styret borettslag anonym',
+{'id': 'le-nabo', 'g': 'leie', 'tittel': 'Klage på nabo, støy og bomiljø', 'sok': 'nabo støy bråk klage bomiljø trusler rus politi styret borettslag anonym',
  'tekst': [
   {'t': 'Takk for at du sier fra. For at vi skal kunne følge opp klagen, trenger vi en skriftlig beskrivelse av:', 'utenom_valg': ['le-nabo:1', 'le-nabo:8']},
   {'t': '- hva som har skjedd\n- når og hvor det skjedde (dato og klokkeslett, eller hvor lenge det har pågått)\n- hvem klagen gjelder, hvis du vet det (adresse eller leilighetsnummer)\n- hvordan det påvirker deg\n- om du har tatt det opp med den det gjelder', 'utenom_valg': ['le-nabo:1', 'le-nabo:8']},
