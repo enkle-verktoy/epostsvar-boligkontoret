@@ -47,6 +47,7 @@ INT = {
  'husleietak': SP + 'Husleietak%20og%20boligtyper.docx?web=1',
  'veiledningskort': SP + 'Veiledningskort%20boligbistand.docx?web=1',
  'boligark': 'https://lorenskogkommune.sharepoint.com/:f:/r/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Boligkontoret_/Boligforvaltning/Innflyttinger%20og%20utflyttinger/Innflyttingsmappe%20%28maler%20og%20utskrift%29/Kildefiler%20%28redigerbare%29/Boligark%20Word?d=w5b0bbc2ad40a4cfea1fdc5ddf30e9ece&csf=1&web=1&e=Wlu0fH',
+ 'innflyttingsmappe': 'https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Forms/AllItems.aspx?id=%2Fsites%2FKIS%2DEiendomsforvaltning%2FDelte%20dokumenter%2FBoligkontoret%5F%2FBoligforvaltning%2FInnflyttinger%20og%20utflyttinger%2FInnflyttingsmappe%20%28maler%20og%20utskrift%29',
  'kjernehefte': 'https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Forms/AllItems.aspx?id=%2Fsites%2FKIS%2DEiendomsforvaltning%2FDelte%20dokumenter%2FBoligkontoret%5F%2FBoligforvaltning%2FInnflyttinger%20og%20utflyttinger%2FInnflyttingsmappe%20%28maler%20og%20utskrift%29%2F1%20Kjernehefte%2Epdf&parent=%2Fsites%2FKIS%2DEiendomsforvaltning%2FDelte%20dokumenter%2FBoligkontoret%5F%2FBoligforvaltning%2FInnflyttinger%20og%20utflyttinger%2FInnflyttingsmappe%20%28maler%20og%20utskrift%29',
 }
 TLF = 'telefon 67 49 50 41 (hverdager kl. 10.00 til 14.00)'
@@ -122,7 +123,7 @@ M = [
   ('Borettslag godkjenner ny beboer', 'Boligen ligger i et borettslag. Når noen flytter inn i et borettslag, må styret godkjenne den nye beboeren. Det sørger vi for, og du trenger ikke gjøre noe. Styret kan bruke opptil en måned på å svare, så innflyttingsdatoen avhenger av når godkjenningen er på plass. Vi gir deg beskjed så snart vi vet datoen.'),
   ('Husleie og bostøtte', 'Husleien er [beløp] kroner i måneden. Har du lav inntekt, kan du ha rett til [bostøtte fra Husbanken](%s). Du kan sjekke om du kan få bostøtte i [bostøttekalkulatoren](%s), og søke på [husbanken.no](%s).' % (L['hb_bs'], L['hb_kalk'], L['hb_bs'])),
  ],
- 'pass': 'Sjekk dato for innflytting og om boligen ligger i borettslag før du svarer. Se BOL 2.2.2 Inn- og utflytting.',
+ 'pass': 'Sjekk dato for innflytting og om boligen ligger i borettslag før du svarer. Følg innflyttingsrutinen BOL 2.2.2 Inn- og utflytting, og bruk [innflyttingsmappen](%s) (maler og utskrift) ved signering og innflytting.' % INT['innflyttingsmappe'],
  'kilde': 'BOL 2.1.1 (innsøking i borettslag); BOL 2.2.2; leiekontrakten (innboforsikring).'},
 
 {'id': 'kb-fornye', 'g': 'kb', 'tittel': 'Fornye leiekontrakt', 'sok': 'fornye ny kontrakt utløp forlenge',
