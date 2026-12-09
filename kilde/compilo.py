@@ -24,3 +24,6 @@ def lenk(t):
             ut += sep + ('[%s](%s)' % (nr, url(nr)) if nr in BOL else nr)
         return ut
     return _RX.sub(sub, t)
+
+def doc(i):
+    return 'https://x09.ksx.no/system.php?item=%d%s' % (i, OK)

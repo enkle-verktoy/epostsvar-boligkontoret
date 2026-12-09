@@ -2,6 +2,7 @@
 # Kilde: BOL 3.1.1 Henvendelser til Boligkontoret (revidert 9.12.2026), justert etter tekstbanken for e-postsvar.
 # Format: [lenketekst](url), linjer som starter med "- " blir punktliste.
 import data
+import compilo as _cc
 L, INT, TLF, VAKT = data.L, data.INT, data.TLF, data.VAKT
 
 C = lambda i: 'https://x09.ksx.no/system.php?item=' + i + '&ok=pjzhfvtb2rn0d8w'
@@ -160,8 +161,9 @@ Q = [
 
 # ---------- FEIL ----------
 ('feil', 'Noe er ødelagt i boligen', 'feil skade reparasjon vedlikehold',
- ['Feil inne i boligen meldes på e-post til boligkontoret@lorenskog.kommune.no med adresse og gjerne bilde. Haster det, kan de ringe oss i telefontiden.',
-  'Feil i fellesarealer i borettslag eller sameie meldes til styret eller vaktmesteren.'],
+ ['Feil inne i boligen er Boligkontorets ansvar. Spør hva som er feil, hvor i boligen, om det haster og når leietaker kan nås. Kan leietaker ordne det selv med veiledning, oppfordre til det. Ellers registrerer du bestillingen i [Famac](%s) (Utleie › Leieobjekter › Aktiviteter › Ny aktivitet, ansvarlig: vedlikeholdsansvarlig). Ikke lov dato for utbedring.' % _cc.doc(34376),
+  'Haster det, for eksempel vannlekkasje: ring leverandøren i tillegg og sett prioritet «høy» eller «kritisk». Leietaker kan også sende e-post til boligkontoret@lorenskog.kommune.no med adresse og gjerne bilde.',
+  'Fellesarealer i borettslag eller sameie: styret eller vaktmesteren. Fellesarealer i kommunale bygg: Eiendom, meldes som avvik i Famac.'],
  'BOL 3.1.1; BOL 2.3.2', R311),
 ('feil', 'Akutt skade på kveld eller i helg', 'akutt vannlekkasje vakt kveld helg',
  ['Akutt skade som ikke kan vente til neste virkedag: Bygg- og eiendomsvakt, 91 30 11 89. Ved lekkasje: steng stoppekranen først.'],

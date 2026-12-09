@@ -2,6 +2,8 @@
 # Format i tekst: [lenketekst](url) = lenke, [Gult felt] = fylles ut, linjer som starter med "- " = punktliste.
 
 K = 'https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/'
+import compilo as _cmp
+_cd = _cmp.doc
 L = {
  'kb': K + 'kommunale-boliger/soke-kommunal-bolig/',
  'kobo': 'https://kommunalbolig.husbanken.no/?behandlingsansvarlig=842566142',
@@ -335,15 +337,16 @@ M = [
   'Takk for beskjed.',
  ],
  'valg': [
-  ('Sendt videre til vedlikehold', 'Vi har gitt saken videre til vedlikeholdsansvarlig, som tar kontakt med deg for å avtale tid.'),
-  ('Trenger mer informasjon', 'For at vi skal kunne hjelpe deg, ber vi deg sende adresse, leilighetsnummer og gjerne bilde av feilen.'),
+  ('Bestilt utbedring', 'Vi har registrert saken og bestilt utbedring. Du blir kontaktet for å avtale tid.'),
+  ('Trenger mer informasjon', 'For at vi skal kunne hjelpe deg, ber vi deg sende adresse og leilighetsnummer, hva som er feil og hvor i boligen, om det haster, og når vi kan nå deg. Legg gjerne ved bilde av feilen.'),
   ('Akutt skade utenom åpningstid', 'Er det en akutt skade som ikke kan vente, for eksempel vannlekkasje, ring oss på %s. På kveld og i helger kontakter du %s. Steng stoppekranen mens du venter hvis det renner vann.' % (TLF, VAKT)),
   ('Gjelder fellesareal i borettslag eller sameie', 'Feil i fellesarealer, som oppgang, heis, vaskeri eller utearealer, meldes til styret eller vaktmesteren i borettslaget eller sameiet.'),
   ('Hvitevarer', 'Vi har ansvar for utstyr som hører til boligen og er utslitt. Hvitevarer, som komfyr og kjøleskap, og annet løsøre som ikke er med i leiekontrakten, er ditt eget. Er det ødelagt, må du selv skaffe nytt. Nav kan i noen tilfeller gi støtte.'),
   ('Tips om feilsøking', 'På kommunens side [Praktisk hjelp med kommunal bolig](%s) finner du råd om hva du kan sjekke selv, for eksempel ved tett sluk, strømbrudd eller kald bolig.' % L['praktisk']),
   ('Legger ved kjerneheftet', 'Vi legger ved et hefte med praktisk informasjon om å bo i kommunal bolig. Alle nye leietakere får nå heftet når de flytter inn, så det er ikke sikkert du har fått det tidligere. I heftet finner du blant annet hvem som har ansvar for hva, råd om inneklima og brannsikkerhet, hva du gjør ved skadedyr, og hva som gjelder når du flytter ut. Ta gjerne vare på det.'),
+  ('Gjelder fellesareal i kommunalt bygg', 'Gjelder feilen oppgang, fellesrom eller utearealer i et bygg kommunen eier, gir vi beskjed videre til dem som har ansvaret for bygget.'),
  ],
- 'pass': 'Den som mottar henvendelsen, bestiller eller gir den videre til vedlikeholdsansvarlig. Større arbeider drøftes med fagansvarlig. Ikke lov dato for utbedring. Se BOL 2.3.2. Underpunktet «Legger ved kjerneheftet»: legg ved [Kjernehefte for leietakere (PDF)](%s) som vedlegg i e-posten. Lenken virker bare internt, så send aldri selve lenken.' % INT['kjernehefte'],
+ 'pass': 'Den som tar imot henvendelsen, bestiller. Avklar hva som er feil, hvor i boligen og om det haster; kan leietaker ordne det selv med veiledning, oppfordre til det. Registrer bestillingen i [Famac](%s): Utleie › Leieobjekter › søk opp boligen › Aktiviteter › Ny aktivitet. Tagg «Boligkontoret» (og «brann» eller «elektro» ved behov), kategori Drift, ansvarlig alltid vedlikeholdsansvarlig, utførende Drift eller leverandør fra [avtalekatalogen](%s), skriv når leietaker kan nås. Haster det, for eksempel vannlekkasje: ring leverandøren i tillegg og sett prioritet «høy» eller «kritisk». Større arbeid drøftes med fagansvarlig. Ansvar: inne i boligen er det Boligkontoret; bygning og fellesareal i borettslag eller sameie er styret (se boligarket og [kontaktlisten](%s)); i kommunale bygg er det Eiendom, og saken meldes som avvik i Famac ([veileder](%s)). Ikke lov dato for utbedring. Se BOL 2.3.2.' % (_cd(34376), _cd(34507), _cd(34484), _cd(33398)) + ' Underpunktet «Legger ved kjerneheftet»: legg ved [Kjernehefte for leietakere (PDF)](%s) som vedlegg i e-posten. Lenken virker bare internt, så send aldri selve lenken.' % INT['kjernehefte'],
  'kilde': 'Kommunens side «Praktisk hjelp med kommunal bolig»; BOL 2.3.2; BOL 3.1.1.'},
 
 {'id': 'le-praktisk', 'g': 'leie', 'tittel': 'Praktiske spørsmål: hva kan jeg sjekke selv?', 'sok': 'praktisk ringeklokke porttelefon vann stoppekran lekkasjestopper tett sluk avløp toalett røykvarsler batteri brannslukker elsykkel sparkesykkel lading søppel avfall storavfall roaf mugg fukt lufting temperatur komfyr komfyrvakt sikring kjøkkenvifte filter',
@@ -360,7 +363,7 @@ M = [
   ('Legger ved kjerneheftet', 'Vi legger ved et hefte med praktisk informasjon om å bo i kommunal bolig. Alle nye leietakere får nå heftet når de flytter inn, så det er ikke sikkert du har fått det tidligere. I heftet finner du blant annet hvem som har ansvar for hva, råd om inneklima og brannsikkerhet, hva du gjør ved skadedyr, og hva som gjelder når du flytter ut. Ta gjerne vare på det.'),
   ('Legger ved boligarket', 'Vi legger ved boligarket for boligen din. Der finner du praktisk informasjon om stedet du bor, for eksempel avtaler borettslaget eller sameiet har om TV og internett.'),
  ],
- 'pass': 'Henvisning og tips når leietaker kan løse det selv. Ved lekkasje eller andre feil som må utbedres, bruk «Feil eller skade i boligen» og gi saken videre til vedlikeholdsansvarlig (BOL 2.3.2). Underpunktet «Legger ved kjerneheftet»: legg ved [Kjernehefte for leietakere (PDF)](%s) som vedlegg i e-posten. Lenken virker bare internt, så send aldri selve lenken.' % INT['kjernehefte'],
+ 'pass': 'Henvisning og tips når leietaker kan løse det selv. Ved lekkasje eller andre feil som må utbedres, bruk «Feil eller skade i boligen» og registrer bestillingen i Famac (BOL 2.3.2). Underpunktet «Legger ved kjerneheftet»: legg ved [Kjernehefte for leietakere (PDF)](%s) som vedlegg i e-posten. Lenken virker bare internt, så send aldri selve lenken.' % INT['kjernehefte'],
  'kilde': 'Kommunens side «Praktisk hjelp med kommunal bolig» (oppdatert 25.09.2026); Innflyttingsmappen: Kjernehefte for leietakere (Compilo 34395).'},
 
 {'id': 'le-skadedyr', 'g': 'leie', 'tittel': 'Skadedyr og veggedyr', 'sok': 'skadedyr veggedyr kakerlakk mus rotter insekter',
