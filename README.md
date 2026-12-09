@@ -6,3 +6,10 @@ Verktøy for å sette sammen svar på henvendelser til Boligkontorets felles e-p
 - Endre tekst i `kilde/data.py`, kjør `python3 kilde/bygg.py`, og send inn begge filene.
 - `bostotte.html` er oppslagsarket om bostøtte for saksbehandlere. Det bygges fra `kilde/bostotte_data.py` med `python3 kilde/bygg_bostotte.py`.
 - Ingen personopplysninger.
+
+## Nytt siden sist
+
+`nytt.txt` styrer meldingen i den gule stripen og listen «Nytt siden sist» nederst på begge sidene.
+Én endring per linje, nyeste øverst, med dato først: `9.12.2026 Kort beskrivelse`.
+Øverste linje vises i stripen hos dem som har verktøyet åpent. Linjer som begynner med `#`, vises ikke.
+Fila kan redigeres direkte på github.com (blyanten), og endringen er ute etter et par minutter.
