@@ -389,7 +389,7 @@ M = [
   ('Egen pris', 'Den nye nøkkelen koster [beløp] kroner.'),
   ('Tips om reservenøkkel', 'Det er lurt å ha en reservenøkkel til boligen og postkassen hos familie eller en nabo du stoler på.'),
   ('Har mistet alle nøkler', 'Har du mistet alle nøklene til boligen, må låsen byttes. Det bestiller og betaler du selv hos en låsesmed. Gi oss beskjed når det er gjort, og lever ett eksemplar av den nye nøkkelen til oss.'),
-  ('Lås virker ikke', 'Takk for beskjed. Vi gir saken videre til vedlikeholdsansvarlig, som tar kontakt med deg.'),
+  ('Lås virker ikke', 'Takk for beskjed. Vi registrerer saken og bestiller utbedring, og du blir kontaktet for å avtale tid.'),
  ],
  'pass': 'Pris er valgfritt. Kryss av for «Veiledende priser», bruk «Egen pris» når du vet hva akkurat denne nøkkelen koster, eller send svaret uten pris. Prisene følger prislisten i kjerneheftet (oktober 2026). Se BOL 2.2.3 Nøkkelhåndtering.',
  'kilde': 'Kommunens side «Praktisk hjelp med kommunal bolig»; BOL 2.2.3.'},
