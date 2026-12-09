@@ -17,11 +17,11 @@ SIDER = [
       sok='Søk, for eksempel husleie, nøkkel, startlån, klage, veggedyr',
       ingen=f'Ingen treff. Prøv et annet ord, eller se <a href="{OK311}" target="_blank" rel="noopener">BOL 3.1.1</a> i Compilo.',
       versjon='Telefon: oppslag for Boligkontoret, oppdatert {d}. Bygger på BOL 3.1.1 Henvendelser til Boligkontoret og tekstbanken for e-postsvar.'),
- dict(modul='enkeltvedtak_data', fil='enkeltvedtak.html', fane='Enkeltvedtak', tittel='Enkeltvedtak: boligbistand etter boligsosial lov',
-      ingress='Utkast. Saksbehandling av anmodning om boligbistand etter boligsosial lov §§ 6 og 7. Gule felt er ikke avklart ennå.',
+ dict(modul='enkeltvedtak_data', fil='enkeltvedtak.html', fane='Enkeltvedtak', tittel='Enkeltvedtak: boligbistand etter boligsosialloven',
+      ingress='Utkast. Saksbehandling av anmodning om boligbistand etter boligsosialloven §§ 6 og 7. Gule felt er ikke avklart ennå.',
       sok='Søk, for eksempel anmodning, vurdering, begrunnelse, klage, Statsforvalteren',
-      ingen='Ingen treff. Prøv et annet ord, eller les <a href="https://lovdata.no/lov/2022-12-20-131" target="_blank" rel="noopener">boligsosial lov</a>.',
-      versjon='Enkeltvedtak: boligbistand etter boligsosial lov, utkast oppdatert {d}. Bygger på boligsosial lov, forvaltningsloven, veiledningskortet for boligbistand og Statsforvalterens materiell.'),
+      ingen='Ingen treff. Prøv et annet ord, eller les <a href="https://lovdata.no/lov/2022-12-20-121" target="_blank" rel="noopener">boligsosialloven</a>.',
+      versjon='Enkeltvedtak: boligbistand etter boligsosialloven, utkast oppdatert {d}. Bygger på boligsosialloven, forvaltningsloven, veiledningskortet for boligbistand og Statsforvalterens materiell.'),
 ]
 
 for side in SIDER:

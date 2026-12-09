@@ -1,3 +1,4 @@
+10.12.2026 Enkeltvedtak: kontrollert mot lovteksten, rettet lenke til loven og lagt til hvem som er vanskeligstilt og hvem som har rett til bistand
 9.12.2026 Ny fane «Enkeltvedtak» (utkast): boligbistand etter boligsosial lov
 9.12.2026 Feil og skader: følger BOL 2.3.2, med bestilling i Famac
 9.12.2026 Alle henvisninger til BOL-rutiner lenker nå til Compilo
