@@ -1,3 +1,4 @@
+9.12.2026 Ny fane «Enkeltvedtak» (utkast): boligbistand etter boligsosial lov
 9.12.2026 Feil og skader: følger BOL 2.3.2, med bestilling i Famac
 9.12.2026 Alle henvisninger til BOL-rutiner lenker nå til Compilo
 9.12.2026 Ny fane «Telefon»: oppslag når noen ringer, bygd på BOL 3.1.1

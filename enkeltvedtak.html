@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enkeltvedtak: boligbistand etter boligsosial lov</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1F4E79">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root { --bla:#1F4E79; --lysbla:#EEF3F8; --gra:#595959; --linje:#D0D7DE; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: Calibri, "Segoe UI", Arial, sans-serif; color:#222; background:#F6F8FA; font-size:15px; }
+  header { background:var(--bla); color:#fff; padding:14px 24px; }
+  header h1 { margin:0; font-size:20px; font-weight:600; }
+  header p { margin:4px 0 0; font-size:13px; opacity:.85; }
+  header a { color:#fff; }
+  main { max-width:900px; margin:0 auto; padding:12px 24px 20px; }
+  .sok { position:sticky; top:0; background:#F6F8FA; padding:8px 0 12px; z-index:2; }
+  input[type=search] { width:100%; padding:10px 12px; border:1px solid var(--linje); border-radius:6px; font:inherit; font-size:16px; }
+  .info { font-size:13px; color:var(--gra); margin-top:6px; display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+  .info button { background:none; border:0; color:#0563C1; cursor:pointer; font:inherit; padding:0; }
+  h2 { font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--gra); margin:22px 0 6px; }
+  details { background:#fff; border:1px solid var(--linje); border-radius:8px; margin-bottom:8px; }
+  summary { cursor:pointer; padding:10px 14px; font-weight:600; color:var(--bla); list-style:none; }
+  summary::-webkit-details-marker { display:none; }
+  summary::before { content:'▸'; display:inline-block; width:16px; color:var(--gra); }
+  details[open] summary::before { content:'▾'; }
+  .svar { padding:0 16px 12px 30px; line-height:1.45; }
+  .svar p { margin:0 0 8px; }
+  .svar ul { margin:0 0 8px; padding-left:20px; }
+  .svar a { color:#0563C1; }
+  .svar mark { background:#FFF176; padding:0 1px; }
+  .kilde { font-size:12px; color:var(--gra); border-top:1px solid #eee; padding-top:6px; margin-top:6px; }
+  .skjult { display:none; }
+  .ingen { color:var(--gra); font-style:italic; }
+  footer { font-size:12px; color:var(--gra); padding:10px 24px 24px; max-width:900px; margin:0 auto; }
+  .faner { display:flex; gap:8px; padding:12px 24px 0; max-width:900px; margin:0 auto; max-width:none; }
+  .faner a { flex:0 0 auto; min-width:150px; text-align:center; border:1px solid var(--linje); border-radius:6px; padding:8px 18px; font-weight:600; color:var(--bla); background:#fff; text-decoration:none; }
+  .faner a.aktiv { background:var(--bla); color:#fff; border-color:var(--bla); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Enkeltvedtak: boligbistand etter boligsosial lov</h1>
+  <p>Utkast. Saksbehandling av anmodning om boligbistand etter boligsosial lov §§ 6 og 7. Gule felt er ikke avklart ennå.</p>
+</header>
+<nav class="faner"><a href="./">E-postsvar</a><a href="telefon.html">Telefon</a><a href="bostotte.html">Bostøtte</a><a class="aktiv" aria-current="page" href="enkeltvedtak.html">Enkeltvedtak</a></nav>
+<main>
+  <div class="sok">
+    <input type="search" id="sok" placeholder="Søk, for eksempel anmodning, vurdering, begrunnelse, klage, Statsforvalteren" autocomplete="off" autofocus>
+    <div class="info"><span id="antall"></span><span><button id="apne">Åpne alle</button> · <button id="lukk">Lukk alle</button></span></div>
+  </div>
+  <div id="liste"></div>
+</main>
+<footer id="versjon"></footer>
+<script>
+const DATA = {"grupper": [["lov", "Hva loven sier"], ["anmodning", "Når noen ber om hjelp"], ["vurdering", "Vurdering og saksforberedelse"], ["vedtak", "Vedtaket"], ["klage", "Klage"], ["praksis", "Praksis i Lørenskog"]], "q": [["lov", "Hvilken lov gjelder?", "boligsosial lov lov om kommunenes ansvar på det boligsosiale feltet", ["[Lov om kommunenes ansvar på det boligsosiale feltet](https://lovdata.no/lov/2022-12-20-131) (boligsosial lov) gjelder fra 1. juli 2023. Den har to hoveddeler: kommunens ansvar for organisering og planlegging (§ 5), og plikten til å gi individuelt tilpasset bistand (§ 6) med regler om vedtak og klage (§ 7)."], "Boligsosial lov §§ 5 til 7", "https://lovdata.no/lov/2022-12-20-131"], ["lov", "Hva er plikten etter § 6?", "individuelt tilpasset bistand vanskeligstilt plikt", ["Kommunen skal gi individuelt tilpasset bistand til personer som er vanskeligstilte på boligmarkedet, slik at de kan skaffe seg eller beholde en egnet bolig. Plikten gjelder alle som oppholder seg i kommunen.", "Bistanden kan være råd og veiledning eller mer praktisk hjelp. Plikten gjelder også når noen trenger særlig tilpasning av boligen, for eksempel på grunn av funksjonsnedsettelse eller alder."], "Boligsosial lov § 6", "https://lovdata.no/lov/2022-12-20-131"], ["lov", "Hva er ikke et vedtak etter boligsosial lov?", "kommunal bolig tildeling retningslinjer", ["Tildeling av kommunal bolig skjer ikke etter boligsosial lov, men etter kommunens retningslinjer for tildeling. Søknad om kommunal bolig er et eget spor og erstatter ikke søknad om boligbistand."], "Statsforvalteren i Vestland; veiledningskort boligbistand", "https://www.statsforvalteren.no/vestland/folk-og-samfunn/bustadsosialt-arbeid/tildeling-av-kommunale-bustader-skjer-ikkje-etter-den-bustadsosiale-lova/"], ["anmodning", "Må det komme en skriftlig søknad?", "søknad muntlig anmodning formkrav", ["Nei. Når noen ved søknad eller på annen måte ber om bistand, skal kommunen ta stilling til om personen er vanskeligstilt på boligmarkedet. Det er ingen formkrav: også muntlige henvendelser og henvendelser formidlet gjennom andre tjenester skal behandles.", "Ber noen tydelig om hjelp, skal henvendelsen tas imot og vurderes, også når de ikke har prøvd selv i tre uker. Egeninnsatsen er en del av vurderingen, ikke en sperre mot å søke."], "Boligsosial lov § 7 første ledd; veiledningskort boligbistand", "https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Boligkontoret_/Skjemaer%20og%20s%C3%B8knader/Boligbistand/Veiledningskort%20boligbistand.docx?web=1"], ["anmodning", "Hva skjer med en henvendelse på e-post eller telefon?", "e-post telefon journalføre kobo", ["Gir henvendelsen uttrykk for at personen ber om hjelp til å skaffe eller beholde bolig, skal den journalføres og vurderes. Registrer den som boligbistandssak i KOBO.", "Gjelder det bare spørsmål om hvor man finner bolig, gis generell veiledning først, med [boligloggen](https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Boligkontoret_/Skjemaer%20og%20s%C3%B8knader/Boligbistand/Boliglogg.pdf?web=1)."], "Veiledningskort boligbistand; [BOL 2.1.4](https://x09.ksx.no/system.php?item=34355&ok=pjzhfvtb2rn0d8w)", "https://x09.ksx.no/system.php?item=34355&ok=pjzhfvtb2rn0d8w"], ["vurdering", "Hva skal vurderes?", "vurdering vanskeligstilt egnet bolig målgruppe", ["- Er personen vanskeligstilt på boligmarkedet?\n- Hva trenger personen hjelp til: å skaffe eller å beholde en egnet bolig?\n- Hvilken bistand er nødvendig og tilpasset situasjonen?\n- Hva har personen prøvd selv (boliglogg, avslag, visninger)?", "Skillet mot sosialtjenesteloven (Nav) og helse- og omsorgstjenesteloven må vurderes i hver sak."], "Boligsosial lov §§ 6 og 7; Statsforvalteren", "https://lovdata.no/lov/2022-12-20-131"], ["vurdering", "Innhenting av opplysninger og samtykke", "samtykke opplysninger dokumentasjon", ["Samtykke er frivillig. Uten samtykke behandles søknaden likevel, men søker må kanskje skaffe mer dokumentasjon selv. Muntlige opplysninger som har betydning for saken, skal noteres (forvaltningsloven § 11 d)."], "Veiledningskort boligbistand; forvaltningsloven § 11 d", "https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Boligkontoret_/Skjemaer%20og%20s%C3%B8knader/Boligbistand/Veiledningskort%20boligbistand.docx?web=1"], ["vedtak", "Når skal det fattes enkeltvedtak?", "enkeltvedtak innvilge avslå", ["En avgjørelse om å gi eller avslå bistand er et enkeltvedtak. Både innvilgelse og avslag skal altså gis som vedtak."], "Boligsosial lov § 7", "https://lovdata.no/lov/2022-12-20-131"], ["vedtak", "Hva skal vedtaket inneholde?", "begrunnelse innhold vedtak mal", ["- Hvilke regler vedtaket bygger på\n- De faktiske forholdene som er lagt til grunn\n- Hvilke hensyn som har vært avgjørende\n- Ved innvilgelse: hovedinnholdet i bistanden som skal gis\n- Informasjon om klagerett, klagefrist og hvor klagen sendes", "Vedtaksmal i Lørenskog: [ikke avklart]"], "Boligsosial lov § 7; forvaltningsloven §§ 24 og 25", "https://lovdata.no/lov/2022-12-20-131"], ["vedtak", "Hvem fatter vedtaket, og hvem følger opp?", "vedtaksmyndighet nav boveileder markedskontakt", ["Søknaden behandles i KOBO. Ved vedtak om boligbistand bistår boveiledere i Nav, og markedskontakten på Boligkontoret bistår brukere med vedtak. Booppfølgere i Nav følger opp dem som bor på midlertidig botilbud.", "Hvem som fatter vedtaket: [ikke avklart]"], "Veiledningskort boligbistand", "https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Boligkontoret_/Skjemaer%20og%20s%C3%B8knader/Boligbistand/Veiledningskort%20boligbistand.docx?web=1"], ["klage", "Hvem er klageinstans?", "klage statsforvalteren klagefrist", ["Statsforvalteren er klageinstans. Forvaltningslovens regler om klage gjelder, med klagefrist på tre uker fra vedtaket er mottatt. Kommunen vurderer klagen først og kan endre vedtaket selv; blir det stående, sendes klagen til Statsforvalteren."], "Boligsosial lov § 7; forvaltningsloven kapittel VI", "https://lovdata.no/lov/2022-12-20-131"], ["praksis", "Slik er saksgangen hos oss", "saksgang veiledningskort søknad nav kobo", ["- Generell veiledning først\n- Egeninnsats i minst tre uker (unntak: under én måned til de står uten bolig, eller de ber tydelig om hjelp)\n- Søknad med dokumentasjon, sendt til Nav Lørenskog\n- Vurdering og vedtak, behandlet i KOBO", "Se [veiledningskortet](https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Boligkontoret_/Skjemaer%20og%20s%C3%B8knader/Boligbistand/Veiledningskort%20boligbistand.docx?web=1) og [BOL 2.1.4](https://x09.ksx.no/system.php?item=34355&ok=pjzhfvtb2rn0d8w)."], "Veiledningskort boligbistand; [BOL 2.1.4](https://x09.ksx.no/system.php?item=34355&ok=pjzhfvtb2rn0d8w)", "https://x09.ksx.no/system.php?item=34355&ok=pjzhfvtb2rn0d8w"], ["praksis", "Hva vi ikke gjør", "henvisning gosys teams", ["Det gamle henvisningsskjemaet er gått ut. Vi sender ikke interne henvisninger, Gosys-oppgaver eller Teams-meldinger. Brukeren søker selv, eventuelt sammen med veileder i Nav."], "Veiledningskort boligbistand", "https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Boligkontoret_/Skjemaer%20og%20s%C3%B8knader/Boligbistand/Veiledningskort%20boligbistand.docx?web=1"]], "versjon": "Enkeltvedtak: boligbistand etter boligsosial lov, utkast oppdatert 9.12.2026 kl. 23.57. Bygger på boligsosial lov, forvaltningsloven, veiledningskortet for boligbistand og Statsforvalterens materiell."};
+const $ = id => document.getElementById(id);
+const esc = t => t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const LENKE = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
+function inline(t){const d=[];let s=0,m;LENKE.lastIndex=0;while((m=LENKE.exec(t))){d.push(['t',t.slice(s,m.index)]);d.push(['a',m[1],m[2]]);s=LENKE.lastIndex;}d.push(['t',t.slice(s)]);
+ return d.map(x=>x[0]==='a'?`<a href="${esc(x[2])}" target="_blank" rel="noopener">${esc(x[1])}</a>`:esc(x[1]).replace(/\[([^\]]*)\]/g,'<mark>[$1]</mark>')).join('');}
+function avsnitt(a){const l=a.split('\n');return l.every(x=>x.startsWith('- '))?'<ul>'+l.map(x=>'<li>'+inline(x.slice(2))+'</li>').join('')+'</ul>':'<p>'+inline(a)+'</p>';}
+const norm = s => s.toLowerCase();
+$('liste').innerHTML = DATA.grupper.map(([g,navn]) => `<section class="gruppe" data-g="${g}"><h2>${esc(navn)}</h2>` +
+  DATA.q.filter(q=>q[0]===g).map(q=>`<details data-sok="${esc(norm(q[1]+' '+q[2]+' '+q[3].join(' ')+' '+navn))}"><summary>${esc(q[1])}</summary><div class="svar">${q[3].map(avsnitt).join('')}<div class="kilde">Kilde: ${inline(q[4])}${q[5]?` · <a href="${esc(q[5])}" target="_blank" rel="noopener">Åpne kilden</a>`:''}</div></div></details>`).join('') + '</section>').join('')
+  + '<p class="ingen skjult" id="ingen">Ingen treff. Prøv et annet ord, eller les <a href="https://lovdata.no/lov/2022-12-20-131" target="_blank" rel="noopener">boligsosial lov</a>.</p>';
+function filtrer(){const q=norm($('sok').value.trim());const ord=q.split(/\s+/).filter(Boolean);let n=0;
+ document.querySelectorAll('details[data-sok]').forEach(d=>{const ok=!ord.length||ord.every(o=>d.dataset.sok.includes(o));d.classList.toggle('skjult',!ok);if(ok)n++;d.open=!!ord.length&&ok&&n<=3;});
+ document.querySelectorAll('.gruppe').forEach(s=>s.classList.toggle('skjult',!s.querySelector('details[data-sok]:not(.skjult)')));
+ $('ingen').classList.toggle('skjult',n>0);$('antall').textContent=ord.length?`${n} treff`:`${n} spørsmål`;}
+$('sok').addEventListener('input',filtrer);
+$('apne').onclick=()=>document.querySelectorAll('details[data-sok]:not(.skjult)').forEach(d=>d.open=true);
+$('lukk').onclick=()=>document.querySelectorAll('details[data-sok]').forEach(d=>d.open=false);
+$('versjon').textContent=DATA.versjon; filtrer();
+</script>
+<div id="nyversjon" role="status" style="display:none;position:fixed;top:0;left:0;right:0;z-index:999;background:#FFF176;color:#1d2b36;padding:calc(12px + env(safe-area-inset-top)) 16px 12px;text-align:center;font:600 15px/1.4 system-ui,sans-serif;box-shadow:0 2px 6px rgba(0,0,0,.2);cursor:pointer"></div>
+<details id="nyttsidensist" style="max-width:1100px;margin:8px auto 24px;padding:0 16px;font:14px/1.5 system-ui,sans-serif;color:#1d2b36"><summary style="cursor:pointer;font-weight:600">Nytt siden sist</summary><ul id="nyttliste" style="margin:6px 0 0;padding-left:20px"></ul></details>
+<script>
+(function () {
+  const STEMPEL = "20261209235722";
+  const stripe = document.getElementById('nyversjon');
+  let sist = 0, ny = null, nytt0 = null, visteLinje = null;
+  const NOKKEL = 'nytt-sett:' + location.pathname;
+  const settLinje = () => { try { return localStorage.getItem(NOKKEL); } catch (e) { return null; } };
+  const merkSett = l => { try { if (l) localStorage.setItem(NOKKEL, l); } catch (e) {} };
+  const esc = t => t.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  async function hentNytt() {
+    try {
+      const r = await fetch('nytt.txt?' + Date.now(), { cache: 'no-store' });
+      if (!r.ok) return [];
+      return (await r.text()).split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#'));
+    } catch (e) { return []; }
+  }
+  function delOpp(l) { const m = l.match(/^(\d{1,2}\.\d{1,2}\.\d{4})\s+(.*)$/); return m ? [m[1], m[2]] : ['', l]; }
+  function vis(tekst) {
+    stripe.innerHTML = tekst ? 'Tekstbanken er oppdatert: ' + esc(tekst) + '. Trykk her for å laste inn på nytt.' : 'Tekstbanken er oppdatert. Trykk her for å laste inn på nytt.';
+    stripe.style.display = 'block';
+  }
+  async function sjekk() {
+    if (ny || Date.now() - sist < 60000) return;
+    sist = Date.now();
+    try {
+      const [r, linjer] = await Promise.all([fetch(location.pathname + '?sjekk=' + Date.now(), { cache: 'no-store' }), hentNytt()]);
+      if (!r.ok) return;
+      const m = (await r.text()).match(/const STEMPEL = "([^"]+)"/);
+      const forste = linjer[0] || null;
+      const nyttEndret = nytt0 !== null && forste && forste !== nytt0;
+      if ((m && m[1] !== STEMPEL) || nyttEndret) {
+        ny = (m && m[1]) || String(Date.now());
+        visteLinje = (forste && forste !== settLinje()) ? forste : null;
+        vis(visteLinje ? delOpp(visteLinje)[1] : '');
+      }
+    } catch (e) { /* uten nett: prøv igjen senere */ }
+  }
+  hentNytt().then(linjer => {
+    nytt0 = linjer[0] || '';
+    if (settLinje() === null && nytt0) merkSett(nytt0);
+    document.getElementById('nyttliste').innerHTML = linjer.slice(0, 5).map(l => { const [d, t] = delOpp(l); return '<li>' + (d ? '<b>' + esc(d) + '</b> ' : '') + esc(t) + '</li>'; }).join('');
+    if (!linjer.length) document.getElementById('nyttsidensist').style.display = 'none';
+  });
+  stripe.addEventListener('click', () => { merkSett(visteLinje); location.replace(location.pathname + '?v=' + encodeURIComponent(ny || Date.now())); });
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') sjekk(); });
+  window.addEventListener('focus', sjekk);
+  window.addEventListener('pageshow', sjekk);
+  setInterval(sjekk, 600000);
+  setTimeout(sjekk, 5000);
+})();
+</script>
+</body>
+</html>
