@@ -209,3 +209,6 @@ Q = [
  ['Vi har plikt til å hjelpe. Bestill tolk ved behov via Tolketjenesten. Fagansvarlig bestiller tilgang.'],
  'BOL 3.1.1', R311),
 ]
+
+import compilo as _c
+Q = [(g, sp, so, [_c.lenk(a) for a in sv], _c.lenk(k), u) for (g, sp, so, sv, k, u) in Q]

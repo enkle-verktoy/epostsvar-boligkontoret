@@ -550,3 +550,9 @@ _BA = " Underpunktet «Legger ved boligarket»: finn riktig boligark i [mappen B
 for _m in M:
     if _m['id'] in ('le-tv', 'le-praktisk'):
         _m['pass'] = (_m.get('pass', '') + _BA).strip()
+
+# Lenker fra «BOL x.y.z» til Compilo i hjelpetekst og kilder
+import compilo as _c
+for _m in M:
+    _m['pass'] = _c.lenk(_m.get('pass', ''))
+    _m['kilde'] = _c.lenk(_m.get('kilde', ''))

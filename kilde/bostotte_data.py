@@ -283,3 +283,6 @@ Q = [
   'Lørenskog legger ikke bostøttesaker i Websak. Dokumentasjon som kommer inn på papir eller e-post, lastes opp i bostøttesystemet. Papirsøknader oppbevares inntil videre lokalt på Boligkontoret.'],
  'Veilederen kapittel 4; BOL 2.5.5', V + 'arkivering-og-kassasjon/'),
 ]
+
+import compilo as _c
+Q = [(g, sp, so, [_c.lenk(a) for a in sv], _c.lenk(k), u) for (g, sp, so, sv, k, u) in Q]
