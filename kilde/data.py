@@ -518,3 +518,11 @@ M = [
 FELLES = [
  ('tolk', 'Tilbud om tolk (svar på norsk)', 'Trenger du tolk når du snakker med oss, kan vi bestille det. Gi beskjed når du tar kontakt.'),
 ]
+
+# Lenker til boligbistandsmappen der hjelpeteksten nevner dokumentene uten lenke
+for _m in M:
+    _p = _m.get('pass', '')
+    _p = _p.replace('(veiledningskortet)', '([veiledningskortet](%s))' % INT['veiledningskort'])
+    _p = _p.replace('Følg veiledningskortet:', 'Følg [veiledningskortet](%s):' % INT['veiledningskort'])
+    _p = _p.replace('søknad (skjema og boliglogg)', 'søknad ([skjema](%s) og [boliglogg](%s))' % (INT['skjema_bb'], INT['boliglogg']))
+    _m['pass'] = _p
