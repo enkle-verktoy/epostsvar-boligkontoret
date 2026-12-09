@@ -428,8 +428,8 @@ M = [
 
 {'id': 'le-nabo', 'g': 'leie', 'tittel': 'Nabo, støy og bomiljø', 'sok': 'nabo støy bråk klage bomiljø trusler rus politi styret borettslag anonym',
  'tekst': [
-  {'t': 'Takk for at du sier fra. For at vi skal kunne følge opp klagen, trenger vi en skriftlig beskrivelse av:', 'utenom_valg': 'le-nabo:1'},
-  {'t': '- hva som har skjedd\n- når og hvor det skjedde (dato og klokkeslett, eller hvor lenge det har pågått)\n- hvem klagen gjelder, hvis du vet det (adresse eller leilighetsnummer)\n- hvordan det påvirker deg\n- om du har tatt det opp med den det gjelder', 'utenom_valg': 'le-nabo:1'},
+  {'t': 'Takk for at du sier fra. For at vi skal kunne følge opp klagen, trenger vi en skriftlig beskrivelse av:', 'utenom_valg': ['le-nabo:1', 'le-nabo:8']},
+  {'t': '- hva som har skjedd\n- når og hvor det skjedde (dato og klokkeslett, eller hvor lenge det har pågått)\n- hvem klagen gjelder, hvis du vet det (adresse eller leilighetsnummer)\n- hvordan det påvirker deg\n- om du har tatt det opp med den det gjelder', 'utenom_valg': ['le-nabo:1', 'le-nabo:8']},
  ],
  'valg': [
   ('Akutt bråk', 'Er det akutt bråk, kan du ringe oss på %s. Utenom åpningstiden kan du kontakte %s. Opplever du at du eller andre er i fare, ring politiet på 112.' % (TLF, VAKT)),
@@ -437,8 +437,13 @@ M = [
   ('Bor i borettslag eller sameie', 'Bor du i et borettslag eller sameie, bør du også melde fra til styret. Styret kan sende en samlet klage på vegne av flere beboere. Beskriv da hva som har skjedd, når og hvor.'),
   ('Flere naboer har opplevd det samme', 'Har flere naboer opplevd det samme, er det fint om hver av dere skriver ned hva dere har opplevd, med dato, klokkeslett og hva som skjedde.'),
   ('Vi tar det på alvor', 'Vi tar henvendelsen din på alvor.', 'foran'),
+  ('Vi kontakter beboeren', 'Vi tar kontakt med beboeren det gjelder for å høre vedkommendes beskrivelse av situasjonen.'),
+  ('Meld fra om nye hendelser', 'Skjer det flere ganger, kan du fortsatt melde fra om hver hendelse, gjerne med dato, tidspunkt og en kort beskrivelse av hva som skjedde. Gjentatte og dokumenterte brudd på husordensreglene kan føre til at vi sender et formelt varsel til den det gjelder.'),
+  ('Ønsker å bytte bolig', 'Ønsker du å bytte bolig, kan du søke om det med vanlig [søknad om kommunal bolig i KOBO](https://kommunalbolig.husbanken.no/?behandlingsansvarlig=842566142). Kryss av for bytte og skriv hvorfor du søker. Vi kan ikke love at det finnes en annen bolig som passer, og det er ikke vi som avgjør om bytte blir innvilget.'),
+  ('Klagen kommer fra styret', 'Det er fint at dere orienterer oss. Vi tar kontakt med leietakeren vår om saken. Har dere en logg eller skriftlig klage fra beboeren som har klaget, er det fint om dere sender den til oss. Vi gir dere en tilbakemelding når vi har fulgt opp.'),
+  ('Uklart om det gjelder kommunal bolig', 'Vet du om det gjelder en bolig kommunen leier ut? Vi kan bare følge opp forhold i kommunale boliger. Gjelder det en annen bolig, bør du ta det opp med styret i borettslaget eller sameiet, eller med utleieren.'),
  ],
- 'pass': 'Ta klagen på alvor, men anta ingenting på vegne av klager eller styret, og konkluder ikke med at forholdene skyldes vår leietaker. Det er vår oppgave å få dokumentert de faktiske forholdene. En muntlig eller anonym klage kan ikke følges opp som formell klage; be om skriftlig beskrivelse. Registrer henvendelsen i Websak og KOBO. Se BOL 2.3.7 Klager på bomiljø. Gjelder det bekymring for en beboer, se BOL 2.3.5.',
+ 'pass': 'Ta klagen på alvor, men anta ingenting på vegne av klager eller styret, og konkluder ikke med at forholdene skyldes vår leietaker. Det er vår oppgave å få dokumentert de faktiske forholdene. Foreligger det bare opplysninger fra én part, hører vi den andre parten før noe konkluderes. Er det klage på en ny beboer i borettslag, be gjerne om at det bekreftes via styret. Til styret kan vi gi en kort tilbakemelding; styret har taushetsplikt. Til den som klager gir vi ikke opplysninger om leietakeren. En muntlig eller anonym klage kan ikke følges opp som formell klage; be om skriftlig beskrivelse. Registrer henvendelsen i Websak og KOBO. Se BOL 2.3.7 Klager på bomiljø. Gjelder det bekymring for en beboer, se BOL 2.3.5.',
  'kilde': 'Kommunens side «Klager og tilbakemeldinger»; BOL 2.3.7; BOL 3.1.1.'},
 
 {'id': 'le-husdyr', 'g': 'leie', 'tittel': 'Husdyr', 'sok': 'husdyr hund katt dyr',
