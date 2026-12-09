@@ -13,7 +13,7 @@ bytt = [
  ('<p>Korte svar fra Husbankens veileder i regelverk for bostøtte og BOL 2.5.5. Sjekk veilederen ved tvil.</p>', '<p>Korte svar når noen ringer. Bygger på BOL 3.1.1 Henvendelser til Boligkontoret. Er du i tvil, ta beskjed og si at noen ringer tilbake.</p>'),
  ('placeholder="Søk, for eksempel student, bokollektiv, folkeregistrert, inntektsgrense, klage"', 'placeholder="Søk, for eksempel husleie, nøkkel, startlån, klage, veggedyr"'),
  ('Les i veilederen</a>', 'Åpne kilden</a>'),
- ('Ingen treff. Prøv et annet ord, eller søk i <a href="https://www.husbanken.no/kommune/bostotte/veileder-i-regelverk-for-bostotte/" target="_blank" rel="noopener">veilederen</a>.', 'Ingen treff. Prøv et annet ord, eller se <a href="https://x09.ksx.no/system.php?item=34371" target="_blank" rel="noopener">BOL 3.1.1</a> i Compilo.'),
+ ('Ingen treff. Prøv et annet ord, eller søk i <a href="https://www.husbanken.no/kommune/bostotte/veileder-i-regelverk-for-bostotte/" target="_blank" rel="noopener">veilederen</a>.', 'Ingen treff. Prøv et annet ord, eller se <a href="https://x09.ksx.no/system.php?item=34371&amp;ok=pjzhfvtb2rn0d8w" target="_blank" rel="noopener">BOL 3.1.1</a> i Compilo.'),
 ]
 for a, b in bytt:
     assert a in mal, a

@@ -4,8 +4,8 @@
 import data
 L, INT, TLF, VAKT = data.L, data.INT, data.TLF, data.VAKT
 
-C = 'https://x09.ksx.no/system.php?item='
-R311 = C + '34371'
+C = lambda i: 'https://x09.ksx.no/system.php?item=' + i + '&ok=pjzhfvtb2rn0d8w'
+R311 = C('34371')
 
 GRUPPER = [
  ('start', 'Før du svarer'),
@@ -98,7 +98,7 @@ Q = [
 # ---------- BOSTØTTE ----------
 ('bs', 'Spørsmål om bostøtte', 'bostøtte søke husbanken kalkulator',
  ['Bruk fanen «Bostøtte» for regelverket. Innbyggeren kan sjekke i [bostøttekalkulatoren](%s) og søke på [husbanken.no](%s). Bostøttetelefonen for kommunen er 22 96 18 81.' % (L['hb_kalk'], L['hb_bs'])],
- 'BOL 2.5.5', C + '34370'),
+ 'BOL 2.5.5', C('34370')),
 
 # ---------- HUSLEIE ----------
 ('leie', 'Når skal husleien betales?', 'forfall avtalegiro efaktura trekk trygd',

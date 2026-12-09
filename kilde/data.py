@@ -37,7 +37,7 @@ L = {
  'domstol': 'https://www.domstol.no/no/dodsfall-arv-og-skifte/ofte-stilte-sporsmal/',
  'fhi_veggedyr': 'https://www.fhi.no/nettpub/skadedyrveilederen/veggedyr-og-andre-teger/veggedyr/',
 }
-C = lambda i: f'https://x09.ksx.no/system.php?item={i}'
+C = lambda i: f'https://x09.ksx.no/system.php?item={i}&ok=pjzhfvtb2rn0d8w'
 SP = 'https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Boligkontoret_/Skjemaer%20og%20s%C3%B8knader/Boligbistand/'
 INT = {
  'skjema_bb': SP + 'S%C3%B8knad%20boligbistand.pdf?web=1',
