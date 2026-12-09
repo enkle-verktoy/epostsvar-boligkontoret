@@ -44,6 +44,7 @@ INT = {
  'boliglogg': SP + 'Boliglogg.pdf?web=1',
  'husleietak': SP + 'Husleietak%20og%20boligtyper.docx?web=1',
  'veiledningskort': SP + 'Veiledningskort%20boligbistand.docx?web=1',
+ 'boligark': 'https://lorenskogkommune.sharepoint.com/:f:/r/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Boligkontoret_/Boligforvaltning/Innflyttinger%20og%20utflyttinger/Innflyttingsmappe%20%28maler%20og%20utskrift%29/Kildefiler%20%28redigerbare%29/Boligark%20Word?d=w5b0bbc2ad40a4cfea1fdc5ddf30e9ece&csf=1&web=1&e=Wlu0fH',
  'kjernehefte': 'https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Forms/AllItems.aspx?id=%2Fsites%2FKIS%2DEiendomsforvaltning%2FDelte%20dokumenter%2FBoligkontoret%5F%2FBoligforvaltning%2FInnflyttinger%20og%20utflyttinger%2FInnflyttingsmappe%20%28maler%20og%20utskrift%29%2F1%20Kjernehefte%2Epdf&parent=%2Fsites%2FKIS%2DEiendomsforvaltning%2FDelte%20dokumenter%2FBoligkontoret%5F%2FBoligforvaltning%2FInnflyttinger%20og%20utflyttinger%2FInnflyttingsmappe%20%28maler%20og%20utskrift%29',
 }
 TLF = 'telefon 67 49 50 41 (hverdager kl. 10.00 til 14.00)'
@@ -357,6 +358,7 @@ M = [
   ('Fukt og mugg', 'Luft ofte og hold ventilene åpne. Temperaturen bør være mellom 20 og 22 grader, og møbler bør stå minst 10 cm fra ytterveggene. Mugg på glatte flater kan vaskes bort med klor. Går det ikke bort, gi oss beskjed. Er boligen kald, eller trekker det fra vinduene, gi oss også beskjed.'),
   ('Avfall og storavfall', 'Husholdningsavfall hentes av ROAF. Storavfall må du selv levere på en gjenvinningsstasjon. Ting som blir satt i fellesarealer, blir fjernet, og du må betale for det.'),
   ('Legger ved kjerneheftet', 'Vi legger ved et hefte med praktisk informasjon om å bo i kommunal bolig. Alle nye leietakere får nå heftet når de flytter inn, så det er ikke sikkert du har fått det tidligere. I heftet finner du blant annet hvem som har ansvar for hva, råd om inneklima og brannsikkerhet, hva du gjør ved skadedyr, og hva som gjelder når du flytter ut. Ta gjerne vare på det.'),
+  ('Legger ved boligarket', 'Vi legger ved boligarket for boligen din. Der finner du praktisk informasjon om stedet du bor, for eksempel avtaler borettslaget eller sameiet har om TV og internett.'),
  ],
  'pass': 'Henvisning og tips når leietaker kan løse det selv. Ved lekkasje eller andre feil som må utbedres, bruk «Feil eller skade i boligen» og gi saken videre til vedlikeholdsansvarlig (BOL 2.3.2). Underpunktet «Legger ved kjerneheftet»: legg ved [Kjernehefte for leietakere (PDF)](%s) som vedlegg i e-posten. Lenken virker bare internt, så send aldri selve lenken.' % INT['kjernehefte'],
  'kilde': 'Kommunens side «Praktisk hjelp med kommunal bolig» (oppdatert 25.09.2026); Innflyttingsmappen: Kjernehefte for leietakere (Compilo 34395).'},
@@ -479,11 +481,12 @@ M = [
  'pass': 'Spør hva leietakeren vil gjøre, og avklar med vedlikeholdsansvarlig før du svarer ja.',
  'kilde': 'Kommunens side «Praktisk hjelp med kommunal bolig»; husordensreglene; BOL 3.1.1.'},
 
-{'id': 'le-tv', 'g': 'leie', 'tittel': 'TV, internett og parkering', 'sok': 'tv internett fiber parkering parkeringskort',
+{'id': 'le-tv', 'g': 'leie', 'tittel': 'TV, internett og parkering', 'sok': 'tv internett fiber bredbånd leverandør parkering parkeringskort boligark',
  'tekst': [],
  'valg': [
   ('TV og internett', 'Hva som er inkludert av TV og internett, varierer fra bolig til bolig. Der det finnes en felles avtale, bestemmer borettslaget, sameiet eller kommunen hva avtalen dekker, og du må selv registrere deg hos leverandøren. Virker ikke TV eller internett, må du kontakte leverandøren.'),
   ('Parkering', 'Parkeringskort og gjesteparkering bestilles fra styret i borettslaget eller sameiet. Du betaler selv for nytt kort.'),
+  ('Legger ved boligarket', 'Vi legger ved boligarket for boligen din. Der står blant annet hvilke avtaler borettslaget eller sameiet har om TV og internett, og annen praktisk informasjon om stedet du bor.'),
  ],
  'pass': '',
  'kilde': 'Kommunens side «Praktisk hjelp med kommunal bolig»; BOL 3.1.1.'},
@@ -541,3 +544,9 @@ for _m in M:
     _p = _p.replace('Følg veiledningskortet:', 'Følg [veiledningskortet](%s):' % INT['veiledningskort'])
     _p = _p.replace('søknad (skjema og boliglogg)', 'søknad ([skjema](%s) og [boliglogg](%s))' % (INT['skjema_bb'], INT['boliglogg']))
     _m['pass'] = _p
+
+# Boligark: hjelpetekst om at riktig boligark kan legges ved
+_BA = " Underpunktet «Legger ved boligarket»: finn riktig boligark i [mappen Boligark Word](%s) og legg det ved e-posten. Boligarket gir informasjon om avtaler i borettslaget eller sameiet, blant annet TV og internett, og annen generell informasjon om stedet. Lenken virker bare internt. Mangler boligarket informasjon om TV og internett, blir det oppdatert fortløpende; svar da med den generelle teksten." % INT['boligark']
+for _m in M:
+    if _m['id'] in ('le-tv', 'le-praktisk'):
+        _m['pass'] = (_m.get('pass', '') + _BA).strip()
