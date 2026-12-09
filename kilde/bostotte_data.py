@@ -61,7 +61,7 @@ Q = [
  ['Både de som faktisk bor i boligen, og alle som er registrert i Folkeregisteret som bosatt på adressen, regnes med. Det er situasjonen den 1. i måneden (situasjonsdato) som gjelder.',
   'Personer som bor borte i perioder, for eksempel pendlere, sjøfolk og personer med midlertidig institusjonsopphold, er fortsatt en del av husstanden. Studenter som har flyttet til studiestedet uten å melde flytting, fjernes fra saken.',
   'Den som flytter utenfor Norden for minst seks måneder, skal melde det til Folkeregisteret. Er fraværet over seks måneder, kan du slette saken.'],
- 'Veilederen 2.3.3; forskrift om bostøtte § 10', SO + 'opplysninger-om-husstand/'),
+ 'Veilederen 2.3.3; forskrift om bostøtte § 10; Folkeregisterhåndboken [§ 5-1 bosted](https://www.skatteetaten.no/rettskilder/type/handboker/folkeregisterhandboken/gjeldende/kapittel5-bosted/ID-5-1.001/) og [§ 6-3 utflytting](https://www.skatteetaten.no/rettskilder/type/handboker/folkeregisterhandboken/gjeldende/kapittel6-den-enkeltes-meldeplikt-til-folkeregisteret/ID-6-3.001/)', SO + 'opplysninger-om-husstand/'),
 
 ('husstand', 'Noen i husstanden er ikke folkeregistrert på adressen', 'ikke folkeregistrert flytting meldt ev05 ev48 bruksenhetsnummer',
  ['Som hovedregel må alle være registrert som bosatt på søknadsadressen den 1. i måneden. Er de ikke det:',
@@ -80,12 +80,12 @@ Q = [
 ('husstand', 'Delt fast bosted eller samvær?', 'delt fast bosted barn samvær begge foreldre',
  ['Barn med delt fast bosted kan være med på begge foreldrenes søknad. Avtalen må være registrert i Folkeregisteret. Søker trenger ikke dokumentere den, Husbanken henter den selv. Hvor mye barnet overnatter hos hver, har ingen betydning.',
   'Ved samvær (ikke delt fast bosted) regnes barnet som bosatt der det er folkeregistrert. Bor barnet i virkeligheten mest et annet sted, må det bekreftes av tredjepart for at Husbanken skal vurdere overstyring.'],
- 'Veilederen 2.3.3 og 2.3.5; forskrift om bostøtte § 10', SO + 'opplysninger-om-husstand/'),
+ 'Veilederen 2.3.3 og 2.3.5; forskrift om bostøtte § 10; [Folkeregisterhåndboken: delt bosted for barn](https://www.skatteetaten.no/rettskilder/type/handboker/folkeregisterhandboken/gjeldende/familie/ID-14-6.001/ID-14-6.015/)', SO + 'opplysninger-om-husstand/'),
 
 ('husstand', 'Meldeplikt til Folkeregisteret', 'meldeplikt folkeregisteret feil adresse skatteetaten tips',
- ['Blir du i arbeidet kjent med at opplysninger avviker fra Folkeregisteret, har du meldeplikt (folkeregisterloven § 7-1). Meld via «Tips om feil i Folkeregisteret» på skatteetaten.no.',
+ ['Blir du i arbeidet kjent med at opplysninger avviker fra Folkeregisteret, har du meldeplikt ([folkeregisterloven § 7-1](https://www.skatteetaten.no/rettskilder/type/handboker/folkeregisterhandboken/gjeldende/kapittel7-meldeplikt-for-offentlige-myndigheter-og-virksomheter/ID-7-1.001/)). Meld via «Tips om feil i Folkeregisteret» på skatteetaten.no.',
   'Som utleier plikter kommunen også å melde fra når husstander flytter inn og ut av kommunale boliger.'],
- 'Veilederen 2.3.4 og 2.3.5', SO + 'registrering-i-folkeregisteret/'),
+ 'Veilederen 2.3.4 og 2.3.5; [Folkeregisterhåndboken § 7-1](https://www.skatteetaten.no/rettskilder/type/handboker/folkeregisterhandboken/gjeldende/kapittel7-meldeplikt-for-offentlige-myndigheter-og-virksomheter/ID-7-1.001/)', SO + 'registrering-i-folkeregisteret/'),
 
 ('husstand', 'Søker har sperret adresse', 'sperret adresse fortrolig strengt fortrolig beskyttelse',
  ['Søkere med sperret adresse kan ikke søke digitalt og må bruke papirskjema. Kryss «ja» for at adressen er lik Folkeregisteret, og «ja» for at boligen er godkjent. Fortrolig og strengt fortrolig behandles likt.'],
