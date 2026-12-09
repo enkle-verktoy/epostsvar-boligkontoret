@@ -428,8 +428,7 @@ M = [
 
 {'id': 'le-nabo', 'g': 'leie', 'tittel': 'Nabo, støy og bomiljø', 'sok': 'nabo støy bråk klage bomiljø trusler rus politi styret borettslag anonym',
  'tekst': [
-  'Takk for at du sier fra. Vi forstår at situasjonen oppleves vanskelig for deg.',
-  {'t': 'For at vi skal kunne følge opp klagen, trenger vi en skriftlig beskrivelse av:', 'utenom_valg': 'le-nabo:1'},
+  {'t': 'Takk for at du sier fra. For at vi skal kunne følge opp klagen, trenger vi en skriftlig beskrivelse av:', 'utenom_valg': 'le-nabo:1'},
   {'t': '- hva som har skjedd\n- når og hvor det skjedde (dato og klokkeslett, eller hvor lenge det har pågått)\n- hvem klagen gjelder, hvis du vet det (adresse eller leilighetsnummer)\n- hvordan det påvirker deg\n- om du har tatt det opp med den det gjelder', 'utenom_valg': 'le-nabo:1'},
  ],
  'valg': [
@@ -437,8 +436,9 @@ M = [
   ('Klagen er mottatt', 'Vi har mottatt klagen og vil følge opp saken. Vi har taushetsplikt og kan derfor ikke gi opplysninger om andre leietakere eller om hvordan saken følges opp med dem.'),
   ('Bor i borettslag eller sameie', 'Bor du i et borettslag eller sameie, bør du også melde fra til styret. Styret kan sende en samlet klage på vegne av flere beboere. Beskriv da hva som har skjedd, når og hvor.'),
   ('Flere naboer har opplevd det samme', 'Har flere naboer opplevd det samme, er det fint om hver av dere skriver ned hva dere har opplevd, med dato, klokkeslett og hva som skjedde.'),
+  ('Vi tar det på alvor', 'Vi tar henvendelsen din på alvor.', 'foran'),
  ],
- 'pass': 'Bekreft at situasjonen oppleves vanskelig for den som klager, men anta ingenting på vegne av klager eller styret, og konkluder ikke med at forholdene skyldes vår leietaker. Det er vår oppgave å få dokumentert de faktiske forholdene. En muntlig eller anonym klage kan ikke følges opp som formell klage; be om skriftlig beskrivelse. Registrer henvendelsen i Websak og KOBO. Se BOL 2.3.7 Klager på bomiljø. Gjelder det bekymring for en beboer, se BOL 2.3.5.',
+ 'pass': 'Ta klagen på alvor, men anta ingenting på vegne av klager eller styret, og konkluder ikke med at forholdene skyldes vår leietaker. Det er vår oppgave å få dokumentert de faktiske forholdene. En muntlig eller anonym klage kan ikke følges opp som formell klage; be om skriftlig beskrivelse. Registrer henvendelsen i Websak og KOBO. Se BOL 2.3.7 Klager på bomiljø. Gjelder det bekymring for en beboer, se BOL 2.3.5.',
  'kilde': 'Kommunens side «Klager og tilbakemeldinger»; BOL 2.3.7; BOL 3.1.1.'},
 
 {'id': 'le-husdyr', 'g': 'leie', 'tittel': 'Husdyr', 'sok': 'husdyr hund katt dyr',
