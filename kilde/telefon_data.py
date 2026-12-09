@@ -103,8 +103,9 @@ Q = [
 
 # ---------- HUSLEIE ----------
 ('leie', 'Når skal husleien betales?', 'forfall avtalegiro efaktura trekk trygd',
- ['Innen den 20. hver måned. Leietaker kan sette opp AvtaleGiro eller eFaktura, eller signere skjema for trekk i trygd.'],
- 'BOL 3.1.1', R311),
+ ['Innen den 20. hver måned. Leietaker kan sette opp AvtaleGiro eller eFaktura, eller signere skjema for trekk i trygd.',
+  'Blir husleien ikke betalt, følges det opp etter BOL 2.3.6 Mislighold, heving og fravikelse.'],
+ 'BOL 3.1.1; BOL 2.3.6', R311),
 ('leie', 'Kan jeg utsette husleien? Jeg har ikke penger', 'utsette husleie penger nav',
  ['Nei, husleien kan ikke utsettes. Har leietaker ikke penger til husleien, må hun eller han kontakte Nav.'],
  'BOL 3.1.1', R311),
