@@ -22,6 +22,8 @@ L = {
  'hb_kalk': 'https://tjenester.husbanken.no/bostotte-kalkulator/',
  'hb_logginn': 'https://www.husbanken.no/person/logg-inn/',
  'hb_endring': 'https://www.husbanken.no/person/bostotte/meld-fra-om-endringer/',
+ 'hb_aldersvennlig': 'https://www.husbanken.no/person/tilskudd-til-oppgradering-av-bolig/',
+ 'hb_lan': 'https://www.husbanken.no/person/lan-fra-husbanken/',
  'hb_klage': 'https://www.husbanken.no/person/bostotte/klage/',
  'hb_utbet': 'https://www.husbanken.no/person/bostotte/utbetalingsdatoer/',
  'hb_skjema': 'https://www.husbanken.no/person/bostotte/skjemaer/',
@@ -233,6 +235,19 @@ M = [
  ],
  'pass': 'Praksis hos oss: boligen må være solgt og salgssum og egenkapital avklart før de søker. Ikke vurder økonomien eller om de får lån, og ikke gå inn på unntak fra vilkårene. Trangboddhet er et relevant behov, men det er ikke krav om eget rom til hvert barn (BOL 2.5.1, Vurdering av boligen). Lånet gjelder en nøktern og egnet bolig, ikke ønsket størrelse (tekstbank startlån 8.2). Gi saken til saksbehandler for startlån hvis de har konkrete spørsmål om dagens lån (Intrum).',
  'kilde': 'Husbanken: ordinært startlån, boligen trenger ikke å være den første; BOL 2.5.1; tekstbank startlån 6.2 og 8.2; praksis i Lørenskog (salg før søknad), avklart 7.12.2026.'},
+
+{'id': 'sl-tilpasning', 'g': 'sl', 'tittel': 'Tilpasse eller oppgradere bolig: lån og tilskudd', 'sok': 'tilpasning tilpasse oppgradere oppgradering aldersvennlig eldre 62 tilskudd ergoterapeut rullestol bad trinnfri ombygging bygge tilpasset hus barn med behov universell utforming energi',
+ 'tekst': [
+  'Takk for henvendelsen. Det finnes flere ordninger for å tilpasse eller oppgradere en bolig, og hvilken som passer, kommer an på situasjonen din.',
+ ],
+ 'valg': [
+  ('Aldersvennlig oppgradering (62 år eller eldre)', 'Er minst én i husstanden 62 år eller eldre, kan du søke Husbanken om [tilskudd til aldersvennlig oppgradering av egen bolig](%s). Tilskuddet dekker inntil 25 prosent av kostnadene, og høyst 75 000 kroner. Oppgraderingen må koste minst 40 000 kroner. Du må betale arbeidet selv først, og tilskuddet blir utbetalt når arbeidet er ferdig og betalt. Arbeidet kan ikke starte før du har fått tilsagn. Søknadsfrister og vilkår står på siden til Husbanken.' % L['hb_aldersvennlig']),
+  ('Lån direkte fra Husbanken', 'Du kan også søke [lån fra Husbanken](%s) til å oppgradere boligen, for eksempel for å gjøre den mer tilgjengelig eller mer energieffektiv. Det søker du direkte hos Husbanken, ikke hos oss. Ta kontakt med Husbanken før du bestiller noe, slik at du vet om du kan få lån og hvilke krav som gjelder.' % L['hb_lan']),
+  ('Startlån eller tilskudd til tilpasning fra kommunen', 'Startlån og tilskudd til tilpasning fra kommunen er behovsprøvd. Vi vurderer om du er i målgruppen og har langvarige problemer med å skaffe eller beholde en egnet bolig, og om boligen er nøktern og egnet for husstanden etter tilpasningen. Les gjerne mer på kommunens side om [startlån](%s).' % L['startlan_k']),
+  ('Vil bygge eller kjøpe tilpasset bolig', 'Skal dere bygge eller kjøpe en bolig som er tilpasset et familiemedlem med særlige behov, kan både lån fra Husbanken og startlån og tilskudd fra kommunen være aktuelt. Ta gjerne kontakt tidlig i planleggingen, før dere binder dere til noe, så vi kan se på hvilke ordninger som kan passe.'),
+ ],
+ 'pass': 'Gi ingen forhåndsvurdering. Er det uklart, spør hvem som skal bo i boligen (alder), om de eier eller leier, og hva som skal gjøres. Kommer henvendelsen fra ergoterapeut, svar ergoterapeuten med de samme opplysningene og la dem orientere brukeren; skriv ikke om helseopplysninger i svaret. Konkrete spørsmål om startlån eller tilskudd til tilpasning fra kommunen sendes videre til kollegaene som jobber med startlån. Tilskuddet til aldersvennlig oppgradering er en prøveordning; sjekk beløp og frister på Husbankens side før du svarer.',
+ 'kilde': 'Husbanken: Tilskudd til aldersvennlig oppgradering av egen bolig (oppdatert 08.12.2026) og Lån fra Husbanken; innspill fra boligkonsulent 9.12.2026.'},
 
 {'id': 'sl-status', 'g': 'sl', 'tittel': 'Har søkt: status og spørsmål om saken', 'sok': 'status behandlingstid søknad startskudd dokumentasjon',
  'tekst': [
