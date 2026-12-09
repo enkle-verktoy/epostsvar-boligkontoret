@@ -4,7 +4,10 @@
 (function () {
   const STEMPEL = "__STEMPEL__";
   const stripe = document.getElementById('nyversjon');
-  let sist = 0, ny = null, nytt0 = null;
+  let sist = 0, ny = null, nytt0 = null, visteLinje = null;
+  const NOKKEL = 'nytt-sett:' + location.pathname;
+  const settLinje = () => { try { return localStorage.getItem(NOKKEL); } catch (e) { return null; } };
+  const merkSett = l => { try { if (l) localStorage.setItem(NOKKEL, l); } catch (e) {} };
   const esc = t => t.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   async function hentNytt() {
     try {
@@ -29,16 +32,18 @@
       const nyttEndret = nytt0 !== null && forste && forste !== nytt0;
       if ((m && m[1] !== STEMPEL) || nyttEndret) {
         ny = (m && m[1]) || String(Date.now());
-        vis(nyttEndret ? delOpp(forste)[1] : '');
+        visteLinje = (forste && forste !== settLinje()) ? forste : null;
+        vis(visteLinje ? delOpp(visteLinje)[1] : '');
       }
     } catch (e) { /* uten nett: prøv igjen senere */ }
   }
   hentNytt().then(linjer => {
     nytt0 = linjer[0] || '';
+    if (settLinje() === null && nytt0) merkSett(nytt0);
     document.getElementById('nyttliste').innerHTML = linjer.slice(0, 5).map(l => { const [d, t] = delOpp(l); return '<li>' + (d ? '<b>' + esc(d) + '</b> ' : '') + esc(t) + '</li>'; }).join('');
     if (!linjer.length) document.getElementById('nyttsidensist').style.display = 'none';
   });
-  stripe.addEventListener('click', () => location.replace(location.pathname + '?v=' + encodeURIComponent(ny || Date.now())));
+  stripe.addEventListener('click', () => { merkSett(visteLinje); location.replace(location.pathname + '?v=' + encodeURIComponent(ny || Date.now())); });
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') sjekk(); });
   window.addEventListener('focus', sjekk);
   window.addEventListener('pageshow', sjekk);
