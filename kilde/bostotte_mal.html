@@ -66,7 +66,7 @@ function inline(t){const d=[];let s=0,m;LENKE.lastIndex=0;while((m=LENKE.exec(t)
 function avsnitt(a){const l=a.split('\n');return l.every(x=>x.startsWith('- '))?'<ul>'+l.map(x=>'<li>'+inline(x.slice(2))+'</li>').join('')+'</ul>':'<p>'+inline(a)+'</p>';}
 const norm = s => s.toLowerCase();
 $('liste').innerHTML = DATA.grupper.map(([g,navn]) => `<section class="gruppe" data-g="${g}"><h2>${esc(navn)}</h2>` +
-  DATA.q.filter(q=>q[0]===g).map(q=>`<details data-sok="${esc(norm(q[1]+' '+q[2]+' '+q[3].join(' ')+' '+navn))}"><summary>${esc(q[1])}</summary><div class="svar">${q[3].map(avsnitt).join('')}<div class="kilde">Kilde: ${esc(q[4])}${q[5]?` · <a href="${esc(q[5])}" target="_blank" rel="noopener">Les i veilederen</a>`:''}</div></div></details>`).join('') + '</section>').join('')
+  DATA.q.filter(q=>q[0]===g).map(q=>`<details data-sok="${esc(norm(q[1]+' '+q[2]+' '+q[3].join(' ')+' '+navn))}"><summary>${esc(q[1])}</summary><div class="svar">${q[3].map(avsnitt).join('')}<div class="kilde">Kilde: ${inline(q[4])}${q[5]?` · <a href="${esc(q[5])}" target="_blank" rel="noopener">Les i veilederen</a>`:''}</div></div></details>`).join('') + '</section>').join('')
   + '<p class="ingen skjult" id="ingen">Ingen treff. Prøv et annet ord, eller søk i <a href="https://www.husbanken.no/kommune/bostotte/veileder-i-regelverk-for-bostotte/" target="_blank" rel="noopener">veilederen</a>.</p>';
 function filtrer(){const q=norm($('sok').value.trim());const ord=q.split(/\s+/).filter(Boolean);let n=0;
  document.querySelectorAll('details').forEach(d=>{const ok=!ord.length||ord.every(o=>d.dataset.sok.includes(o));d.classList.toggle('skjult',!ok);if(ok)n++;d.open=!!ord.length&&ok&&n<=3;});
