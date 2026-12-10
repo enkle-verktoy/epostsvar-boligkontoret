@@ -8,6 +8,8 @@ L, INT, TLF, VAKT = data.L, data.INT, data.TLF, data.VAKT
 C = lambda i: 'https://x09.ksx.no/system.php?item=' + i + '&ok=pjzhfvtb2rn0d8w'
 R311 = C('34371')
 R123 = C('34537')
+R121 = C('34349')
+R122 = C('34350')
 
 GRUPPER = [
  ('start', 'Før du svarer'),
@@ -19,6 +21,7 @@ GRUPPER = [
  ('bolig', 'Boligen'),
  ('feil', 'Feil og skader'),
  ('nabo', 'Naboer og klager'),
+ ('sikkerhet', 'Sikkerhet og politi'),
  ('kontrakt', 'Kontrakt og husstand'),
  ('annet', 'Økonomi, verge og språk'),
 ]
@@ -31,7 +34,18 @@ Q = [
   'Mye kan innbyggeren ordne selv på nett. Vis gjerne til [Alt om bolig](%s) på kommunens side.' % 'https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/',
   'Klarer ikke innbyggeren seg på nett, kan du sende [arket «Har du spørsmål om bolig?»](%s) i posten, eller gi det ut ved kontraktsignering. Arket har QR-koder til søknad om kommunal bolig, bostøtte og Min side.' % INT['boligark_resepsjon']],
  'BOL 3.1.1; forvaltningsloven § 11', R311),
-('start', 'Politiet ringer', 'politi nøkkel tilgang opplysninger taushetsplikt tjenestenummer dødsfall forsegling plombert spaning',
+('sikkerhet', 'Innbyggeren sier noe om selvmord', 'selvmord selvmordstanker ta livet mitt orker ikke 113 fastlege legevakt',
+ ['Har personen en konkret plan, har gjort forberedelser eller er i akutt fare: ring 113. Bli i samtalen til hjelpen er på plass hvis det er mulig; be en kollega ringe 113 mens du holder samtalen.',
+  'Ta det personen sier på alvor. Spør rolig og direkte, for eksempel: «Jeg hører hva du sier. Tenker du på å ta livet ditt?» Si at du er bekymret, og tilby hjelp til å komme i kontakt med fastlegen.',
+  'Er du fortsatt bekymret etter samtalen, kontakt tildelingskontoret, som kan melde bekymring til fastlegen samme dag. Utenom fastlegens åpningstid: legevakten 116 117.',
+  'Skriv et kort notat i fagsystemet om hva som ble sagt og hva du gjorde, og snakk med leder. Du skal ikke sitte alene med det.'],
+ 'BOL 1.2.2', R122),
+('sikkerhet', 'Innbyggeren truer eller blir utagerende', 'trussel trusler truer vold sint utagerende skjeller ut',
+ ['Ved trusler: skriv ned det som blir sagt, så ordrett som mulig. Du kan avslutte samtalen. Konkluder ikke i en vanskelig samtale; svar heller skriftlig i etterkant.',
+  'Ved fare: kom deg i sikkerhet, ring 112, og varsle kolleger og leder.',
+  'Etterpå: meld hendelsen som avvik i Compilo. Leder følger opp samme dag. Personer med kjent risiko inviteres ikke til møte på Rådhuset; ved hjemmebesøk skal dere være to.'],
+ 'BOL 1.2.1', R121),
+('sikkerhet', 'Politiet ringer', 'politi nøkkel tilgang opplysninger taushetsplikt tjenestenummer dødsfall forsegling plombert spaning',
  ['Opplysninger om hvem som bor hvor, og om leietakers forhold, er taushetsbelagt, også overfor politiet. Unntak: opplysninger om lovbrudd når det er ønskelig av allmenne hensyn, og når det er nødvendig for å unngå fare for liv eller helse.',
   'Gi ikke flere opplysninger enn politiet trenger. Gjelder det mer enn å bekrefte en adresse eller gi tilgang til en bolig, be om skriftlig forespørsel på e-post. Er du usikker på hvem som ringer, ring tilbake via politiets sentralbord 02800.',
   'Nøkkel: sjekk at det er en kommunal bolig, og be om navn, tjenestenummer og hva det gjelder. Du avgjør om nøkkel skal leveres ut; drøft ved tvil. Gi beskjed i Teams-kanalen «Nøkkelhåndtering Boligkontoret + Drift» og registrer utlånet etter BOL 2.2.3. Politiet kvitterer med navn og tjenestenummer.',
