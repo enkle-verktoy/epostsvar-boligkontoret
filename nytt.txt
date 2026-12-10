@@ -1,3 +1,4 @@
+10.12.2026 Nytt emne i E-postsvar: «Henvendelse fra politiet» (BOL 1.2.3)
 10.12.2026 Bedre søk: treffer nå ord i selve tekstene og ulike bøyningsformer, for eksempel både nøkkel og nøkler
 10.12.2026 Telefon: ny gruppe «Sikkerhet og politi» med selvmordsfare (BOL 1.2.2), trusler (BOL 1.2.1) og politiet (BOL 1.2.3). E-post: påminnelse i «Før du sender»
 10.12.2026 Ny rutine BOL 1.2.3 Henvendelser fra politiet: eget punkt i Telefon, og politiets nummer i nabosvarene

@@ -535,6 +535,20 @@ M = [
  'pass': 'Send videre når det er naturlig, og si fra til personen at du har gjort det (forvaltningsloven § 11).',
  'kilde': 'Forvaltningsloven § 11; BOL 3.1.4.'},
 
+{'id': 'an-politi', 'g': 'annet', 'tittel': 'Henvendelse fra politiet', 'sok': 'politi politiet nøkkel tilgang opplysninger taushetsplikt forsegling plombert spaning tjenestenummer',
+ 'tekst': [
+  'Takk for henvendelsen.',
+ ],
+ 'valg': [
+  ('Mottatt, svarer senere', 'Vi ser på saken og kommer tilbake til deg så snart vi kan.'),
+  ('Nøkkel til bolig', 'Vi kan låne ut nøkkel til [adresse]. Nøkkelen leveres ut av Drift. Den som henter nøkkelen, kvitterer med navn og tjenestenummer. Nøkkelen må leveres tilbake [samme dag / innen dato].'),
+  ('Kan ikke gi opplysningene', 'Opplysningene du ber om, er underlagt taushetsplikt etter forvaltningsloven § 13, og vi kan ikke gi dem ut uten at et av unntakene i forvaltningsloven § 13 b gjelder. Beskriv gjerne nærmere hva opplysningene trengs til, så vurderer vi saken på nytt.'),
+  ('Gir opplysningene', 'Vi kan gi følgende opplysninger: [opplysninger].'),
+  ('Ønsker å bruke en kommunal bolig', 'Henvendelser om å bruke en kommunal bolig behandles av avdelingsleder. Vi har sendt henvendelsen videre, og du blir kontaktet.'),
+  ('Forseglet bolig', 'Vi går ikke inn i boligen før forseglingen er opphevet. Gi oss beskjed når den er opphevet, og hvordan nøklene leveres til oss hvis låsen er byttet.'),
+ ],
+ 'pass': 'Følg BOL 1.2.3. Adresse er i utgangspunktet ikke taushetsbelagt, men at noen bor i kommunal bolig, røper et klientforhold og er taushetsbelagt (forvaltningsloven § 13 andre ledd). Gi derfor ikke opplysninger om hvem som bor hvor eller om leietakers forhold, med mindre det gjelder lovbrudd og er ønskelig av allmenne hensyn, eller det er nødvendig for å unngå fare for liv eller helse (§ 13 b første ledd nr. 6 og 7). Gi ikke mer enn politiet trenger. Er du usikker på avsender, ring tilbake via 02800. Nøkkel: gi beskjed i Teams-kanalen «Nøkkelhåndtering Boligkontoret + Drift» og registrer utlånet etter BOL 2.2.3. Skriv notat på leietakers sak: hvem, når, hva som ble gitt ut og hvorfor. Ved tvil: drøft med kolleger, fagansvarlig eller avdelingsleder.',
+ 'kilde': 'BOL 1.2.3; forvaltningsloven §§ 13 og 13 b.'},
 {'id': 'an-fullmakt', 'g': 'annet', 'tittel': 'Henvendelse fra pårørende eller andre', 'sok': 'pårørende fullmakt verge familie på vegne av',
  'tekst': [
   'Vi har taushetsplikt og kan bare gi opplysninger om saken til den det gjelder. Skal vi kunne svare deg, trenger vi en skriftlig fullmakt fra [personen], eller dokumentasjon på at du er verge.',
