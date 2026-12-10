@@ -195,7 +195,8 @@ Q = [
  'Veilederen 2.2.1; forskrift om bostøtte § 9', S + 'soknadsfrist-og---form/naar-soknaden-er-ufullstendig/'),
 
 ('soknad', 'Søker har flyttet', 'flytte flyttet ny adresse ny søknad stopper',
- ['Den som flytter, må sende ny søknad. En flyttemelding til Folkeregisteret stopper saken automatisk. Søker kan også stoppe bostøtten selv i Min bostøtte. Kan søker ikke logge inn, må hun eller han henvende seg skriftlig til kommunen.'],
+ ['Den som flytter, må sende ny søknad. En flyttemelding til Folkeregisteret stopper saken automatisk. Søker kan også stoppe bostøtten selv i Min bostøtte. Kan søker ikke logge inn, må hun eller han henvende seg skriftlig til kommunen.',
+  'Ny søknad kan ikke sendes før den nye adressen er registrert i Folkeregisteret, fordi e-søknaden henter den registrerte adressen. Råd søker til å melde flytting på [skatteetaten.no](https://www.skatteetaten.no/flytte/) så snart innflyttingsdatoen er kjent, og oppgi den datoen. Flytting kan meldes tidligst 31 dager før. Registreringen tar ofte et par uker.'],
  'Veilederen 3.4; husbanken.no; BOL 2.5.5', A + 'korrigere-eksisterende-saker/'),
 
 ('soknad', 'Hva må søker melde fra om?', 'endring melde fra kontonummer inntekt husstand student min bostøtte korrigere',
