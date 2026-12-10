@@ -53,6 +53,7 @@ INT = {
  'innflyttingsmappe': 'https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Forms/AllItems.aspx?id=%2Fsites%2FKIS%2DEiendomsforvaltning%2FDelte%20dokumenter%2FBoligkontoret%5F%2FBoligforvaltning%2FInnflyttinger%20og%20utflyttinger%2FInnflyttingsmappe%20%28maler%20og%20utskrift%29',
  'husleiepriser': 'https://lorenskogkommune.sharepoint.com/:x:/r/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Boligkontoret_/Kontraktsforvaltning/Husleiepriser.xlsx?web=1',
  'boligark_oppskrift': 'https://lorenskogkommune.sharepoint.com/:w:/r/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Boligkontoret_/Boligforvaltning/Innflyttinger%20og%20utflyttinger/Innflyttingsmappe%20%28maler%20og%20utskrift%29/Kildefiler%20%28redigerbare%29/Slik%20oppdaterer%20du%20boligarkene.docx?web=1',
+ 'boligark_resepsjon': 'https://lorenskogkommune.sharepoint.com/:b:/s/KIS-Eiendomsforvaltning/IQCP2GLnWHCdR7qYuEGGAieTAVAGrqCTnmZXZRDXE4AhspY',
  'kjernehefte': 'https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Forms/AllItems.aspx?id=%2Fsites%2FKIS%2DEiendomsforvaltning%2FDelte%20dokumenter%2FBoligkontoret%5F%2FBoligforvaltning%2FInnflyttinger%20og%20utflyttinger%2FInnflyttingsmappe%20%28maler%20og%20utskrift%29%2F1%20Kjernehefte%2Epdf&parent=%2Fsites%2FKIS%2DEiendomsforvaltning%2FDelte%20dokumenter%2FBoligkontoret%5F%2FBoligforvaltning%2FInnflyttinger%20og%20utflyttinger%2FInnflyttingsmappe%20%28maler%20og%20utskrift%29',
 }
 TLF = 'telefon 67 49 50 41 (hverdager kl. 10.00 til 14.00)'

@@ -27,7 +27,8 @@ Q = [
 # ---------- FØR DU SVARER ----------
 ('start', 'Hva kan jeg si, og hva skal jeg ikke si?', 'taushetsplikt opplysninger lov love vurdering',
  ['- Gi generell veiledning og vis til nettsiden og søknadene.\n- Ikke lov bolig, lån eller tidspunkt, og ikke gjett på utfallet av en søknad.\n- Opplysninger om en sak gis bare til den det gjelder, eller til noen med fullmakt.\n- Er du i tvil, ta beskjed og si at noen ringer tilbake.',
-  'Mye kan innbyggeren ordne selv på nett. Vis gjerne til [Alt om bolig](%s) på kommunens side.' % 'https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/'],
+  'Mye kan innbyggeren ordne selv på nett. Vis gjerne til [Alt om bolig](%s) på kommunens side.' % 'https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/',
+  'Klarer ikke innbyggeren seg på nett, kan du sende [arket «Har du spørsmål om bolig?»](%s) i posten, eller gi det ut ved kontraktsignering. Arket har QR-koder til søknad om kommunal bolig, bostøtte og Min side.' % INT['boligark_resepsjon']],
  'BOL 3.1.1; forvaltningsloven § 11', R311),
 ('start', 'Telefontid og e-post', 'åpningstid telefon e-post adresse kontakt',
  ['Boligkontoret: 67 49 50 41, hverdager kl. 10.00 til 14.00. E-post: boligkontoret@lorenskog.kommune.no.',
