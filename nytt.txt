@@ -1,3 +1,4 @@
+10.12.2026 Boligark: lenker til PDF-mappen, med kort forklaring på hvordan arket lastes ned og legges ved
 10.12.2026 Bostøtte ved innflytting og flytting: meld flytting til Folkeregisteret først, med lenke til skatteetaten.no
 10.12.2026 Takker ja til bolig: hjelpeteksten viser til innflyttingsrutinen BOL 2.2.2 og innflyttingsmappen
 10.12.2026 Enkeltvedtak: kontrollert mot lovteksten, rettet lenke til loven og lagt til hvem som er vanskeligstilt og hvem som har rett til bistand

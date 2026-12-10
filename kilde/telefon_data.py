@@ -156,7 +156,7 @@ Q = [
   'Brannsjekk gjøres en gang i året, ellers befaring ved behov.'],
  'BOL 3.1.1', R311),
 ('bolig', 'TV, internett og parkering', 'tv internett bredbånd leverandør parkering boligark',
- ['Det varierer fra bolig til bolig. Der det finnes en felles avtale, registrerer leietaker seg selv hos leverandøren og melder feil dit. Boligarket for boligen viser avtalene i borettslaget eller sameiet ([Boligark Word](%s)).' % INT['boligark'],
+ ['Det varierer fra bolig til bolig. Der det finnes en felles avtale, registrerer leietaker seg selv hos leverandøren og melder feil dit. Boligarket for boligen viser avtalene i borettslaget eller sameiet ([mappen Boligark](%s)).' % INT['boligark'],
   'Parkeringskort og gjesteparkering bestilles fra styret. Leietaker betaler for nytt kort.'],
  'BOL 3.1.1', R311),
 
