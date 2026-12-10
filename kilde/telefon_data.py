@@ -7,6 +7,7 @@ L, INT, TLF, VAKT = data.L, data.INT, data.TLF, data.VAKT
 
 C = lambda i: 'https://x09.ksx.no/system.php?item=' + i + '&ok=pjzhfvtb2rn0d8w'
 R311 = C('34371')
+R123 = C('34537')
 
 GRUPPER = [
  ('start', 'Før du svarer'),
@@ -30,6 +31,13 @@ Q = [
   'Mye kan innbyggeren ordne selv på nett. Vis gjerne til [Alt om bolig](%s) på kommunens side.' % 'https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/',
   'Klarer ikke innbyggeren seg på nett, kan du sende [arket «Har du spørsmål om bolig?»](%s) i posten, eller gi det ut ved kontraktsignering. Arket har QR-koder til søknad om kommunal bolig, bostøtte og Min side.' % INT['boligark_resepsjon']],
  'BOL 3.1.1; forvaltningsloven § 11', R311),
+('start', 'Politiet ringer', 'politi nøkkel tilgang opplysninger taushetsplikt tjenestenummer dødsfall forsegling plombert spaning',
+ ['Opplysninger om hvem som bor hvor, og om leietakers forhold, er taushetsbelagt, også overfor politiet. Unntak: opplysninger om lovbrudd når det er ønskelig av allmenne hensyn, og når det er nødvendig for å unngå fare for liv eller helse.',
+  'Gi ikke flere opplysninger enn politiet trenger. Gjelder det mer enn å bekrefte en adresse eller gi tilgang til en bolig, be om skriftlig forespørsel på e-post. Er du usikker på hvem som ringer, ring tilbake via politiets sentralbord 02800.',
+  'Nøkkel: sjekk at det er en kommunal bolig, og be om navn, tjenestenummer og hva det gjelder. Du avgjør om nøkkel skal leveres ut; drøft ved tvil. Gi beskjed i Teams-kanalen «Nøkkelhåndtering Boligkontoret + Drift» og registrer utlånet etter BOL 2.2.3. Politiet kvitterer med navn og tjenestenummer.',
+  'Er boligen forseglet, går ingen inn før politiet har opphevet forseglingen. Vil politiet bruke en kommunal bolig, for eksempel til spaning, sendes henvendelsen til avdelingsleder.',
+  'Skriv et kort notat på leietakers sak: hvem som tok kontakt, når, hva som ble gitt ut og hvorfor.'],
+ 'BOL 1.2.3; forvaltningsloven §§ 13 og 13 b', R123),
 ('start', 'Telefontid og e-post', 'åpningstid telefon e-post adresse kontakt',
  ['Boligkontoret: 67 49 50 41, hverdager kl. 10.00 til 14.00. E-post: boligkontoret@lorenskog.kommune.no.',
   'Be gjerne om at nye henvendelser sendes til fellespostkassen, ikke til en enkelt ansatt. Da blir saken fulgt opp også ved ferie og fravær.'],
@@ -181,8 +189,9 @@ Q = [
 ('nabo', 'Jeg vil klage på en nabo eller leietaker', 'klage nabo støy bråk rus lukt',
  ['Be om en skriftlig klage, så konkret som mulig: hva som har skjedd, når og hvor, hvem det gjelder hvis de vet det, og om de har tatt det opp med den det gjelder. Muntlige klager noteres med dato, men en formell advarsel må bygge på skriftlige klager.',
   'Bor de i borettslag eller sameie, bør de også melde fra til styret. Er flere plaget, bør hver sende sin egen klage.',
-  'Ta klagen på alvor, men konkluder ikke med at det skyldes vår leietaker. Fortell ikke noe om leietakeren; vi har taushetsplikt.'],
- 'BOL 2.3.7; BOL 3.1.1', R311),
+  'Ta klagen på alvor, men konkluder ikke med at det skyldes vår leietaker. Fortell ikke noe om leietakeren; vi har taushetsplikt.',
+  'Opplever de uro eller kriminalitet, be dem ringe politiet: 112 ved nød, ellers 02800.'],
+ 'BOL 2.3.7; BOL 1.2.3; BOL 3.1.1', R311),
 ('nabo', 'Styret ringer om en av våre leietakere', 'styret borettslag sameie klage leietaker',
  ['Spør om det er én eller flere som har klaget, om det er bekreftet at det kommer fra vår bolig, når det har skjedd, og be om skriftlig klage eller logg. Styret får bare vite at saken følges opp.'],
  'BOL 2.3.7', R311),

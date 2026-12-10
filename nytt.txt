@@ -1,3 +1,4 @@
+10.12.2026 Ny rutine BOL 1.2.3 Henvendelser fra politiet: eget punkt i Telefon, og politiets nummer i nabosvarene
 10.12.2026 Bostøtte uten BankID: lenke til papirskjemaet og hvor søknaden sendes, i stedet for tilbud om hjelp
 10.12.2026 Lenke til Husleiepriser i hjelpetekstene om husleie (e-post og telefon)
 10.12.2026 Boligarkene har fått utfyllbare felt: last ned, skriv i feltene i Edge og lagre
