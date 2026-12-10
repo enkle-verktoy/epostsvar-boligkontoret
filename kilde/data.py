@@ -551,7 +551,7 @@ for _m in M:
     _m['pass'] = _p
 
 # Boligark: hjelpetekst om at riktig boligark kan legges ved
-_BA = " Underpunktet «Legger ved boligarket»: åpne [mappen Boligark](%s), finn riktig boligark og velg «Last ned». Legg PDF-en ved e-posten. Til e-post trenger du ikke fylle ut feltene øverst; de brukes ved innflytting. Ikke trykk «Rediger» og «Lagre endringer» i SharePoint, for da endres arket for alle. Må du likevel fylle ut noe, åpne den nedlastede filen i Edge, velg «Legg til tekst», skriv og lagre med Ctrl+S. Boligarket gir informasjon om avtaler i borettslaget eller sameiet, blant annet TV og internett, og annen generell informasjon om stedet. Lenken virker bare internt. Mangler boligarket informasjon om TV og internett, blir det oppdatert fortløpende; svar da med den generelle teksten." % INT['boligark']
+_BA = " Underpunktet «Legger ved boligarket»: åpne [mappen Boligark](%s), finn riktig boligark og velg «Last ned». Legg PDF-en ved e-posten. Til e-post trenger du ikke fylle ut feltene øverst; de brukes ved innflytting. Ikke trykk «Rediger» og «Lagre endringer» i SharePoint, for da endres arket for alle. Må du fylle ut noe, åpne den nedlastede filen i Edge, klikk i feltene under «Fylles ut ved innflytting», skriv og lagre med Ctrl+S. Boligarket gir informasjon om avtaler i borettslaget eller sameiet, blant annet TV og internett, og annen generell informasjon om stedet. Lenken virker bare internt. Mangler boligarket informasjon om TV og internett, blir det oppdatert fortløpende; svar da med den generelle teksten." % INT['boligark']
 for _m in M:
     if _m['id'] in ('le-tv', 'le-praktisk'):
         _m['pass'] = (_m.get('pass', '') + _BA).strip()
