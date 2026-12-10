@@ -5,6 +5,8 @@ K = 'https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjeneste
 import compilo as _cmp
 _cd = _cmp.doc
 L = {
+ 'hb_skjema9s01': 'https://nedlasting.husbanken.no/Filer/9s01.pdf',
+ 'hb_skjemaer': 'https://www.husbanken.no/person/bostotte/skjemaer/',
  'flytte': 'https://www.skatteetaten.no/flytte/',
  'kb': K + 'kommunale-boliger/soke-kommunal-bolig/',
  'kobo': 'https://kommunalbolig.husbanken.no/?behandlingsansvarlig=842566142',
@@ -296,11 +298,11 @@ M = [
   {'t': 'Du må være registrert i Folkeregisteret som bosatt på adressen du søker for. Har du nylig flyttet, må du først melde flytting på [skatteetaten.no](%s).' % L['flytte'], 'utenom_valg': 'bs-soke:2'},
  ],
  'valg': [
-  ('Har ikke BankID', 'Har du ikke BankID, kan du søke på papir. Vi hjelper deg gjerne med å fylle ut søknaden. Ring oss på %s for å avtale tid.' % TLF),
+  ('Har ikke BankID', 'Har du ikke BankID, kan du søke på papir. Skriv ut [søknadsskjemaet fra Husbanken](%s), fyll det ut og send det med dokumentasjon til Lørenskog kommune v/Boligkontoret, postboks 304, 1471 Lørenskog. Søknaden må være hos oss innen den 25. i måneden. Andre skjemaer finner du på [Husbankens side om skjemaer](%s).' % (L['hb_skjema9s01'], L['hb_skjemaer'])),
   ('Informasjon på andre språk', 'Husbanken har [informasjon om bostøtte på flere språk](%s).' % L['hb_sprak']),
   ('Flytter', 'Når du flytter, må du søke bostøtte på nytt. Før du kan søke for den nye boligen, må adressen være registrert i Folkeregisteret. Når du søker bostøtte, kommer adressen du er registrert på, opp automatisk. Meld derfor flytting på [skatteetaten.no](%s) så snart du vet innflyttingsdatoen, og oppgi den datoen i flyttemeldingen. Du kan melde flytting tidligst 31 dager før du flytter. Det tar ofte et par uker før den nye adressen er registrert.' % L['flytte']),
  ],
- 'pass': 'Alle på Boligkontoret kan veilede om bostøtte. Ikke regn ut eller lov beløp. Regelverk og satser endres, så sjekk Husbankens veileder før du svarer på spørsmål om beregning og inntektsgrenser. Se BOL 2.5.5.',
+ 'pass': 'Alle på Boligkontoret kan veilede om bostøtte. Vi viser til selvhjulpenhet: tilby hjelp til utfylling bare når personen ikke klarer det selv, for eksempel på grunn av språk eller funksjonsnedsettelse, og vurder tolk. Ikke regn ut eller lov beløp. Regelverk og satser endres, så sjekk Husbankens veileder før du svarer på spørsmål om beregning og inntektsgrenser. Se BOL 2.5.5.',
  'kilde': 'BOL 2.5.5; husbanken.no/person/bostotte; kommunens side «Bostøtte og økonomisk hjelp».'},
 
 {'id': 'bs-status', 'g': 'bs', 'tittel': 'Status, vedtak og utbetaling', 'sok': 'bostøtte status vedtak utbetaling ikke fått penger forsinket',
