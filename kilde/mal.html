@@ -68,6 +68,7 @@
 <section class="panel skjema" id="skjema">
   <div class="rad"><span>Hei</span><input type="text" id="navn" placeholder="fornavn (valgfritt)" autocomplete="off"></div>
   <div class="typevalg"><label><input type="radio" name="tiltale" value="du" checked> Du</label><label><input type="radio" name="tiltale" value="dere"> Dere</label></div>
+  <div class="typevalg"><label><input type="radio" name="sprak" value="no" checked> Norsk</label><label><input type="radio" name="sprak" value="en"> English</label></div>
   <label><input type="checkbox" id="takk" checked> Start med «Takk for e-posten din.»</label>
   <h2>Hva gjelder henvendelsen?</h2>
   <input type="search" id="sok" placeholder="Søk, for eksempel botid, faktura, veggedyr" autocomplete="off">
@@ -167,8 +168,9 @@ let gjeldende = [];
 function bygg() {
   const avsnitt = [], pass = [], adv = [], foran = [];
   const navn = $('navn').value.trim();
-  avsnitt.push(navn ? `Hei ${navn}` : 'Hei');
-  if ($('takk').checked) avsnitt.push('Takk for e-posten din.');
+  const en = document.querySelector('input[name=sprak][value=en]').checked; const mangler = [];
+  avsnitt.push(en ? (navn ? `Hello ${navn}` : 'Hello') : (navn ? `Hei ${navn}` : 'Hei'));
+  if ($('takk').checked) avsnitt.push(en ? 'Thank you for your email.' : 'Takk for e-posten din.');
   let antall = 0;
   const start = avsnitt.length;
   DATA.moduler.forEach(m => {
@@ -177,21 +179,24 @@ function bygg() {
     if (under) under.classList.toggle('skjult', !boks.checked);
     if (!boks.checked) return;
     antall++;
-    const alle = m.valg.map((v, i) => [v, document.querySelector(`input[data-valg="${m.id}:${i}"]`).checked]).filter(x => x[1]).map(x => x[0]);
+    const oversett = (no, t) => { if (!en) return no; if (t != null) return t; if (!mangler.includes(m.tittel)) mangler.push(m.tittel); return no; };
+    if (en && m.en && m.en.utdatert) adv.push(`Den engelske teksten for «${m.tittel}» kan være utdatert. Sjekk mot den norske.`);
+    const alle = m.valg.map((v, i) => [[v[0], oversett(v[1], m.en && m.en.valg[i]), v[2]], document.querySelector(`input[data-valg="${m.id}:${i}"]`).checked]).filter(x => x[1]).map(x => x[0]);
     alle.filter(v => v[2] === 'foran').forEach(v => { if (!foran.includes(v[1])) foran.push(v[1]); });
     const valgte = alle.filter(v => v[2] !== 'foran').flatMap(v => v[1].split('\n\n'));
     const bort = x => (x.utenom && document.querySelector(`input[data-mod="${x.utenom}"]`).checked) || (x.utenom_valg && [].concat(x.utenom_valg).some(v => document.querySelector(`input[data-valg="${v}"]`).checked));
-    let tekst = m.tekst.map(x => typeof x === 'string' ? x : (bort(x) ? '' : x.t));
-    if ($('takk').checked && tekst[0] && /^Takk for /.test(tekst[0])) tekst[0] = tekst[0].replace(/^Takk for [^.]*\.\s*/, '');
+    let tekst = m.tekst.map((x, i) => { const t = typeof x === 'string' ? x : (bort(x) ? '' : x.t); return t ? oversett(t, m.en && m.en.tekst[i]) : ''; });
+    if ($('takk').checked && tekst[0] && /^(Takk for|Thank you for) /.test(tekst[0])) tekst[0] = tekst[0].replace(/^(Takk for|Thank you for) [^.]*\.\s*/, '');
     tekst = tekst.filter(Boolean);
     avsnitt.push(...tekst, ...valgte.filter(v => !avsnitt.includes(v)));
     if (!tekst.length && !alle.length) adv.push(`«${m.tittel}»: kryss av for minst ett av underpunktene.`);
     if (m.pass || m.kilde) pass.push(`<div><b>${esc(m.tittel)}:</b> ${m.pass ? inline(m.pass) : ''}<span class="kilde">Kilde: ${inline(m.kilde)}</span></div>`);
   });
   avsnitt.splice(start, 0, ...foran);
-  DATA.felles.forEach(f => { if (document.querySelector(`input[data-felles="${f[0]}"]`).checked) avsnitt.push(f[2]); });
+  DATA.felles.forEach(f => { if (document.querySelector(`input[data-felles="${f[0]}"]`).checked) avsnitt.push(en ? (DATA.felles_en[f[0]] || f[2]) : f[2]); });
+  if (mangler.length) adv.push('Mangler engelsk tekst, norsk er brukt: ' + mangler.join(', '));
 
-  for (let i = 0; i < avsnitt.length; i++) avsnitt[i] = tiltale(avsnitt[i]);
+  if (!en) for (let i = 0; i < avsnitt.length; i++) avsnitt[i] = tiltale(avsnitt[i]);
   gjeldende = antall ? avsnitt : [];
   $('svar').innerHTML = antall ? avsnitt.map(avsnittHtml).join('') : '<p class="tom">Kryss av for det henvendelsen gjelder.</p>';
   const gule = antall ? avsnitt.map(a => a.replace(LENKE, '')).join(' ').match(/\[[^\]]*\]/g) : null;
@@ -203,7 +208,7 @@ function bygg() {
 $('skjema').addEventListener('change', bygg);
 $('navn').addEventListener('input', bygg);
 $('nullstill').addEventListener('click', () => {
-  document.querySelectorAll('#skjema input[type=checkbox]').forEach(i => { i.checked = (i.id === 'takk'); }); document.querySelector('input[name=tiltale][value=du]').checked = true;
+  document.querySelectorAll('#skjema input[type=checkbox]').forEach(i => { i.checked = (i.id === 'takk'); }); document.querySelector('input[name=tiltale][value=du]').checked = true; document.querySelector('input[name=sprak][value=no]').checked = true;
   $('navn').value = ''; $('sok').value = ''; $('sok').dispatchEvent(new Event('input')); bygg();
 });
 $('kopier').addEventListener('click', async () => {

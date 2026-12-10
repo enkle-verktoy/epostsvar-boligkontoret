@@ -13,3 +13,6 @@ Verktøy for å sette sammen svar på henvendelser til Boligkontorets felles e-p
 Én endring per linje, nyeste øverst, med dato først: `9.12.2026 Kort beskrivelse`.
 Øverste linje vises i stripen hos dem som har verktøyet åpent. Linjer som begynner med `#`, vises ikke.
 Fila kan redigeres direkte på github.com (blyanten), og endringen er ute etter et par minutter.
+
+## Engelsk versjon
+Engelske tekster ligger i `kilde/data_en.py`, med samme rekkefølge som i `data.py`. `kilde/en_kilde.json` husker hvilken norsk tekst hver oversettelse bygger på. Endres en norsk tekst, skriver `bygg.py` ut «ENGELSK KAN VÆRE UTDATERT», og appen viser en advarsel når den engelske teksten brukes. Når den engelske er rettet: `python3 kilde/bygg.py --en-ok <modul-id>`.
