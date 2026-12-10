@@ -560,6 +560,7 @@ M = [
 
 FELLES = [
  ('tolk', 'Tilbud om tolk (svar på norsk)', 'Trenger du tolk når du snakker med oss, kan vi bestille det. Gi beskjed når du tar kontakt.'),
+ ('oversett', 'Tips om å oversette svaret', 'Svaret er på norsk. Du kan oversette det med oversettelsesfunksjonen i e-postprogrammet eller nettleseren din.\n\nThis reply is in Norwegian. You can translate it using the translate function in your email program or web browser.'),
 ]
 
 # Lenker til boligbistandsmappen der hjelpeteksten nevner dokumentene uten lenke

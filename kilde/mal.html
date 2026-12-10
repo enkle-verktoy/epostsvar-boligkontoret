@@ -69,6 +69,7 @@
   <div class="rad"><span>Hei</span><input type="text" id="navn" placeholder="fornavn (valgfritt)" autocomplete="off"></div>
   <div class="typevalg"><label><input type="radio" name="tiltale" value="du" checked> Du</label><label><input type="radio" name="tiltale" value="dere"> Dere</label></div>
   <div class="typevalg"><label><input type="radio" name="sprak" value="no" checked> Norsk</label><label><input type="radio" name="sprak" value="en"> English</label></div>
+  <details class="sprakhjelp" style="font-size:.9em;margin:4px 0 8px"><summary>Andre språk? Bruk Copilot</summary><p style="margin:6px 0">Åpne Copilot Chat i Outlook, i menyen til venstre eller med Copilot-knappen oppe til høyre. Lim inn svaret og skriv for eksempel «Oversett til arabisk», eller skriv kort hva du vil si og be Copilot lage en tekst på språket. Vi kan ikke sjekke språk vi ikke kan selv, så hold teksten enkel og sjekk at navn, beløp, datoer og lenker stemmer før du sender. Lim ikke inn flere personopplysninger enn nødvendig. Kryss gjerne også av for «Tips om å oversette svaret» nederst.</p></details>
   <label><input type="checkbox" id="takk" checked> Start med «Takk for e-posten din.»</label>
   <h2>Hva gjelder henvendelsen?</h2>
   <input type="search" id="sok" placeholder="Søk, for eksempel botid, faktura, veggedyr" autocomplete="off">
@@ -193,7 +194,7 @@ function bygg() {
     if (m.pass || m.kilde) pass.push(`<div><b>${esc(m.tittel)}:</b> ${m.pass ? inline(m.pass) : ''}<span class="kilde">Kilde: ${inline(m.kilde)}</span></div>`);
   });
   avsnitt.splice(start, 0, ...foran);
-  DATA.felles.forEach(f => { if (document.querySelector(`input[data-felles="${f[0]}"]`).checked) avsnitt.push(en ? (DATA.felles_en[f[0]] || f[2]) : f[2]); });
+  DATA.felles.forEach(f => { if (document.querySelector(`input[data-felles="${f[0]}"]`).checked) { const ft = en ? (f[0] in DATA.felles_en ? DATA.felles_en[f[0]] : f[2]) : f[2]; if (ft) avsnitt.push(...ft.split("\n\n")); } });
   if (mangler.length) adv.push('Mangler engelsk tekst, norsk er brukt: ' + mangler.join(', '));
 
   if (!en) for (let i = 0; i < avsnitt.length; i++) avsnitt[i] = tiltale(avsnitt[i]);

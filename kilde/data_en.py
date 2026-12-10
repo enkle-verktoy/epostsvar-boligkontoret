@@ -397,5 +397,6 @@ EN = {
 }
 
 FELLES_EN = {
+ 'oversett': '',
  'tolk': 'If you need an interpreter when you talk to us, we can book one. Let us know when you contact us.',
 }
