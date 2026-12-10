@@ -293,6 +293,7 @@ M = [
  'tekst': [
   'Bostøtte er en statlig støtte for deg som har lav inntekt og høye boutgifter. Husbanken har ansvaret for ordningen. Hvor mye du kan få, avhenger av hvor mange som bor i husstanden, samlet inntekt og boutgifter.',
   'I [bostøttekalkulatoren](%s) kan du sjekke om du kan få bostøtte. Du søker på [husbanken.no](%s). Søknadsfristen er den 25. hver måned, og bostøtten utbetales rundt den 20. måneden etter. Se [utbetalingsdatoene](%s).' % (L['hb_kalk'], L['hb_bs'], L['hb_utbet']),
+  {'t': 'Du må være registrert i Folkeregisteret som bosatt på adressen du søker for. Har du nylig flyttet, må du først melde flytting på [skatteetaten.no](%s).' % L['flytte'], 'utenom_valg': 'bs-soke:2'},
  ],
  'valg': [
   ('Har ikke BankID', 'Har du ikke BankID, kan du søke på papir. Vi hjelper deg gjerne med å fylle ut søknaden. Ring oss på %s for å avtale tid.' % TLF),
