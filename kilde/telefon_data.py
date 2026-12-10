@@ -117,14 +117,16 @@ Q = [
  ['Fakturaer fra og med 1. januar 2026 ligger på [Min side](%s). For eldre fakturaer: e-post til fakturering@lorenskog.kommune.no med «fakturakopi» i emnefeltet og faktura- eller kundenummer.' % L['minside']],
  'BOL 3.1.1', R311),
 ('leie', 'Jeg mener fakturaen er feil eller betalt', 'klage faktura betalt feil xledger',
- ['Feil: sjekk fakturaen på Min side først. Er den fortsatt feil, e-post til boligkontoret@lorenskog.kommune.no med fakturanummer og hva som er feil.',
+ ['Gjeldende husleie for boligen står i [Husleiepriser](%s) (internt).' % INT['husleiepriser'],
+  'Feil: sjekk fakturaen på Min side først. Er den fortsatt feil, e-post til boligkontoret@lorenskog.kommune.no med fakturanummer og hva som er feil.',
   'Betalt: e-post til fakturering@lorenskog.kommune.no med «betalt» og kundenummer i emnefeltet, og oppgi beløp, dato, konto det er betalt fra og til, og referanse. Du kan sjekke betalingsstatus i Xledger (BOL 3.2.2); saker sendt til inkasso vises ikke der.'],
  'BOL 3.1.1', R311),
 ('leie', 'Hvorfor får jeg regning for brannalarm?', 'brannalarm utrykning regning',
  ['Brannvesenet fakturerer unødige utrykninger, for eksempel ved matlaging eller røyking, og Boligkontoret viderefakturerer. Bruk ventilator ved matlaging, og røyk ute.'],
  'BOL 3.1.1', R311),
 ('leie', 'Indeksregulering av husleien', 'indeksregulering kpi husleie økning',
- ['Husleien reguleres etter konsumprisindeksen hos SSB. Se leiekontrakten punkt 3.'],
+ ['Husleien reguleres etter konsumprisindeksen hos SSB. Se leiekontrakten punkt 3.',
+  'Gjeldende husleie for boligen står i [Husleiepriser](%s) (internt).' % INT['husleiepriser']],
  'BOL 3.1.1', R311),
 
 # ---------- BOLIGEN ----------

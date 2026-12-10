@@ -49,6 +49,7 @@ INT = {
  'veiledningskort': SP + 'Veiledningskort%20boligbistand.docx?web=1',
  'boligark': 'https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Forms/AllItems.aspx?id=%2Fsites%2FKIS%2DEiendomsforvaltning%2FDelte%20dokumenter%2FBoligkontoret%5F%2FBoligforvaltning%2FInnflyttinger%20og%20utflyttinger%2FInnflyttingsmappe%20%28maler%20og%20utskrift%29%2F3%20Boligark',
  'innflyttingsmappe': 'https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Forms/AllItems.aspx?id=%2Fsites%2FKIS%2DEiendomsforvaltning%2FDelte%20dokumenter%2FBoligkontoret%5F%2FBoligforvaltning%2FInnflyttinger%20og%20utflyttinger%2FInnflyttingsmappe%20%28maler%20og%20utskrift%29',
+ 'husleiepriser': 'https://lorenskogkommune.sharepoint.com/:x:/r/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Boligkontoret_/Kontraktsforvaltning/Husleiepriser.xlsx?web=1',
  'kjernehefte': 'https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Forms/AllItems.aspx?id=%2Fsites%2FKIS%2DEiendomsforvaltning%2FDelte%20dokumenter%2FBoligkontoret%5F%2FBoligforvaltning%2FInnflyttinger%20og%20utflyttinger%2FInnflyttingsmappe%20%28maler%20og%20utskrift%29%2F1%20Kjernehefte%2Epdf&parent=%2Fsites%2FKIS%2DEiendomsforvaltning%2FDelte%20dokumenter%2FBoligkontoret%5F%2FBoligforvaltning%2FInnflyttinger%20og%20utflyttinger%2FInnflyttingsmappe%20%28maler%20og%20utskrift%29',
 }
 TLF = 'telefon 67 49 50 41 (hverdager kl. 10.00 til 14.00)'
@@ -124,7 +125,7 @@ M = [
   ('Borettslag godkjenner ny beboer', 'Boligen ligger i et borettslag. Når noen flytter inn i et borettslag, må styret godkjenne den nye beboeren. Det sørger vi for, og du trenger ikke gjøre noe. Styret kan bruke opptil en måned på å svare, så innflyttingsdatoen avhenger av når godkjenningen er på plass. Vi gir deg beskjed så snart vi vet datoen.'),
   ('Husleie og bostøtte', 'Husleien er [beløp] kroner i måneden. Har du lav inntekt, kan du ha rett til [bostøtte fra Husbanken](%s). Du kan sjekke om du kan få bostøtte i [bostøttekalkulatoren](%s), og søke på [husbanken.no](%s).\n\nFør du kan søke bostøtte for den nye boligen, må adressen være registrert i Folkeregisteret. Når du søker, kommer adressen du er registrert på, opp automatisk. Meld derfor flytting på [skatteetaten.no](%s) så snart du vet innflyttingsdatoen, og oppgi den datoen i flyttemeldingen. Du kan melde flytting tidligst 31 dager før du flytter. Det tar ofte et par uker før den nye adressen er registrert.' % (L['hb_bs'], L['hb_kalk'], L['hb_bs'], L['flytte'])),
  ],
- 'pass': 'Sjekk dato for innflytting og om boligen ligger i borettslag før du svarer. Følg innflyttingsrutinen BOL 2.2.2 Inn- og utflytting, og bruk [innflyttingsmappen](%s) (maler og utskrift) ved signering og innflytting.' % INT['innflyttingsmappe'],
+ 'pass': 'Husleien for boligen finner du i [Husleiepriser](%s) (internt). Sjekk dato for innflytting og om boligen ligger i borettslag før du svarer.' % INT['husleiepriser'] + ' Følg innflyttingsrutinen BOL 2.2.2 Inn- og utflytting, og bruk [innflyttingsmappen](%s) (maler og utskrift) ved signering og innflytting.' % INT['innflyttingsmappe'],
  'kilde': 'BOL 2.1.1 (innsøking i borettslag); BOL 2.2.2; leiekontrakten (innboforsikring).'},
 
 {'id': 'kb-fornye', 'g': 'kb', 'tittel': 'Fornye leiekontrakt', 'sok': 'fornye ny kontrakt utløp forlenge',
@@ -406,7 +407,7 @@ M = [
   ('Trekk i trygd', 'Du kan få husleien trukket fra trygden din. Gi oss beskjed, så sender vi deg skjema for trekk.'),
   ('Mer om husleie', 'Les gjerne mer på [kommunens side om husleie](%s).' % L['husleie']),
  ],
- 'pass': 'Betalingsstatus sjekkes i Xledger (BOL 3.2.2). Saker som er sendt til inkasso, vises ikke der; da sendes spørsmålet på e-post til fakturering@lorenskog.kommune.no.',
+ 'pass': 'Gjeldende husleie for boligen står i [Husleiepriser](%s) (internt). Betalingsstatus sjekkes i Xledger (BOL 3.2.2).' % INT['husleiepriser'] + ' Saker som er sendt til inkasso, vises ikke der; da sendes spørsmålet på e-post til fakturering@lorenskog.kommune.no.',
  'kilde': 'Kommunens side «Husleie»; BOL 3.1.1; BOL 3.2.2.'},
 
 {'id': 'le-inkasso', 'g': 'leie', 'tittel': 'Inkassovarsel og purring', 'sok': 'inkasso inkassovarsel purring betalt uenig kopi faktura',
@@ -432,7 +433,7 @@ M = [
  'valg': [
   ('Har sendt innsigelse', 'Vi har mottatt innsigelsen din og ser på saken. Du får svar fra oss.'),
  ],
- 'pass': 'Innsigelser mot regulering gis til den som har ansvaret for husleieregulering. Se BOL 2.3.1 og 3.3.2.',
+ 'pass': 'Gjeldende husleie for boligen står i [Husleiepriser](%s) (internt). Innsigelser mot regulering gis til den som har ansvaret for husleieregulering.' % INT['husleiepriser'] + ' Se BOL 2.3.1 og 3.3.2.',
  'kilde': 'Kommunens side «Husleie»; BOL 2.3.1; BOL 3.3.2; husleieloven kap. 4.'},
 
 {'id': 'le-oppsigelse', 'g': 'leie', 'tittel': 'Oppsigelse og utflytting', 'sok': 'si opp oppsigelse flytte ut utflytting nøkler vask',
