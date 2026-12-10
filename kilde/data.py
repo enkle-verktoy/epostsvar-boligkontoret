@@ -47,7 +47,7 @@ INT = {
  'boliglogg': SP + 'Boliglogg.pdf?web=1',
  'husleietak': SP + 'Husleietak%20og%20boligtyper.docx?web=1',
  'veiledningskort': SP + 'Veiledningskort%20boligbistand.docx?web=1',
- 'boligark': 'https://lorenskogkommune.sharepoint.com/:f:/r/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Boligkontoret_/Boligforvaltning/Innflyttinger%20og%20utflyttinger/Innflyttingsmappe%20%28maler%20og%20utskrift%29/Kildefiler%20%28redigerbare%29/Boligark%20Word?d=w5b0bbc2ad40a4cfea1fdc5ddf30e9ece&csf=1&web=1&e=Wlu0fH',
+ 'boligark': 'https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Forms/AllItems.aspx?id=%2Fsites%2FKIS%2DEiendomsforvaltning%2FDelte%20dokumenter%2FBoligkontoret%5F%2FBoligforvaltning%2FInnflyttinger%20og%20utflyttinger%2FInnflyttingsmappe%20%28maler%20og%20utskrift%29%2F3%20Boligark',
  'innflyttingsmappe': 'https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Forms/AllItems.aspx?id=%2Fsites%2FKIS%2DEiendomsforvaltning%2FDelte%20dokumenter%2FBoligkontoret%5F%2FBoligforvaltning%2FInnflyttinger%20og%20utflyttinger%2FInnflyttingsmappe%20%28maler%20og%20utskrift%29',
  'kjernehefte': 'https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Forms/AllItems.aspx?id=%2Fsites%2FKIS%2DEiendomsforvaltning%2FDelte%20dokumenter%2FBoligkontoret%5F%2FBoligforvaltning%2FInnflyttinger%20og%20utflyttinger%2FInnflyttingsmappe%20%28maler%20og%20utskrift%29%2F1%20Kjernehefte%2Epdf&parent=%2Fsites%2FKIS%2DEiendomsforvaltning%2FDelte%20dokumenter%2FBoligkontoret%5F%2FBoligforvaltning%2FInnflyttinger%20og%20utflyttinger%2FInnflyttingsmappe%20%28maler%20og%20utskrift%29',
 }
