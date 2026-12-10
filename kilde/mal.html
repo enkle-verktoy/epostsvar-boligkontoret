@@ -143,7 +143,7 @@ DATA.grupper.forEach(([g, navn]) => {
   const mod = DATA.moduler.filter(m => m.g === g);
   const boks = document.createElement('div'); boks.className = 'gruppe'; boks.dataset.g = g;
   boks.innerHTML = `<h3>${navn}</h3>` + mod.map(m => `
-    <div class="emne" data-sok="${esc((m.tittel + ' ' + m.sok + ' ' + navn).toLowerCase())}">
+    <div class="emne" data-sok="${esc((m.tittel + ' ' + m.sok + ' ' + navn + ' ' + (m.valg||[]).map(v=>v[0]+' '+v[1]).join(' ') + ' ' + (m.tekst||[]).map(t=>typeof t==='string'?t:t.t).join(' ')).toLowerCase())}">
       <label><input type="checkbox" data-mod="${m.id}"> ${esc(m.tittel)}</label>
       ${m.valg.length ? `<div class="under skjult" id="u-${m.id}">${m.valg.map((v, i) => `<label><input type="checkbox" data-valg="${m.id}:${i}"> ${esc(v[0])}</label>`).join('')}</div>` : ''}
     </div>`).join('');
@@ -151,11 +151,14 @@ DATA.grupper.forEach(([g, navn]) => {
 });
 $('felles').innerHTML = DATA.felles.map(f => `<label><input type="checkbox" data-felles="${f[0]}"> ${esc(f[1])}</label>`).join('');
 
+const SYN={'nøkler':'nøkkel','nøklene':'nøkkel','nøkkelen':'nøkkel','nøkkelbrikke':'brikke','politiet':'politi','selvmordstanker':'selvmord','trusler':'trus','truer':'tru','trussel':'trus','naboen':'nabo','naboer':'nabo','husleien':'husleie','fakturaen':'faktura','leiligheten':'leilighet','boligen':'bolig'};
+function varianter(o){const v=[o];if(SYN[o])v.push(SYN[o]);for(const s of ['ene','ane','ene','er','en','et','a','e']){if(o.length>=6&&o.endsWith(s)){v.push(o.slice(0,-s.length));break;}}return v;}
+function treff(sok,o){return varianter(o).some(x=>sok.includes(x));}
 $('sok').addEventListener('input', () => {
   const q = $('sok').value.trim().toLowerCase();
   document.querySelectorAll('.emne').forEach(e => {
     const valgt = e.querySelector('input[data-mod]').checked;
-    e.classList.toggle('skjult', !!q && !valgt && !q.split(/\s+/).every(o => e.dataset.sok.includes(o)));
+    e.classList.toggle('skjult', !!q && !valgt && !q.split(/\s+/).every(o => treff(e.dataset.sok, o)));
   });
   document.querySelectorAll('.gruppe').forEach(gr => gr.classList.toggle('skjult', !gr.querySelector('.emne:not(.skjult)')));
 });

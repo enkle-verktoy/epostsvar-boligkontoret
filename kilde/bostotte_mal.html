@@ -68,8 +68,11 @@ const norm = s => s.toLowerCase();
 $('liste').innerHTML = DATA.grupper.map(([g,navn]) => `<section class="gruppe" data-g="${g}"><h2>${esc(navn)}</h2>` +
   DATA.q.filter(q=>q[0]===g).map(q=>`<details data-sok="${esc(norm(q[1]+' '+q[2]+' '+q[3].join(' ')+' '+navn))}"><summary>${esc(q[1])}</summary><div class="svar">${q[3].map(avsnitt).join('')}<div class="kilde">Kilde: ${inline(q[4])}${q[5]?` · <a href="${esc(q[5])}" target="_blank" rel="noopener">Les i veilederen</a>`:''}</div></div></details>`).join('') + '</section>').join('')
   + '<p class="ingen skjult" id="ingen">Ingen treff. Prøv et annet ord, eller søk i <a href="https://www.husbanken.no/kommune/bostotte/veileder-i-regelverk-for-bostotte/" target="_blank" rel="noopener">veilederen</a>.</p>';
+const SYN={'nøkler':'nøkkel','nøklene':'nøkkel','nøkkelen':'nøkkel','nøkkelbrikke':'brikke','politiet':'politi','selvmordstanker':'selvmord','trusler':'trus','truer':'tru','trussel':'trus','naboen':'nabo','naboer':'nabo','husleien':'husleie','fakturaen':'faktura','leiligheten':'leilighet','boligen':'bolig'};
+function varianter(o){const v=[o];if(SYN[o])v.push(SYN[o]);for(const s of ['ene','ane','ene','er','en','et','a','e']){if(o.length>=6&&o.endsWith(s)){v.push(o.slice(0,-s.length));break;}}return v;}
+function treff(sok,o){return varianter(o).some(x=>sok.includes(x));}
 function filtrer(){const q=norm($('sok').value.trim());const ord=q.split(/\s+/).filter(Boolean);let n=0;
- document.querySelectorAll('details[data-sok]').forEach(d=>{const ok=!ord.length||ord.every(o=>d.dataset.sok.includes(o));d.classList.toggle('skjult',!ok);if(ok)n++;d.open=!!ord.length&&ok&&n<=3;});
+ document.querySelectorAll('details[data-sok]').forEach(d=>{const ok=!ord.length||ord.every(o=>treff(d.dataset.sok,o));d.classList.toggle('skjult',!ok);if(ok)n++;d.open=!!ord.length&&ok&&n<=3;});
  document.querySelectorAll('.gruppe').forEach(s=>s.classList.toggle('skjult',!s.querySelector('details[data-sok]:not(.skjult)')));
  $('ingen').classList.toggle('skjult',n>0);$('antall').textContent=ord.length?`${n} treff`:`${n} spørsmål`;}
 $('sok').addEventListener('input',filtrer);
