@@ -138,7 +138,7 @@ Q = [
   _g.liste(),
   'Boutgifter over taket tas ikke med i beregningen. Spesialtilpasset bolig gir %s kr mer per år. Taket er ikke det samme som Navs veiledende husleietak, som gjelder økonomisk stønad.' % _g.kr(_g.SPESIAL_TILLEGG),
   'Satsene endres vanligvis 1. juni. Gjeldende tall står i [Grenseverdier i bostøttesystemet](%s) (krever innlogging) og i [forskrift om bostøtte § 3](%s). Tallene her er kontrollert mot bostøttesystemet, %s.' % (_g.SYSTEM, _g.LOV, _g.KONTROLLERT)],
- 'Bostøttesystemet, Grenseverdier; forskrift om bostøtte § 3; veilederen 2.4.3.', SB + 'ovre-grense-for-boutgifter/'),
+ 'Bostøttesystemet, Grenseverdier; forskrift om bostøtte § 3; veilederen 2.4.3; BOL 2.5.5.', SB + 'ovre-grense-for-boutgifter/'),
 
 # ---------- INNTEKT ----------
 ('inntekt', 'Hvilken inntekt teller?', 'inntekt a-ordningen brutto lønn trygd kontantprinsipp under 20 år barn',
@@ -164,7 +164,7 @@ Q = [
   _g.inntekt_liste(),
   'Større husstander og de særlige gruppene: se [Grenseverdier i bostøttesystemet](%s).' % _g.SYSTEM,
   'Bruk [bostøttekalkulatoren](https://tjenester.husbanken.no/bostotte-kalkulator/index.html) eller «Finn inntektsgrensen til husstanden din» på [husbanken.no](https://www.husbanken.no/person/bostotte/kan-jeg-faa-bostotte/) for å finne grensen i en konkret sak.'],
- 'Veilederen 2.4.4, 2.5.1 og 2.9; forskrift om bostøtte §§ 1, 4, 7 og 13', S + 'beregning-og-utbetaling/'),
+ 'Bostøttesystemet, Grenseverdier; veilederen 2.4.4, 2.5.1 og 2.9; forskrift om bostøtte §§ 1, 4, 7 og 13; BOL 2.5.5', S + 'beregning-og-utbetaling/'),
 
 ('inntekt', 'Unge uføre og enslige alderspensjonister', 'ung ufør alderspensjon enslig gunstigere',
  ['Unge uføre (uføretrygdet med virkning før fylte 26 år, eller født med funksjonsnedsettelse) får en gunstigere egenandel og får automatisk kode 04 i systemet. Det gjelder ikke tidsbegrenset uførestønad eller AAP.',
