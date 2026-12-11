@@ -162,8 +162,8 @@ Q = [
   'Minste egenandel er 26 576 kr per år. Minste utbetaling er 63 kr i måneden.',
   'Øvre inntektsgrense per måned i Lørenskog (%s), uten ung ufør, enslig alderspensjonist eller spesialtilpasset bolig:' % _g.KONTROLLERT,
   _g.inntekt_liste(),
-  'Større husstander og de særlige gruppene: se [Grenseverdier i bostøttesystemet](%s).' % _g.SYSTEM,
-  'Bruk [bostøttekalkulatoren](https://tjenester.husbanken.no/bostotte-kalkulator/index.html) eller «Finn inntektsgrensen til husstanden din» på [husbanken.no](https://www.husbanken.no/person/bostotte/kan-jeg-faa-bostotte/) for å finne grensen i en konkret sak.'],
+  'I en konkret sak, og for større husstander og de særlige gruppene: åpne [Grenseverdier i bostøttesystemet](%s), og velg antall personer, barn og eventuelle særlige forhold.' % _g.SYSTEM,
+  'Innbyggere kan selv sjekke om de kan få bostøtte i [bostøttekalkulatoren](https://tjenester.husbanken.no/bostotte-kalkulator/index.html).'],
  'Bostøttesystemet, Grenseverdier; veilederen 2.4.4, 2.5.1 og 2.9; forskrift om bostøtte §§ 1, 4, 7 og 13; BOL 2.5.5', S + 'beregning-og-utbetaling/'),
 
 ('inntekt', 'Unge uføre og enslige alderspensjonister', 'ung ufør alderspensjon enslig gunstigere',
