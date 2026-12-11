@@ -203,6 +203,7 @@ EN = {
   'If you do not have BankID, you can apply on paper. Print the [application form from Husbanken](https://nedlasting.husbanken.no/Filer/9s01.pdf), fill it in and send it with documentation to Lørenskog kommune v/Boligkontoret, postboks 304, 1471 Lørenskog. We must receive the application by the 25th of the month. You can find other forms on [Husbanken\'s forms page](https://www.husbanken.no/person/bostotte/skjemaer/).',
   'Husbanken has [information about housing allowance in several languages](https://www.husbanken.no/kommune/bostotte/informasjonsmateriell-bostotte/).',
   'When you move, you must apply for housing allowance again. ' + FLYTT_BS,
+  'There is an upper limit for how high housing costs can be included when housing allowance is calculated. If the rent is higher than the limit, housing allowance is calculated based on the limit. The housing allowance calculator takes this into account.',
  ]},
 'bs-status': {
  'tekst': [

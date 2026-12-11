@@ -1,3 +1,4 @@
+11.12.2026 Øvre grense for boutgifter i bostøtten (Lørenskog) er lagt inn i E-postsvar, Telefon og Bostøtte, med lenke til gjeldende grenseverdier
 10.12.2026 Tips om Copilot for andre språk, og nytt valg nederst: «Tips om å oversette svaret» (norsk og engelsk)
 10.12.2026 Engelsk versjon av svarene: velg «English» øverst, så blir hele svaret på engelsk
 10.12.2026 Nytt emne i E-postsvar: «Henvendelse fra politiet» (BOL 1.2.3)

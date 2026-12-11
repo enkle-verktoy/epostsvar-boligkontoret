@@ -3,6 +3,7 @@
 
 K = 'https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/'
 import compilo as _cmp
+import bostotte_grenser as _g
 _cd = _cmp.doc
 L = {
  'hb_skjema9s01': 'https://nedlasting.husbanken.no/Filer/9s01.pdf',
@@ -302,8 +303,9 @@ M = [
   ('Har ikke BankID', 'Har du ikke BankID, kan du søke på papir. Skriv ut [søknadsskjemaet fra Husbanken](%s), fyll det ut og send det med dokumentasjon til Lørenskog kommune v/Boligkontoret, postboks 304, 1471 Lørenskog. Søknaden må være hos oss innen den 25. i måneden. Andre skjemaer finner du på [Husbankens side om skjemaer](%s).' % (L['hb_skjema9s01'], L['hb_skjemaer'])),
   ('Informasjon på andre språk', 'Husbanken har [informasjon om bostøtte på flere språk](%s).' % L['hb_sprak']),
   ('Flytter', 'Når du flytter, må du søke bostøtte på nytt. Før du kan søke for den nye boligen, må adressen være registrert i Folkeregisteret. Når du søker bostøtte, kommer adressen du er registrert på, opp automatisk. Meld derfor flytting på [skatteetaten.no](%s) så snart du vet innflyttingsdatoen, og oppgi den datoen i flyttemeldingen. Du kan melde flytting tidligst 31 dager før du flytter. Det tar ofte et par uker før den nye adressen er registrert.' % L['flytte']),
+  ('Høy husleie', 'Det er en øvre grense for hvor høye boutgifter som tas med når bostøtten beregnes. Er husleien høyere enn grensen, regnes bostøtten ut fra grensen. Bostøttekalkulatoren tar hensyn til dette.'),
  ],
- 'pass': 'Alle på Boligkontoret kan veilede om bostøtte. Vi viser til selvhjulpenhet: tilby hjelp til utfylling bare når personen ikke klarer det selv, for eksempel på grunn av språk eller funksjonsnedsettelse, og vurder tolk. Ikke regn ut eller lov beløp. Regelverk og satser endres, så sjekk Husbankens veileder før du svarer på spørsmål om beregning og inntektsgrenser. Se BOL 2.5.5.',
+ 'pass': 'Alle på Boligkontoret kan veilede om bostøtte. Vi viser til selvhjulpenhet: tilby hjelp til utfylling bare når personen ikke klarer det selv, for eksempel på grunn av språk eller funksjonsnedsettelse, og vurder tolk. Ikke regn ut eller lov beløp. Regelverk og satser endres, så sjekk Husbankens veileder før du svarer på spørsmål om beregning og inntektsgrenser. Se BOL 2.5.5. Øvre grense for boutgifter i Lørenskog fra ' + _g.GJELDER_FRA + ': ' + _g.kort() + '. Boutgifter over grensen regnes ikke med. Det er ikke det samme som Navs husleietak. Se [Grenseverdier i bostøttesystemet](' + _g.SYSTEM + ') og [forskrift om bostøtte § 3](' + _g.LOV + ').',
  'kilde': 'BOL 2.5.5; husbanken.no/person/bostotte; kommunens side «Bostøtte og økonomisk hjelp».'},
 
 {'id': 'bs-status', 'g': 'bs', 'tittel': 'Status, vedtak og utbetaling', 'sok': 'bostøtte status vedtak utbetaling ikke fått penger forsinket',

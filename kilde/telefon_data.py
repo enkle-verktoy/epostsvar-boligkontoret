@@ -6,6 +6,7 @@ import compilo as _cc
 L, INT, TLF, VAKT = data.L, data.INT, data.TLF, data.VAKT
 
 C = lambda i: 'https://x09.ksx.no/system.php?item=' + i + '&ok=pjzhfvtb2rn0d8w'
+import bostotte_grenser as _g
 R311 = C('34371')
 R123 = C('34537')
 R121 = C('34349')
@@ -122,7 +123,8 @@ Q = [
 
 # ---------- BOSTØTTE ----------
 ('bs', 'Spørsmål om bostøtte', 'bostøtte søke husbanken kalkulator',
- ['Bruk fanen «Bostøtte» for regelverket. Innbyggeren kan sjekke i [bostøttekalkulatoren](%s) og søke på [husbanken.no](%s). Bostøttetelefonen for kommunen er 22 96 18 81.' % (L['hb_kalk'], L['hb_bs'])],
+ ['Bruk fanen «Bostøtte» for regelverket. Innbyggeren kan sjekke i [bostøttekalkulatoren](%s) og søke på [husbanken.no](%s). Bostøttetelefonen for kommunen er 22 96 18 81.' % (L['hb_kalk'], L['hb_bs']),
+  'Øvre grense for boutgifter i Lørenskog fra ' + _g.GJELDER_FRA + ': ' + _g.kort() + '. Husleie over grensen regnes ikke med. Dette er ikke det samme som Navs husleietak.'],
  'BOL 2.5.5', C('34370')),
 
 # ---------- HUSLEIE ----------

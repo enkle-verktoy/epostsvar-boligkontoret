@@ -7,6 +7,7 @@ SO = S + 'opplysninger-om-soker-og-andre-som-bor-i-boligen/'
 SB = S + 'opplysninger-om-boligen-og-boutgiftene/'
 SI = S + 'opplysninger-om-inntekt-og-formue/'
 A = V + 'andre-oppgaver-i-bostottearbeidet/'
+import bostotte_grenser as _g
 VEILEDER_DATO = '29.06.2026'
 
 GRUPPER = [
@@ -132,11 +133,12 @@ Q = [
  ['Nei. Søker har fortsatt juridisk ansvar for boutgiftene, og mislighold gir ikke grunnlag for å stanse bostøtten. Bostøtten kan bare utbetales til kommunen med søkers skriftlige samtykke (transport), og ikke for gammel restanse.'],
  'Veilederen 2.3.1, 2.4.2 og 3.9', SB + 'boutgifter/'),
 
-('utgift', 'Boutgiftstaket i Lørenskog', 'boutgiftstak øvre grense lørenskog tak maks',
- ['Lørenskog har 12 720 kr høyere tak enn landet ellers. Taket per år (per måned i parentes):',
-  '- 1 person: 104 954 kr (8 746)\n- 2 personer: 126 494 kr (10 541)\n- 3 personer: 138 697 kr (11 558)\n- 4 personer: 150 902 kr (12 575)\n- 5 eller flere: 163 105 kr (13 592)',
-  'Boutgifter over taket tas ikke med i beregningen. Spesialtilpasset bolig gir 5 724 kr mer per år.'],
- 'Veilederen 2.4.3; forskrift om bostøtte § 3 (satser gjengitt i veilederen). Tallene per måned er regnet ut her.', SB + 'ovre-grense-for-boutgifter/'),
+('utgift', 'Boutgiftstaket i Lørenskog', 'boutgiftstak øvre grense lørenskog tak maks grenseverdier husleie høy husleie',
+ ['Lørenskog har %s kr høyere tak enn landet ellers. Taket gjelder fra %s:' % (_g.kr(_g.LORENSKOG_TILLEGG), _g.GJELDER_FRA),
+  _g.liste(),
+  'Boutgifter over taket tas ikke med i beregningen. Spesialtilpasset bolig gir %s kr mer per år. Taket er ikke det samme som Navs veiledende husleietak, som gjelder økonomisk stønad.' % _g.kr(_g.SPESIAL_TILLEGG),
+  'Satsene endres vanligvis 1. juni. Gjeldende tall står i [Grenseverdier i bostøttesystemet](%s) (krever innlogging) og i [forskrift om bostøtte § 3](%s).' % (_g.SYSTEM, _g.LOV)],
+ 'Forskrift om bostøtte § 3; veilederen 2.4.3. Tallene per måned er regnet ut her.', SB + 'ovre-grense-for-boutgifter/'),
 
 # ---------- INNTEKT ----------
 ('inntekt', 'Hvilken inntekt teller?', 'inntekt a-ordningen brutto lønn trygd kontantprinsipp under 20 år barn',
