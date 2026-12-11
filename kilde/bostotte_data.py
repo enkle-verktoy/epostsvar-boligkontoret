@@ -137,8 +137,8 @@ Q = [
  ['Lørenskog har %s kr høyere tak enn landet ellers. Taket gjelder fra %s:' % (_g.kr(_g.LORENSKOG_TILLEGG), _g.GJELDER_FRA),
   _g.liste(),
   'Boutgifter over taket tas ikke med i beregningen. Spesialtilpasset bolig gir %s kr mer per år. Taket er ikke det samme som Navs veiledende husleietak, som gjelder økonomisk stønad.' % _g.kr(_g.SPESIAL_TILLEGG),
-  'Satsene endres vanligvis 1. juni. Gjeldende tall står i [Grenseverdier i bostøttesystemet](%s) (krever innlogging) og i [forskrift om bostøtte § 3](%s).' % (_g.SYSTEM, _g.LOV)],
- 'Forskrift om bostøtte § 3; veilederen 2.4.3. Tallene per måned er regnet ut her.', SB + 'ovre-grense-for-boutgifter/'),
+  'Satsene endres vanligvis 1. juni. Gjeldende tall står i [Grenseverdier i bostøttesystemet](%s) (krever innlogging) og i [forskrift om bostøtte § 3](%s). Tallene her er kontrollert mot bostøttesystemet, %s.' % (_g.SYSTEM, _g.LOV, _g.KONTROLLERT)],
+ 'Bostøttesystemet, Grenseverdier; forskrift om bostøtte § 3; veilederen 2.4.3.', SB + 'ovre-grense-for-boutgifter/'),
 
 # ---------- INNTEKT ----------
 ('inntekt', 'Hvilken inntekt teller?', 'inntekt a-ordningen brutto lønn trygd kontantprinsipp under 20 år barn',
@@ -157,9 +157,12 @@ Q = [
  'Veilederen 2.5.1; forskrift om bostøtte § 5', SI + 'inntekt/'),
 
 ('inntekt', 'Hva er inntektsgrensen?', 'inntektsgrense for høy inntekt grense hvor mye kan tjene',
- ['Det finnes ingen fast inntektsgrense per husstand. Grensen avhenger av antall i husstanden, antall barn under 18, kommunen (Lørenskog har høyere boutgiftstak), om boligen er spesialtilpasset og om det er en ung ufør i husstanden. Overstiger inntekten grensen, gis det ikke bostøtte uansett hvor høye boutgiftene er.',
+ ['Inntektsgrensen avhenger av antall i husstanden, antall barn under 18, kommunen (Lørenskog har høyere boutgiftstak), om boligen er spesialtilpasset og om det er en ung ufør i husstanden. Overstiger inntekten grensen, gis det ikke bostøtte uansett hvor høye boutgiftene er.',
   'Slik beregnes bostøtten: godkjente boutgifter (opp til taket) minus egenandel, ganget med 73,7 prosent. Egenandelen bygger på vektet inntekt: inntekten deles på 1 for første person, pluss 0,13 for hver annen voksen og 0,15 for hvert barn. Eksempel: tre voksne med 300 000 kr gir 300 000 / 1,26 = 238 095 kr.',
   'Minste egenandel er 26 576 kr per år. Minste utbetaling er 63 kr i måneden.',
+  'Øvre inntektsgrense per måned i Lørenskog (%s), uten ung ufør, enslig alderspensjonist eller spesialtilpasset bolig:' % _g.KONTROLLERT,
+  _g.inntekt_liste(),
+  'Større husstander og de særlige gruppene: se [Grenseverdier i bostøttesystemet](%s).' % _g.SYSTEM,
   'Bruk [bostøttekalkulatoren](https://tjenester.husbanken.no/bostotte-kalkulator/index.html) eller «Finn inntektsgrensen til husstanden din» på [husbanken.no](https://www.husbanken.no/person/bostotte/kan-jeg-faa-bostotte/) for å finne grensen i en konkret sak.'],
  'Veilederen 2.4.4, 2.5.1 og 2.9; forskrift om bostøtte §§ 1, 4, 7 og 13', S + 'beregning-og-utbetaling/'),
 
