@@ -180,7 +180,7 @@ Q = [
  ['Veggedyr: leietaker har ansvar gjennom innboforsikringen. Har de ikke forsikring, eller dekker den ikke skadedyr, sender vi firma for å undersøke. Kakerlakker, mus og rotter i bygg kommunen eier: vi bestiller. I borettslag og sameie bekjemper borettslaget eller sameiet, men meld likevel fra til oss.',
   'Ikke bruk insektmiddel selv, og ikke sett ting ut i trapp eller fellesrom.'],
  'Kjerneheftet kapittel 6 og 7; BOL 2.3.4', R311),
-('bolig', 'Må jeg være hjemme når det skal gjøres arbeid?', 'arbeid håndverker låse opp befaring brannsjekk',
+('bolig', 'Må jeg være hjemme når det skal gjøres arbeid?', 'arbeid håndverker låse opp befaring brannsjekk brannvern brannsikkerhet',
  ['Arbeid varsles på forhånd (leiekontrakten punkt 5.4). Leietaker kan avtale at vi låser opp. Mindre arbeider kan flyttes, store planlagte arbeider kan ikke. Leietaker rydder selv og tar vare på egne verdisaker.',
   'Befaring varsles i god tid, helst minst ett døgn før hvis det ikke haster, ofte på SMS eller e-post fra Famac. Utleier har rett til adgang til boligen etter varsel (husleieloven § 5-6).',
   'Brannsjekk gjøres minst én gang i året, i november, og ved innflytting og befaring. Den varsles med brev i god tid, og leietaker kan i tillegg få SMS. Vi sjekker røykvarsler og slokkeutstyr, og leietaker signerer skjemaet.'],
@@ -191,7 +191,7 @@ Q = [
  'BOL 3.1.1', R311),
 
 # ---------- FEIL ----------
-('feil', 'Noe er ødelagt i boligen', 'feil skade reparasjon vedlikehold',
+('feil', 'Noe er ødelagt i boligen', 'feil skade reparasjon vedlikehold melding tekstmelding sms',
  ['Feil inne i boligen er Boligkontorets ansvar. Spør hva som er feil, hvor i boligen, om det haster og når leietaker kan nås. Kan leietaker ordne det selv med veiledning, oppfordre til det. Ellers registrerer du bestillingen i [Famac](%s) (Utleie › Leieobjekter › Aktiviteter › Ny aktivitet, ansvarlig: vedlikeholdsansvarlig). Ikke lov dato for utbedring.' % _cc.doc(34376),
   'Haster det, for eksempel vannlekkasje: ring leverandøren i tillegg og sett prioritet «høy» eller «kritisk». Leietaker kan også sende e-post til boligkontoret@lorenskog.kommune.no med adresse og gjerne bilde.',
   'Fellesarealer i borettslag eller sameie: styret eller vaktmesteren. Fellesarealer i kommunale bygg: Eiendom, meldes som avvik i Famac.',

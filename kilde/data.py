@@ -342,7 +342,7 @@ M = [
  'kilde': 'BOL 2.5.5; bustøttelova; forvaltningsloven § 29.'},
 
 # ---------------- LEIETAKERE ----------------
-{'id': 'le-feil', 'g': 'leie', 'tittel': 'Feil eller skade i boligen', 'sok': 'feil skade vedlikehold lekkasje vannlekkasje ovn varme mangel reparasjon fikse',
+{'id': 'le-feil', 'g': 'leie', 'tittel': 'Feil eller skade i boligen', 'sok': 'melding tekstmelding befaring feil skade vedlikehold lekkasje vannlekkasje ovn varme mangel reparasjon fikse',
  'tekst': [
   'Takk for beskjed.',
  ],
