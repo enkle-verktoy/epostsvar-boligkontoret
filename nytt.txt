@@ -1,3 +1,4 @@
+16.12.2026 Oppdatert etter ny Famac-prosedyre for SMS og e-post til leietakere, og etter BOL 2.2.1, 2.3.2 og 2.3.3
 11.12.2026 Bostøtte: inntektsgrenser per måned for Lørenskog, hentet fra bostøttesystemet
 11.12.2026 Øvre grense for boutgifter i bostøtten (Lørenskog) er lagt inn i E-postsvar, Telefon og Bostøtte, med lenke til gjeldende grenseverdier
 10.12.2026 Tips om Copilot for andre språk, og nytt valg nederst: «Tips om å oversette svaret» (norsk og engelsk)

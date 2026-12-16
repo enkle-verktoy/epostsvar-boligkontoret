@@ -9,6 +9,7 @@ C = lambda i: 'https://x09.ksx.no/system.php?item=' + i + '&ok=pjzhfvtb2rn0d8w'
 import bostotte_grenser as _g
 R311 = C('34371')
 R123 = C('34537')
+RFV = C('34563')
 R121 = C('34349')
 R122 = C('34350')
 
@@ -44,7 +45,7 @@ Q = [
 ('sikkerhet', 'Innbyggeren truer eller blir utagerende', 'trussel trusler truer vold sint utagerende skjeller ut',
  ['Ved trusler: skriv ned det som blir sagt, så ordrett som mulig. Du kan avslutte samtalen. Konkluder ikke i en vanskelig samtale; svar heller skriftlig i etterkant.',
   'Ved fare: kom deg i sikkerhet, ring 112, og varsle kolleger og leder.',
-  'Etterpå: meld hendelsen som avvik i Compilo. Leder følger opp samme dag. Personer med kjent risiko inviteres ikke til møte på Rådhuset, og ved hjemmebesøk hos beboere med kjent risiko skal dere være to.'],
+  'Etterpå: meld hendelsen som avvik i Compilo. Leder følger opp samme dag. Personer med kjent risiko inviteres ikke til møte på Rådhuset, og ved hjemmebesøk hos beboere med kjent risiko skal dere være to. Sjekk i Famac om leietaker er merket med risiko før hjemmebesøk og befaring.'],
  'BOL 1.2.1', R121),
 ('sikkerhet', 'Politiet ringer', 'politi nøkkel tilgang opplysninger taushetsplikt tjenestenummer dødsfall forsegling plombert spaning',
  ['En adresse er i utgangspunktet ikke taushetsbelagt, men at noen bor i kommunal bolig, røper et klientforhold og er taushetsbelagt. Det samme gjelder leietakers personlige forhold, også overfor politiet. Unntak: opplysninger om lovbrudd når det er ønskelig av allmenne hensyn, og når det er nødvendig for å unngå fare for liv eller helse.',
@@ -181,8 +182,9 @@ Q = [
  'Kjerneheftet kapittel 6 og 7; BOL 2.3.4', R311),
 ('bolig', 'Må jeg være hjemme når det skal gjøres arbeid?', 'arbeid håndverker låse opp befaring brannsjekk',
  ['Arbeid varsles på forhånd (leiekontrakten punkt 5.4). Leietaker kan avtale at vi låser opp. Mindre arbeider kan flyttes, store planlagte arbeider kan ikke. Leietaker rydder selv og tar vare på egne verdisaker.',
-  'Brannsjekk gjøres en gang i året, ellers befaring ved behov.'],
- 'BOL 3.1.1', R311),
+  'Befaring varsles i god tid, helst minst ett døgn før hvis det ikke haster, ofte på SMS eller e-post fra Famac. Utleier har rett til adgang til boligen etter varsel (husleieloven § 5-6).',
+  'Brannsjekk gjøres minst én gang i året, i november, og ved innflytting og befaring. Den varsles med brev i god tid, og leietaker kan i tillegg få SMS. Vi sjekker røykvarsler og slokkeutstyr, og leietaker signerer skjemaet.'],
+ 'BOL 3.1.1; BOL 2.2.1; BOL 2.3.3', R311),
 ('bolig', 'TV, internett og parkering', 'tv internett bredbånd leverandør parkering boligark',
  ['Det varierer fra bolig til bolig. Der det finnes en felles avtale, registrerer leietaker seg selv hos leverandøren og melder feil dit. Boligarket for boligen viser avtalene i borettslaget eller sameiet ([mappen Boligark](%s)).' % INT['boligark'],
   'Parkeringskort og gjesteparkering bestilles fra styret. Leietaker betaler for nytt kort.'],
@@ -192,13 +194,14 @@ Q = [
 ('feil', 'Noe er ødelagt i boligen', 'feil skade reparasjon vedlikehold',
  ['Feil inne i boligen er Boligkontorets ansvar. Spør hva som er feil, hvor i boligen, om det haster og når leietaker kan nås. Kan leietaker ordne det selv med veiledning, oppfordre til det. Ellers registrerer du bestillingen i [Famac](%s) (Utleie › Leieobjekter › Aktiviteter › Ny aktivitet, ansvarlig: vedlikeholdsansvarlig). Ikke lov dato for utbedring.' % _cc.doc(34376),
   'Haster det, for eksempel vannlekkasje: ring leverandøren i tillegg og sett prioritet «høy» eller «kritisk». Leietaker kan også sende e-post til boligkontoret@lorenskog.kommune.no med adresse og gjerne bilde.',
-  'Fellesarealer i borettslag eller sameie: styret eller vaktmesteren. Fellesarealer i kommunale bygg: Eiendom, meldes som avvik i Famac.'],
+  'Fellesarealer i borettslag eller sameie: styret eller vaktmesteren. Fellesarealer i kommunale bygg: Eiendom, meldes som avvik i Famac.',
+  'Skal leietaker varsles om at håndverker eller Drift kommer, kan du sende SMS eller e-post fra Famac. Se [Famac: varsle leietakere](%s).' % RFV],
  'BOL 3.1.1; BOL 2.3.2', R311),
 ('feil', 'Akutt skade på kveld eller i helg', 'akutt vannlekkasje vakt kveld helg',
  ['Akutt skade som ikke kan vente til neste virkedag: Bygg- og eiendomsvakt, 91 30 11 89. Ved lekkasje: steng stoppekranen først.'],
  'BOL 3.1.1', R311),
 ('feil', 'Praktiske ting de kan sjekke selv', 'ringeklokke komfyr komfyrvakt sikring tett avløp røykvarsler mugg',
- ['- Ringeklokke: trykk to ganger på snakkeknappen for volum.\n- Komfyr: sjekk komfyrvakt og sikringer.\n- Tett avløp: stempel eller avløpsåpner først.\n- Røykvarsler: test hver måned, bytt batteri årlig; batteri eller ny varsler kan fås hos oss.\n- Mugg: luft ofte, møbler 10 cm fra yttervegg.',
+ ['- Ringeklokke: trykk to ganger på snakkeknappen for volum.\n- Komfyr: sjekk komfyrvakt og sikringer.\n- Tett avløp: stempel eller avløpsåpner først.\n- Røykvarsler: test hver måned, bytt batteri årlig; batteri eller ny varsler kan fås hos oss. Klarer de ikke å bytte selv, bytter vi.\n- Mugg: luft ofte, møbler 10 cm fra yttervegg.',
   'Mer på [Praktisk hjelp med kommunal bolig](%s).' % L['praktisk']],
  'Kommunens side «Praktisk hjelp»; kjerneheftet', L['praktisk']),
 
