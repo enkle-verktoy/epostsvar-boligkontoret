@@ -56,6 +56,7 @@
   .typevalg label { flex:1; justify-content:center; border:1px solid var(--linje); border-radius:6px; padding:6px; font-weight:600; }
   .typevalg label:has(input:checked) { background:var(--bla); color:#fff; border-color:var(--bla); }
   .typevalg input { display:none; }
+.snarvei{background:#eef6f3;border-left:4px solid #1d4d44;padding:8px 10px;margin:6px 0;font-size:.92em;border-radius:4px}.snarvei b{color:#1d4d44}
 </style>
 </head>
 <body>
@@ -74,6 +75,7 @@
   <h2>Hva gjelder henvendelsen?</h2>
   <input type="search" id="sok" placeholder="Søk, for eksempel botid, faktura, veggedyr" autocomplete="off">
   <p id="sokinfo" style="font-size:.9em;margin:4px 0;color:#5a5a5a"></p>
+  <div id="snarvei"></div>
   <div id="emner"></div>
   <h2>Kan legges til i alle svar</h2>
   <div id="felles"></div>
@@ -159,6 +161,14 @@ const STOPP=new Set(['og','i','på','til','av','for','med','om','en','et','ei','
 function sokeord(q){const o=q.split(/\s+/).filter(Boolean);const r=o.filter(x=>!STOPP.has(x)&&x.length>2);return r.length?r:o;}
 function varianter(o){const v=[o];if(SYN[o])v.push(...SYN[o].split(' ').slice(0,1));for(const s of ['ene','ane','ene','er','en','et','a','e']){if(o.length>=6&&o.endsWith(s)){v.push(o.slice(0,-s.length));break;}}return v;}
 function treff(sok,o){return varianter(o).some(x=>x.length<=4?new RegExp('(^|[^a-zæøå0-9])'+x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(sok):sok.includes(x));}
+const SNARVEI=[
+ {ord:['signatur','e-postsignatur','epostsignatur','signaturmal'],html:'<b>E-postsignatur:</b> <a href="https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Boligkontoret_/Nyttig_informasjonsmateriell/Signaturer_epost.docx?web=1" target="_blank" rel="noopener">Mal for e-postsignatur</a>. Ny lenkeliste med veiviseren 17.12.2026. Laget du signaturen «Bolig – med lenker» før det, lim den inn på nytt i Outlook (Innstillinger → Signaturer).'},
+ {ord:['veiviser','veiviseren','veien til','hjemmeside','nettside','leie eller eie','neste steg','veien videre'],html:'<b>Veien til en bolig som passer deg:</b> <a href="https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/veien-til-en-bolig-som-passer-deg/veien-til-en-bolig-som-passer-deg/" target="_blank" rel="noopener">veiviseren</a>, <a href="https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/veien-til-en-bolig-som-passer-deg/hva-vurderer-vi-nar-du-soker-startlan/" target="_blank" rel="noopener">hva vi vurderer ved startlån</a>, <a href="https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/veien-til-en-bolig-som-passer-deg/budsjett-og-buffer/" target="_blank" rel="noopener">budsjett og buffer</a>, <a href="https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/veien-til-en-bolig-som-passer-deg/gjeld-derfor-lonner-det-seg-a-betale/" target="_blank" rel="noopener">gjeld</a> og <a href="https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/veien-til-en-bolig-som-passer-deg/in-english/" target="_blank" rel="noopener">In English</a>. Les gjennom sidene, så vet du hva innbyggeren møter.'},
+ {ord:['veiledningskort','veiledningskortet'],html:'<b>Veiledningskort boligbistand:</b> <a href="https://lorenskogkommune.sharepoint.com/sites/KIS-Eiendomsforvaltning/Delte%20dokumenter/Boligkontoret_/Skjemaer%20og%20s%C3%B8knader/Boligbistand/Veiledningskort%20boligbistand.docx?web=1" target="_blank" rel="noopener">åpne veiledningskortet</a>.'},
+ {ord:['boliglogg','boligloggen'],html:'<b>Boliglogg:</b> den digitale <a href="https://www.lorenskog.kommune.no/boliglogg" target="_blank" rel="noopener">boligloggen</a> på kommunens nettside kan lagres som PDF eller sendes på e-post. Brukes i «Hjelp til å finne bolig selv».'},
+];
+function visSnarvei(q){const t=q.toLowerCase();$('snarvei').innerHTML=!t?'':SNARVEI.filter(x=>x.ord.some(o=>t.includes(o)||(t.length>=5&&o.startsWith(t)))).map(x=>'<div class="snarvei">'+x.html+'</div>').join('');}
+$('sok').addEventListener('input', () => visSnarvei($('sok').value.trim()));
 $('sok').addEventListener('input', () => {
   const q = $('sok').value.trim().toLowerCase();
   document.querySelectorAll('.emne').forEach(e => {
