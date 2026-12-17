@@ -82,7 +82,7 @@ Q = [
 # ---------- HJELP TIL BOLIG ----------
 ('hjelp', 'Hvem kan hjelpe meg å finne bolig?', 'boligbistand finne bolig privat marked veiledning',
  ['Følg [veiledningskortet](%s): gi generell veiledning først, så egeninnsats i minst tre uker, deretter søknad om boligbistand.' % INT['veiledningskort'],
-  '- Finn.no: lagrede søk og varsler, ta kontakt med utleiere.\n- Husleienivå: Navs veiledende [husleietak](%s). Får de økonomisk stønad, må husleien godkjennes av Nav før kontrakten signeres.\n- Depositum søkes hos Nav, ikke hos Boligkontoret.\n- De kan ha rett til bostøtte i ny bolig.\n- Start en [boliglogg](%s) med en gang.' % (INT['husleietak'], INT['boliglogg']),
+  '- Finn.no: lagrede søk og varsler, ta kontakt med utleiere.\n- Husleienivå: Navs veiledende [husleietak](%s). Får de økonomisk stønad, må husleien godkjennes av Nav før kontrakten signeres.\n- Depositum søkes hos Nav, ikke hos Boligkontoret.\n- De kan ha rett til bostøtte i ny bolig.\n- Start den digitale [boligloggen](%s) med en gang. Den kan lagres som PDF eller sendes på e-post.' % (INT['husleietak'], L['boliglogg_web']),
   'Er det under én måned til de står uten bolig, eller ber de tydelig om hjelp, kan [søknadsskjemaet](%s) gis med en gang. Søknaden sendes til Nav Lørenskog.' % INT['skjema_bb']],
  'Veiledningskort boligbistand; BOL 2.1.4', R311),
 ('hjelp', 'Jeg står uten sted å sove i natt', 'akutt bostedsløs midlertidig nav',
@@ -96,8 +96,8 @@ Q = [
 # ---------- STARTLÅN ----------
 ('sl', 'Kan jeg få startlån?', 'startlån målgruppe vilkår botid ett år',
  ['Startlån er for den som har langvarige problemer med å få lån i vanlig bank. Vi ser på målgruppe, om de har spart det de kunne, og om de kan betjene lånet over tid og fortsatt ha nok å leve av.',
-  'Som hovedregel må de ha bodd i Lørenskog i minst ett år. Bor de i en annen kommune, anbefaler vi at de søker der. Ikke gi forhåndsvurdering: de må søke.',
-  'Les mer på kommunens side om [startlån](%s). Søknaden sendes digitalt hos [Husbanken](%s).' % (L['startlan_k'], L['hb_sl'])],
+  'Som hovedregel må de ha bodd i Lørenskog i minst ett år. Sterk tilknytning, for eksempel fast arbeid her, kan gi unntak, og det vurderes i søknaden. Ellers anbefaler vi at de søker i kommunen de bor i. Ikke gi forhåndsvurdering: de må søke.',
+  'Vis til siden [Hva vurderer vi når du søker startlån?](%s) og [budsjettverktøyet](%s). Søknaden sendes digitalt hos [Husbanken](%s).' % (L['sl_vurdering'], L['forbruksbudsjett'], L['hb_sl'])],
  'BOL 2.5.1; BOL 3.1.1', R311),
 ('sl', 'Hvor står saken min? (Startskudd)', 'startskudd status saksbehandlingstid melding',
  ['Finn saken i Startskudd: «Alle åpne saker», «Søk», og skriv navn eller fødselsdato.',
@@ -109,7 +109,7 @@ Q = [
   'Mens en klage er til behandling, kan søker ikke sende ny søknad. Begrunnelsen for avslaget står i vedtaket og kan leses opp.'],
  'BOL 2.5.4; BOL 3.1.1', R311),
 ('sl', 'Kan jeg søke på nytt etter avslag?', 'søke på nytt avslag gjeld',
- ['Ja, hvis inntekten øker varig eller gjelden går vesentlig ned. Ved avslag på målgruppe legger søker ved svar fra banken. Har søker gjeld, vis til Navs økonomi- og gjeldsrådgivning, 55 55 33 39.'],
+ ['Ja, hvis inntekten øker varig eller gjelden går vesentlig ned. Ved avslag på målgruppe legger søker ved svar fra banken. Har søker gjeld, vis til Navs økonomi- og gjeldsrådgivning, 55 55 33 39, og siden [Gjeld: derfor lønner det seg å betale](%s).' % L['gjeld_k']],
  'BOL 3.1.1', R311),
 ('sl', 'Jeg eier bolig og trenger en annen', 'bytte bolig selge egenkapital mellomfinansiering',
  ['Boligen de eier, må være solgt og salgssum og egenkapital avklart før de søker. Startlån gis som utgangspunkt ikke til mellomfinansiering. Ingen vet på forhånd hvor lang tid et salg tar eller hva boligen blir solgt for.'],
@@ -240,7 +240,8 @@ Q = [
 
 # ---------- ANNET ----------
 ('annet', 'Hjelp med økonomi og gjeld', 'økonomi gjeld gjeldsrådgivning forvaltning nav',
- ['Nav har økonomi- og gjeldsrådgivning (55 55 33 39) og frivillig forvaltning.'],
+ ['Nav har økonomi- og gjeldsrådgivning (55 55 33 39) og frivillig forvaltning.',
+  'På kommunens nettside: [budsjettverktøyet](%s), [Budsjett og buffer](%s) og [Gjeld: derfor lønner det seg å betale](%s).' % (L['forbruksbudsjett'], L['budsjett_buffer'], L['gjeld_k'])],
  'BOL 3.1.1', R311),
 ('annet', 'Behov for verge', 'verge vergemål',
  ['Be innringeren snakke med fastlegen eller annet helsepersonell.'],

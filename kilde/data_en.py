@@ -7,6 +7,9 @@ KOBO = 'https://kommunalbolig.husbanken.no/?behandlingsansvarlig=842566142'
 HB_BS = 'https://www.husbanken.no/person/bostotte/'
 HB_KALK = 'https://tjenester.husbanken.no/bostotte-kalkulator/'
 HB_SL = 'https://www.husbanken.no/person/startlaan/soke-startlaan-og-tilskudd/'
+VEI_EN = 'https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/veien-til-en-bolig-som-passer-deg/in-english/'
+SL_VURD = 'https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/veien-til-en-bolig-som-passer-deg/hva-vurderer-vi-nar-du-soker-startlan/'
+LOGG_EN = 'https://enkle-verktoy.github.io/boligskolen/boliglogg/?lang=en'
 SL_K = 'https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/startlan/'
 HB_LOGG = 'https://www.husbanken.no/person/logg-inn/'
 HJELP = 'https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/hjelp-til-vanskeligstilte-pa-boligmarkedet/'
@@ -117,7 +120,7 @@ EN = {
 'hj-finne': {
  'tekst': [
   'Here is some advice for when you are looking for housing yourself:',
-  '- Create saved searches with alerts on Finn.no, and contact landlords as quickly as possible.\n- If you receive financial support from Nav for rent, clarify the rent with your adviser before you sign a tenancy agreement.\n- You apply to Nav for a deposit or a municipal guarantee.\n- You may be entitled to [housing allowance from Husbanken](%s) in the new home. Check this in the [housing allowance calculator](%s).\n- When you go to a viewing, check that the home has smoke alarms, fire extinguishing equipment and a safe escape route.\n- Use your network, and tell people that you are looking.\n- Start the attached housing log straight away. Write down the date, the advert, who you contacted, viewings and the answer you got.' % (HB_BS, HB_KALK),
+  '- Create saved searches with alerts on Finn.no, and contact landlords as quickly as possible.\n- If you receive financial support from Nav for rent, clarify the rent with your adviser before you sign a tenancy agreement.\n- You apply to Nav for a deposit or a municipal guarantee.\n- You may be entitled to [housing allowance from Husbanken](%s) in the new home. Check this in the [housing allowance calculator](%s).\n- When you go to a viewing, check that the home has smoke alarms, fire extinguishing equipment and a safe escape route.\n- Use your network, and tell people that you are looking.\n- Start the [housing log](%s) straight away. Write down the date, the advert, who you contacted, viewings and the answer you got. You can save the log as a PDF or send it by email.' % (HB_BS, HB_KALK, LOGG_EN),
   'Try to find housing yourself for at least three weeks. If you have not found anything in that time, you can contact us again and send the housing log.',
  ],
  'valg': [
@@ -131,7 +134,7 @@ EN = {
  'tekst': [
   'A start-up loan can help people who have long-term difficulties getting a loan from an ordinary bank to buy their own home. The loan comes from Husbanken, but the municipality processes the application.',
   'We look at whether you are in the target group, whether you have saved what you have been able to, and whether you can repay the loan over time and still have enough to live on. Each application is assessed individually, and we cannot give an advance assessment by email.',
-  'You apply digitally at Husbanken, and the application goes automatically to Lørenskog municipality: [Søk startlån (Husbanken)](%s). You can read more on the municipality\'s page about [start-up loans](%s) (in Norwegian).' % (HB_SL, SL_K),
+  'You apply digitally at Husbanken, and the application goes automatically to Lørenskog municipality: [Søk startlån (Husbanken)](%s). Before you apply, you can read our [short English page about housing and start-up loans](%s), or [what we look at when you apply for a start-up loan](%s) (in Norwegian).' % (HB_SL, VEI_EN, SL_VURD),
  ],
  'valg': [
   BOTID_SL, BOTID_SL2, SL_KOMMUNE, SL_INNTEKT, SL_BANK, SL_STUDENT, SL_GJELD,
@@ -141,7 +144,7 @@ EN = {
  'tekst': [
   'Thank you for telling us about your situation. We cannot assess in advance whether you can get a start-up loan. The assessment is made when we have received the application and the documentation.',
   'To get a start-up loan, you must have long-term difficulties getting a loan from an ordinary bank, and you must have saved what you have been able to. You must also be able to repay the loan over time and still have enough to live on.',
-  'If you believe you meet the conditions, you can apply digitally at Husbanken: [Søk startlån (Husbanken)](%s). There you can also describe your situation and attach documentation.' % HB_SL,
+  'On the municipality\'s website you can read [what we look at when you apply for a start-up loan](%s) (in Norwegian), and a [short English version](%s). If you believe you meet the conditions, you can apply digitally at Husbanken: [Søk startlån (Husbanken)](%s). There you can also describe your situation and attach documentation.' % (SL_VURD, VEI_EN, HB_SL),
  ],
  'valg': [
   BOTID_SL, BOTID_SL2, SL_KOMMUNE, SL_INNTEKT, SL_BANK, SL_STUDENT, SL_GJELD,
@@ -183,7 +186,7 @@ EN = {
   'The reasons for the refusal are stated in the decision. You can appeal within three weeks of receiving the decision. The appeal must be in writing, and you should explain why you think the decision is wrong. You can upload the appeal as an attachment in your application. [Log in at Husbanken](%s) and find your application there. While an appeal is being processed, you cannot send a new application.' % HB_LOGG,
  ],
  'valg': [
-  'You can apply again if your situation changes, for example if your income increases permanently or your debt goes down significantly.',
+  'You can apply again if your situation changes, for example if your income increases permanently or your debt goes down significantly. On the municipality\'s website you can read [what we look at when you apply for a start-up loan](%s) (in Norwegian).' % SL_VURD,
   'We have received your appeal, and it will be registered on your application. We have informed your case officer, who will process the appeal and contact you if more information is needed. If the decision is upheld, the appeal will be forwarded to the municipality\'s appeals board, and you will be notified.',
  ]},
 'sl-har-lan': {

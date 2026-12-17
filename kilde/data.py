@@ -21,6 +21,12 @@ L = {
  'bostotte_k': K + 'bostotte-og-okonomisk-hjelp/',
  'startlan_k': K + 'startlan/',
  'vanskelig': K + 'hjelp-til-vanskeligstilte-pa-boligmarkedet/',
+ 'veien': K + 'veien-til-en-bolig-som-passer-deg/',
+ 'sl_vurdering': K + 'veien-til-en-bolig-som-passer-deg/hva-vurderer-vi-nar-du-soker-startlan/',
+ 'budsjett_buffer': K + 'veien-til-en-bolig-som-passer-deg/budsjett-og-buffer/',
+ 'gjeld_k': K + 'veien-til-en-bolig-som-passer-deg/gjeld-derfor-lonner-det-seg-a-betale/',
+ 'forbruksbudsjett': 'https://www.lorenskog.kommune.no/forbruksbudsjett',
+ 'boliglogg_web': 'https://www.lorenskog.kommune.no/boliglogg',
  'hb_sl': 'https://www.husbanken.no/person/startlaan/soke-startlaan-og-tilskudd/',
  'hb_lanevelger': 'https://www.husbanken.no/person/startlaan/lanevelger',
  'retn_sl': 'https://www.lorenskog.kommune.no/_f/p71/ief5489e7-ecc9-4019-91ef-370eb1ed8cd3/retningslinjer-for-behandling-av-startlan-og-tilskudd-i-lorenskog-kommune.pdf',
@@ -193,7 +199,7 @@ M = [
 {'id': 'hj-finne', 'g': 'hjelp', 'tittel': 'Hjelp til å finne bolig selv (generell veiledning)', 'sok': 'boligbistand finne bolig privat leie finn depositum boliglogg markedskontakt',
  'tekst': [
   'Her er noen råd når du leter etter bolig selv:',
-  '- Lag lagrede søk med varsel på Finn.no, og ta kontakt med utleiere så fort som mulig.\n- Får du økonomisk stønad fra Nav til husleien, må du avklare husleien med veilederen din før du skriver under leiekontrakt.\n- Depositum eller kommunal garanti søker du om hos Nav.\n- Du kan ha rett til [bostøtte fra Husbanken](%s) i den nye boligen. Sjekk det i [bostøttekalkulatoren](%s).\n- Sjekk at boligen har røykvarsler, slokkeutstyr og trygg rømningsvei når du er på visning.\n- Bruk nettverket ditt, og fortell at du leter.\n- Start boligloggen som ligger vedlagt med en gang. Skriv dato, annonse, hvem du har kontaktet, visninger og svaret du fikk.' % (L['hb_bs'], L['hb_kalk']),
+  '- Lag lagrede søk med varsel på Finn.no, og ta kontakt med utleiere så fort som mulig.\n- Får du økonomisk stønad fra Nav til husleien, må du avklare husleien med veilederen din før du skriver under leiekontrakt.\n- Depositum eller kommunal garanti søker du om hos Nav.\n- Du kan ha rett til [bostøtte fra Husbanken](%s) i den nye boligen. Sjekk det i [bostøttekalkulatoren](%s).\n- Sjekk at boligen har røykvarsler, slokkeutstyr og trygg rømningsvei når du er på visning.\n- Bruk nettverket ditt, og fortell at du leter.\n- Start [boligloggen](%s) med en gang. Skriv dato, annonse, hvem du har kontaktet, visninger og svaret du fikk. Loggen kan lagres som PDF eller sendes på e-post.' % (L['hb_bs'], L['hb_kalk'], L['boliglogg_web']),
   {'t': 'Prøv å finne bolig selv i minst tre uker. Finner du ikke bolig i løpet av den tiden, kan du ta kontakt med oss igjen og sende med boligloggen.', 'utenom_valg': ['hj-finne:1', 'hj-finne:2']},
  ],
  'valg': [
@@ -203,7 +209,7 @@ M = [
   ('Hvor mye husleie kan jeg ha?', 'Nav har veiledende øvre grenser for husleie ut fra hvor stor husstanden er. En rimeligere bolig som dekker behovet, er alltid å foretrekke. Får du økonomisk stønad fra Nav, må veilederen din i Nav godkjenne husleien før du skriver under leiekontrakten.'),
   ('Bor på midlertidig botilbud', 'Bor du på et midlertidig botilbud, har du en booppfølger i Nav som kan hjelpe deg videre med å finne bolig. Vet du ikke hvem det er, kan du spørre Nav Lørenskog.'),
  ],
- 'pass': 'Kommunal bolig løser ikke et akutt behov: ved akutt behov er det Nav (midlertidig botilbud) og boligbistand som gjelder, og «Hvordan søke kommunal bolig» krysses ikke av. Følg veiledningskortet: generell veiledning først, så egeninnsats i minst tre uker. Legg alltid ved [boligloggen](%s). [Søknadsskjemaet](%s) gis først når de har prøvd i tre uker, når det er under én måned til de står uten bolig, eller når personen tydelig ber om hjelp og vil søke. Det er frivillig å gi samtykke i søknaden; uten samtykke behandles den likevel, men personen må kanskje skaffe mer dokumentasjon selv. Krysser du av for underpunktet, faller avsnittet om å prøve i tre uker bort. Vurder om tipslisten passer; slett den i Outlook hvis ikke. Etter boligsosial lov § 7 har en anmodning om bistand ingen formkrav, og egeninnsatsen er ingen sperre. Ikke send interne henvisninger. Journalfør henvendelsen som boligbistandssak i KOBO. Velg enten søknad (skjema og boliglogg) eller markedskontakt (har vedtak), ikke begge. Underpunktet om markedskontakt brukes bare når personen allerede har vedtak om boligbistand. Markedskontakten bistår bare brukere med vedtak, og Boligkontoret henviser ikke nye henvendelser internt (veiledningskortet). Loggfør henvendelsen på boligbistandssaken i KOBO før du gir beskjed til markedskontakt. Husleienivå: bruk tabellen [Husleietak og boligtyper](%s). Tallene er veiledende øvre grenser og gir ingen rett; gi ikke tilsagn. Se også [veiledningskortet](%s).' % (INT['boliglogg'], INT['skjema_bb'], INT['husleietak'], INT['veiledningskort']),
+ 'pass': 'Kommunal bolig løser ikke et akutt behov: ved akutt behov er det Nav (midlertidig botilbud) og boligbistand som gjelder, og «Hvordan søke kommunal bolig» krysses ikke av. Følg veiledningskortet: generell veiledning først, så egeninnsats i minst tre uker. Tipslisten lenker til den digitale [boligloggen](%s) på kommunens nettside; [PDF-versjonen](%s) kan legges ved for den som heller vil skrive for hånd. [Søknadsskjemaet](%s) gis først når de har prøvd i tre uker, når det er under én måned til de står uten bolig, eller når personen tydelig ber om hjelp og vil søke. Det er frivillig å gi samtykke i søknaden; uten samtykke behandles den likevel, men personen må kanskje skaffe mer dokumentasjon selv. Krysser du av for underpunktet, faller avsnittet om å prøve i tre uker bort. Vurder om tipslisten passer; slett den i Outlook hvis ikke. Etter boligsosial lov § 7 har en anmodning om bistand ingen formkrav, og egeninnsatsen er ingen sperre. Ikke send interne henvisninger. Journalfør henvendelsen som boligbistandssak i KOBO. Velg enten søknad (skjema og boliglogg) eller markedskontakt (har vedtak), ikke begge. Underpunktet om markedskontakt brukes bare når personen allerede har vedtak om boligbistand. Markedskontakten bistår bare brukere med vedtak, og Boligkontoret henviser ikke nye henvendelser internt (veiledningskortet). Loggfør henvendelsen på boligbistandssaken i KOBO før du gir beskjed til markedskontakt. Husleienivå: bruk tabellen [Husleietak og boligtyper](%s). Tallene er veiledende øvre grenser og gir ingen rett; gi ikke tilsagn. Se også [veiledningskortet](%s).' % (L['boliglogg_web'], INT['boliglogg'], INT['skjema_bb'], INT['husleietak'], INT['veiledningskort']),
  'kilde': 'Veiledningskort for boligbistand; BOL 2.1.4; BOL 3.1.1 «Hvem kan hjelpe meg mens jeg venter?».'},
 
 # ---------------- STARTLÅN ----------------
@@ -211,7 +217,7 @@ M = [
  'tekst': [
   'Startlån kan hjelpe deg som har langvarige problemer med å få lån i vanlig bank til å kjøpe egen bolig. Lånet kommer fra Husbanken, men det er kommunen som behandler søknaden.',
   'Vi ser på om du er i målgruppen, om du har spart det du har hatt mulighet til, og om du kan betjene lånet over tid og fortsatt ha nok å leve av. Hver søknad vurderes individuelt, og vi kan ikke gi en forhåndsvurdering på e-post.',
-  'Du søker digitalt hos Husbanken, og søknaden går automatisk til Lørenskog kommune: [Søk startlån (Husbanken)](%s). Les gjerne mer på kommunens side om [startlån](%s).' % (L['hb_sl'], L['startlan_k']),
+  'Du søker digitalt hos Husbanken, og søknaden går automatisk til Lørenskog kommune: [Søk startlån (Husbanken)](%s). Før du søker, kan du lese [hva vi vurderer når du søker startlån](%s) og [om budsjett og buffer](%s).' % (L['hb_sl'], L['sl_vurdering'], L['budsjett_buffer']),
  ],
  'valg': SL_VILKAR + [
   ('Tilskudd', 'I noen saker kan startlån kombineres med tilskudd. Det vurderer vi når vi behandler søknaden, så du trenger ikke søke om det særskilt.'),
@@ -223,7 +229,7 @@ M = [
  'tekst': [
   'Takk for at du forteller om situasjonen din. Vi kan ikke vurdere på forhånd om du kan få startlån. Vurderingen gjøres når vi har mottatt søknaden og dokumentasjonen.',
   'For å få startlån må du ha langvarige problemer med å få lån i vanlig bank, og du må ha spart det du har hatt mulighet til. Du må også kunne betjene lånet over tid og fortsatt ha nok å leve av.',
-  'Mener du at du fyller vilkårene, kan du søke digitalt hos Husbanken: [Søk startlån (Husbanken)](%s). Der kan du også beskrive situasjonen din og legge ved dokumentasjon.' % L['hb_sl'],
+  'På kommunens nettside kan du lese [hva vi vurderer når du søker startlån](%s). Mener du at du fyller vilkårene, kan du søke digitalt hos Husbanken: [Søk startlån (Husbanken)](%s). Der kan du også beskrive situasjonen din og legge ved dokumentasjon.' % (L['sl_vurdering'], L['hb_sl']),
  ],
  'valg': SL_VILKAR + [
   ('Dokumentasjon som trengs', 'Vanligvis trenger vi siste skattemelding, de tre siste lønnsslippene eller dokumentasjon på ytelser fra Nav, oversikt over gjeld og egenkapital og dokumentasjon på botid. Alle voksne som skal bo i boligen, må være med i søknaden.'),
@@ -276,7 +282,7 @@ M = [
   {'t': 'Begrunnelsen for avslaget står i vedtaket. Du kan klage innen tre uker fra du fikk vedtaket. Klagen må være skriftlig, og du bør skrive hvorfor du mener vedtaket er feil. Du kan laste opp klagen som vedlegg i søknaden din. [Logg inn hos Husbanken](%s) og finn søknaden din der. Mens en klage er til behandling, kan du ikke sende ny søknad.' % L['hb_logginn'], 'utenom_valg': 'sl-avslag:1'},
  ],
  'valg': [
-  ('Søke på nytt', 'Du kan søke på nytt hvis situasjonen din endrer seg, for eksempel hvis inntekten øker varig eller gjelden går vesentlig ned.'),
+  ('Søke på nytt', 'Du kan søke på nytt hvis situasjonen din endrer seg, for eksempel hvis inntekten øker varig eller gjelden går vesentlig ned. På kommunens nettside kan du lese [hva vi vurderer når du søker startlån](%s) og [om gjeld](%s).' % (L['sl_vurdering'], L['gjeld_k'])),
   ('Klagen er mottatt', 'Vi har mottatt klagen din, og den blir registrert på søknaden din. Vi har gitt beskjed til saksbehandleren din, som behandler klagen og tar kontakt med deg hvis det trengs flere opplysninger. Hvis vedtaket blir stående, sendes klagen videre til kommunens klagenemnd, og du får beskjed om det.'),
  ],
  'pass': 'Spør de hvordan de klager: grunnteksten forteller at klagen kan lastes opp som vedlegg i søknaden hos Husbanken. Kommer klagen på e-post: kryss av for «Klagen er mottatt» (da faller forklaringen om hvordan man klager bort), registrer klagen i Startskudd og gi beskjed til saksbehandler. Se BOL 2.5.4.',
