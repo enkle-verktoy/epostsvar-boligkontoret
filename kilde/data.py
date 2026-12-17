@@ -89,7 +89,7 @@ GRUPPER = [
 # Hver modul: id, gruppe, tittel, sok (søkeord), tekst (avsnitt), valg (tilleggsavsnitt som kan krysses av), pass (intern merknad), kilde
 M = [
 # ---------------- KOMMUNAL BOLIG ----------------
-{'id': 'kb-soke', 'g': 'kb', 'tittel': 'Hvordan søke kommunal bolig', 'sok': 'søke søknad kobo papir skjema bankid',
+{'id': 'kb-soke', 'g': 'kb', 'tittel': 'Hvordan søke kommunal bolig', 'sok': 'søke søknad kobo papir skjema bankid kommunal bolig leilighet bolig hvordan',
  'tekst': [
   'Kommunal bolig er et tilbud til deg som ikke klarer å skaffe deg en egnet bolig selv eller med annen offentlig hjelp. For å søke må du være over 18 år og som hovedregel ha bodd i Lørenskog de siste tre årene. Du må også ha prøvd å finne bolig selv.',
   'Du finner vilkårene og søknaden på kommunens side [Søke kommunal bolig](%s). Du søker enklest digitalt i [KOBO](%s).' % (L['kb'], L['kobo']) + ' Har du ikke BankID, kan du bruke papirskjemaet på samme side og sende det med dokumentasjon til Lørenskog kommune v/Boligkontoret, postboks 304, 1471 Lørenskog.',
@@ -102,7 +102,7 @@ M = [
  'pass': 'Kommunal bolig er ikke lovpålagt. Ikke lov bolig eller si noe om utfallet. Vedtak fattes av Nav eller Tildelingskontoret; Boligkontoret er kontaktpunkt. Ber personen om mer hjelp mens de venter, se «Hjelp til å finne bolig selv». Søknad om kommunal bolig er et eget spor og erstatter ikke søknad om boligbistand (veiledningskortet). Kommunal bolig løser ikke et akutt behov: ved akutt behov er det Nav (midlertidig botilbud) og boligbistand som gjelder, og «Hvordan søke kommunal bolig» krysses ikke av.',
  'kilde': 'BOL 3.1.1 «Søke kommunal bolig»; kommunens nettside «Søke kommunal bolig»; retningslinjer for tildeling punkt 2, 6.1 og 7.4; BOL 2.1.1.'},
 
-{'id': 'kb-botid', 'g': 'kb', 'tittel': 'Bor ikke i Lørenskog / kort botid', 'sok': 'flytte botid tre år unntak bor i annen kommune',
+{'id': 'kb-botid', 'g': 'kb', 'tittel': 'Bor ikke i Lørenskog / kort botid', 'sok': 'flytte botid tre år unntak bor i annen kommune flyttet nylig tilknytning',
  'tekst': [
   {'t': 'Som hovedregel må du ha bodd i Lørenskog de siste tre årene for å få kommunal bolig. Les gjerne mer på kommunens side [Søke kommunal bolig](%s).' % L['kb'], 'utenom': 'kb-soke'},
   'Det kan gjøres unntak fra hovedregelen ved spesielle forhold. Det vurderes når en søknad behandles, og vi kan ikke gi en forhåndsvurdering på e-post. Det er også lang ventetid på kommunal bolig, selv for dem som har bodd her i mange år.',
@@ -115,7 +115,7 @@ M = [
  'pass': 'Skriv ikke «selvsagt» og ikke at kommunen prioriterer «våre egne innbyggere». Hovedregelen om botid står på kommunens side «Søke kommunal bolig» og i retningslinjene (punkt 2). Vis til nettsiden; retningslinjene trenger ikke lenkes i svaret. Krysser du også av for «Hvordan søke kommunal bolig», faller første avsnitt bort, fordi botid og lenke står der. Skriv «du», ikke «man».',
  'kilde': 'Retningslinjer for tildeling punkt 2 og 2.7; BOL 2.1.1; boligsosial lov § 3 (kommunen der personen oppholder seg).'},
 
-{'id': 'kb-status', 'g': 'kb', 'tittel': 'Status på søknad og venteliste', 'sok': 'status venteliste vedtak når',
+{'id': 'kb-status', 'g': 'kb', 'tittel': 'Status på søknad og venteliste', 'sok': 'status venteliste vedtak når ventetid hvor lenge kø ventelisten får jeg',
  'tekst': [
   'Har du søkt digitalt, kan du følge saken din og sende meldinger til saksbehandler i [Din søknad hos Husbanken](https://www.husbanken.no/person/).',
   'Har du fått vedtak om kommunal bolig, står du på venteliste. Vi kontakter deg når vi har en bolig som passer for deg. Vi kan ikke si når det blir.',
@@ -127,7 +127,7 @@ M = [
  'pass': 'Ikke si noe om plass på ventelisten eller hvem som får bolig først. Tildeling skjer i tildelingsmøtet etter en samlet vurdering.',
  'kilde': 'Kommunens nettside «Søke kommunal bolig»; BOL 2.1.1.'},
 
-{'id': 'kb-ja', 'g': 'kb', 'tittel': 'Takker ja til tilbud om bolig', 'sok': 'takker ja tilbud bolig innflytting kontrakt',
+{'id': 'kb-ja', 'g': 'kb', 'tittel': 'Takker ja til tilbud om bolig', 'sok': 'takker ja tilbud bolig innflytting kontrakt tildelt tildeling innflyttingsrutine innflyttingsmappe nøkkelutlevering',
  'tekst': [
   'Takk for svaret. Vi har registrert at du takker ja til boligen i [adresse]. Vi tar kontakt for å avtale signering av leiekontrakt og innflytting.',
  ],
@@ -139,7 +139,7 @@ M = [
  'pass': 'Ved innflytting åpnes stoppekranen, og leietaker skal få vist hvor den er og hvordan den brukes (BOL 2.2.1). Husleien for boligen finner du i [Husleiepriser](%s) (internt). Sjekk dato for innflytting og om boligen ligger i borettslag før du svarer.' % INT['husleiepriser'] + ' Følg innflyttingsrutinen BOL 2.2.2 Inn- og utflytting, og bruk [innflyttingsmappen](%s) (maler og utskrift) ved signering og innflytting.' % INT['innflyttingsmappe'],
  'kilde': 'BOL 2.1.1 (innsøking i borettslag); BOL 2.2.2; leiekontrakten (innboforsikring).'},
 
-{'id': 'kb-fornye', 'g': 'kb', 'tittel': 'Fornye leiekontrakt', 'sok': 'fornye ny kontrakt utløp forlenge',
+{'id': 'kb-fornye', 'g': 'kb', 'tittel': 'Fornye leiekontrakt', 'sok': 'fornye ny kontrakt utløp forlenge veien videre midlertidig treårig leie privat neste steg kontrakten går ut',
  'tekst': [
   'Ønsker du å bo videre etter at leiekontrakten går ut, må du søke om ny kontrakt. Gjør det i god tid, gjerne fire til seks måneder før kontrakten utløper.',
   'Du bruker vanlig [søknad om kommunal bolig i KOBO](%s) og krysser av for ny kontrakt. Les gjerne mer på [kommunens side om leiekontrakt](%s).' % (L['kobo'], L['kontrakt']),
@@ -150,7 +150,7 @@ M = [
  'pass': 'Fornyelse behandles av Nav eller Tildelingskontoret, ikke Boligkontoret. Se BOL 2.4.1.',
  'kilde': 'Kommunens nettside «Leiekontrakt»; BOL 2.4.1; BOL 3.1.1.'},
 
-{'id': 'kb-bytte', 'g': 'kb', 'tittel': 'Bytte kommunal bolig', 'sok': 'bytte større mindre bolig trangt flere barn',
+{'id': 'kb-bytte', 'g': 'kb', 'tittel': 'Bytte kommunal bolig', 'sok': 'bytte større mindre bolig trangt flere barn flytte til annen kommunal leilighet',
  'tekst': [
   'Har du behov for en større eller mindre bolig, kan du søke om å bytte. Du bruker vanlig [søknad om kommunal bolig i KOBO](%s), krysser av for bytte og skriver hvorfor du søker.' % L['kobo'],
   'Det er mangel på kommunale boliger, og det legges avgjørende vekt på om behovet ditt har endret seg så mye at boligen ikke lenger passer. Du får ikke automatisk større bolig når familien blir større, men vi gjør en individuell vurdering.',
@@ -170,7 +170,7 @@ M = [
  'kilde': 'Kommunens nettside «Søke kommunal bolig»; BOL 2.1.1; forvaltningsloven §§ 28, 29 og 33.'},
 
 # ---------------- HJELP OG AKUTT ----------------
-{'id': 'hj-akutt', 'g': 'hjelp', 'tittel': 'Står uten sted å bo', 'sok': 'akutt uten bolig natt overnatting midlertidig hjemløs',
+{'id': 'hj-akutt', 'g': 'hjelp', 'tittel': 'Står uten sted å bo', 'sok': 'akutt uten bolig natt overnatting midlertidig hjemløs bostedsløs tak sove i nødbolig',
  'tekst': [
   'Har du ikke et sted å sove i natt, må du kontakte Nav Lørenskog med en gang. Nav har ansvaret for midlertidig overnatting. Les gjerne mer på [Har du ikke et sted å bo? (Nav)](%s) og [kontaktsiden til Nav Lørenskog](%s).' % (L['nav_ikkebolig'], L['nav_lor']),
  ],
@@ -184,7 +184,7 @@ M = [
  'pass': 'Kommunal bolig løser ikke et akutt behov: ved akutt behov er det Nav (midlertidig botilbud) og boligbistand som gjelder, og «Hvordan søke kommunal bolig» krysses ikke av. Ring personen hvis det er mulig. E-post alene er ikke nok når noen står uten sted å sove. Henvis til Nav samme dag og journalfør henvendelsen i KOBO. Hva innbyggere skal gjøre utenom Navs åpningstid, er ikke avklart (BOL 2.1.5). Underpunktet om markedskontakt brukes bare når personen allerede har vedtak om boligbistand. Markedskontakten bistår bare brukere med vedtak, og Boligkontoret henviser ikke nye henvendelser internt (veiledningskortet). Loggfør henvendelsen på boligbistandssaken i KOBO før du gir beskjed til markedskontakt.',
  'kilde': 'Kommunens nettside «Midlertidig botilbud»; BOL 2.1.5; sosialtjenesteloven § 27.'},
 
-{'id': 'hj-miste', 'g': 'hjelp', 'tittel': 'Står i fare for å miste boligen', 'sok': 'utkastelse oppsigelse privat utleier miste bolig fravikelse',
+{'id': 'hj-miste', 'g': 'hjelp', 'tittel': 'Står i fare for å miste boligen', 'sok': 'utkastelse oppsigelse privat utleier miste bolig fravikelse kastet ut leiligheten husleierestanse namsmann',
  'tekst': [
   'Står du i fare for å miste boligen, bør du kontakte Nav Lørenskog så tidlig som mulig. Nav kan gi råd om økonomi og vurdere om du har rett til økonomisk hjelp. Se [sosiale tjenester hos Nav](%s).' % L['nav_sos'],
   'Kommunen kan også gi råd og bistand til å beholde boligen eller finne en ny. Les gjerne mer på [kommunens side om hjelp til vanskeligstilte på boligmarkedet](%s).' % L['vanskelig'],
@@ -196,7 +196,7 @@ M = [
  'pass': 'En e-post der noen ber om hjelp til å beholde bolig, er en henvendelse kommunen skal ta stilling til (boligsosial lov § 7). Journalfør som boligbistandssak i KOBO. Er det under én måned til husstanden står uten fast bolig, kan søknadsskjemaet gis med en gang: kryss av for «Hjelp til å finne bolig selv» og underpunktet om under én måned. Gjelder det kommunal bolig og heving, se BOL 2.3.6. Velg enten søknad (skjema og boliglogg) eller markedskontakt (har vedtak), ikke begge. Underpunktet om markedskontakt brukes bare når personen allerede har vedtak om boligbistand. Markedskontakten bistår bare brukere med vedtak, og Boligkontoret henviser ikke nye henvendelser internt (veiledningskortet). Loggfør henvendelsen på boligbistandssaken i KOBO før du gir beskjed til markedskontakt.',
  'kilde': 'Boligsosial lov §§ 4, 6 og 7; veiledningskort for boligbistand; BOL 2.1.4; BOL 2.3.6.'},
 
-{'id': 'hj-finne', 'g': 'hjelp', 'tittel': 'Hjelp til å finne bolig selv (generell veiledning)', 'sok': 'boligbistand finne bolig privat leie finn depositum boliglogg markedskontakt',
+{'id': 'hj-finne', 'g': 'hjelp', 'tittel': 'Hjelp til å finne bolig selv (generell veiledning)', 'sok': 'boligbistand finne bolig privat leie finn depositum boliglogg markedskontakt veien videre neste steg veiviser leilighet utleier visning finn.no egeninnsats bostøtte',
  'tekst': [
   'Her er noen råd når du leter etter bolig selv:',
   '- Lag lagrede søk med varsel på Finn.no, og ta kontakt med utleiere så fort som mulig.\n- Får du økonomisk stønad fra Nav til husleien, må du avklare husleien med veilederen din før du skriver under leiekontrakt.\n- Depositum eller kommunal garanti søker du om hos Nav.\n- Du kan ha rett til [bostøtte fra Husbanken](%s) i den nye boligen. Sjekk det i [bostøttekalkulatoren](%s).\n- Sjekk at boligen har røykvarsler, slokkeutstyr og trygg rømningsvei når du er på visning.\n- Bruk nettverket ditt, og fortell at du leter.\n- Start [boligloggen](%s) med en gang. Skriv dato, annonse, hvem du har kontaktet, visninger og svaret du fikk. Loggen kan lagres som PDF eller sendes på e-post.' % (L['hb_bs'], L['hb_kalk'], L['boliglogg_web']),
@@ -213,7 +213,7 @@ M = [
  'kilde': 'Veiledningskort for boligbistand; BOL 2.1.4; BOL 3.1.1 «Hvem kan hjelpe meg mens jeg venter?».'},
 
 # ---------------- STARTLÅN ----------------
-{'id': 'sl-generelt', 'g': 'sl', 'tittel': 'Kan jeg få startlån? Hvordan søke', 'sok': 'startlån søke målgruppe egenkapital husbanken',
+{'id': 'sl-generelt', 'g': 'sl', 'tittel': 'Kan jeg få startlån? Hvordan søke', 'sok': 'startlån søke målgruppe egenkapital husbanken veien videre neste steg veiviser eie kjøpe bolig kjøpe leilighet eie eller leie banken sa nei banklån egen bolig leie til eie budsjett gjeld',
  'tekst': [
   'Startlån kan hjelpe deg som har langvarige problemer med å få lån i vanlig bank til å kjøpe egen bolig. Lånet kommer fra Husbanken, men det er kommunen som behandler søknaden.',
   'Vi ser på om du er i målgruppen, om du har spart det du har hatt mulighet til, og om du kan betjene lånet over tid og fortsatt ha nok å leve av. Hver søknad vurderes individuelt, og vi kan ikke gi en forhåndsvurdering på e-post.',
@@ -225,7 +225,7 @@ M = [
  'pass': 'Ikke vurder økonomien eller utfallet på e-post, og ikke skriv «må ha fast jobb» eller at noen «må» søke i en annen kommune. Er det tydelig at et vilkår ikke er oppfylt, bruk underpunktene («kan se ut som»). Kravet er at inntekten er fast og varig (også trygd kan være det). Lenk til kommunens side og Husbanken i stedet for å forklare regelverket. Mer om vilkårene: BOL 2.5.1.',
  'kilde': 'Kommunens nettside «Startlån»; BOL 2.5.1; retningslinjer for startlån punkt 1.1, 2.3 og 2.4; BOL 3.1.1.'},
 
-{'id': 'sl-forklare', 'g': 'sl', 'tittel': 'Vil forklare situasjonen før de søker', 'sok': 'forklare situasjon forhåndsvurdering før søknad vurdere meg aktuell sjanse',
+{'id': 'sl-forklare', 'g': 'sl', 'tittel': 'Vil forklare situasjonen før de søker', 'sok': 'forklare situasjon forhåndsvurdering før søknad vurdere meg aktuell sjanse veien videre veiviser hva vurderer dere vilkår krav kriterier',
  'tekst': [
   'Takk for at du forteller om situasjonen din. Vi kan ikke vurdere på forhånd om du kan få startlån. Vurderingen gjøres når vi har mottatt søknaden og dokumentasjonen.',
   'For å få startlån må du ha langvarige problemer med å få lån i vanlig bank, og du må ha spart det du har hatt mulighet til. Du må også kunne betjene lånet over tid og fortsatt ha nok å leve av.',
@@ -266,7 +266,7 @@ M = [
  'pass': 'Gi ingen forhåndsvurdering. Er det uklart, spør hvem som skal bo i boligen (alder), om de eier eller leier, og hva som skal gjøres. Kommer henvendelsen fra ergoterapeut, svar ergoterapeuten med de samme opplysningene og la dem orientere brukeren; skriv ikke om helseopplysninger i svaret. Konkrete spørsmål om startlån eller tilskudd til tilpasning fra kommunen sendes videre til kollegaene som jobber med startlån. Tilskuddet til aldersvennlig oppgradering er en prøveordning; sjekk beløp og frister på [Husbankens side om tilskuddet](https://www.husbanken.no/person/tilskudd-til-oppgradering-av-bolig/) før du svarer. Lån til oppgradering: [Lån fra Husbanken](https://www.husbanken.no/person/lan-fra-husbanken/).',
  'kilde': 'Husbanken: Tilskudd til aldersvennlig oppgradering av egen bolig (oppdatert 08.12.2026) og Lån fra Husbanken; innspill fra boligkonsulent 9.12.2026.'},
 
-{'id': 'sl-status', 'g': 'sl', 'tittel': 'Har søkt: status og spørsmål om saken', 'sok': 'status behandlingstid søknad startskudd dokumentasjon',
+{'id': 'sl-status', 'g': 'sl', 'tittel': 'Har søkt: status og spørsmål om saken', 'sok': 'status behandlingstid søknad startskudd dokumentasjon saksbehandlingstid hvor lang tid',
  'tekst': [
   'Du kan følge saken din, se meldinger og sende dokumentasjon når du [logger inn hos Husbanken](%s). Der kan du også sende meldinger direkte til saksbehandler.' % L['hb_logginn'],
  ],
@@ -277,7 +277,7 @@ M = [
  'pass': 'Finn saken i Startskudd før du svarer. Opplysninger gis bare til søker selv. Behandlingstiden står i dialogfeltet; ikke lov noe utover det. Spørsmål som krever faglig vurdering, gis til saksbehandler. Se BOL 3.1.1, avsnittet «Når noen ringer om startlån».',
  'kilde': 'BOL 3.1.1; opplæringen «Startskudd: slik finner du fram».'},
 
-{'id': 'sl-avslag', 'g': 'sl', 'tittel': 'Avslag: klage eller søke på nytt', 'sok': 'avslag klage søke på nytt',
+{'id': 'sl-avslag', 'g': 'sl', 'tittel': 'Avslag: klage eller søke på nytt', 'sok': 'avslag klage søke på nytt nei startlån igjen ny søknad gjeld betalingsanmerkning',
  'tekst': [
   {'t': 'Begrunnelsen for avslaget står i vedtaket. Du kan klage innen tre uker fra du fikk vedtaket. Klagen må være skriftlig, og du bør skrive hvorfor du mener vedtaket er feil. Du kan laste opp klagen som vedlegg i søknaden din. [Logg inn hos Husbanken](%s) og finn søknaden din der. Mens en klage er til behandling, kan du ikke sende ny søknad.' % L['hb_logginn'], 'utenom_valg': 'sl-avslag:1'},
  ],
@@ -299,7 +299,7 @@ M = [
  'kilde': 'BOL 2.5.2; BOL 2.5.3.'},
 
 # ---------------- BOSTØTTE ----------------
-{'id': 'bs-soke', 'g': 'bs', 'tittel': 'Kan jeg få bostøtte? Hvordan søke', 'sok': 'bostøtte søke kalkulator frist',
+{'id': 'bs-soke', 'g': 'bs', 'tittel': 'Kan jeg få bostøtte? Hvordan søke', 'sok': 'bostøtte søke kalkulator frist husbanken støtte til husleie lav inntekt',
  'tekst': [
   'Bostøtte er en statlig støtte for deg som har lav inntekt og høye boutgifter. Husbanken har ansvaret for ordningen. Hvor mye du kan få, avhenger av hvor mange som bor i husstanden, samlet inntekt og boutgifter.',
   'I [bostøttekalkulatoren](%s) kan du sjekke om du kan få bostøtte. Du søker på [husbanken.no](%s). Søknadsfristen er den 25. hver måned, og bostøtten utbetales rundt den 20. måneden etter. Se [utbetalingsdatoene](%s).' % (L['hb_kalk'], L['hb_bs'], L['hb_utbet']),
@@ -410,7 +410,7 @@ M = [
  'pass': 'Pris er valgfritt. Kryss av for «Veiledende priser», bruk «Egen pris» når du vet hva akkurat denne nøkkelen koster, eller send svaret uten pris. Prisene følger prislisten i kjerneheftet (oktober 2026). Se BOL 2.2.3 Nøkkelhåndtering.',
  'kilde': 'Kommunens side «Praktisk hjelp med kommunal bolig»; BOL 2.2.3.'},
 
-{'id': 'le-faktura', 'g': 'leie', 'tittel': 'Husleie og faktura', 'sok': 'faktura husleie betale min side avtalegiro efaktura kopi utsette',
+{'id': 'le-faktura', 'g': 'leie', 'tittel': 'Husleie og faktura', 'sok': 'faktura husleie betale min side avtalegiro efaktura kopi utsette regning betaling forfall',
  'tekst': [
   'Du får faktura for husleien hver måned. Den gjelder inneværende måned og skal betales innen den 20. Du finner fakturaene dine på [Min side](%s). Det kan være lurt å opprette avtalegiro eller eFaktura i nettbanken, så husleien blir betalt i tide.' % L['minside'],
  ],
@@ -423,7 +423,7 @@ M = [
  'pass': 'Gjeldende husleie for boligen står i [Husleiepriser](%s) (internt). Betalingsstatus sjekkes i Xledger (BOL 3.2.2).' % INT['husleiepriser'] + ' Saker som er sendt til inkasso, vises ikke der; da sendes spørsmålet på e-post til fakturering@lorenskog.kommune.no.',
  'kilde': 'Kommunens side «Husleie»; BOL 3.1.1; BOL 3.2.2.'},
 
-{'id': 'le-inkasso', 'g': 'leie', 'tittel': 'Inkassovarsel og purring', 'sok': 'inkasso inkassovarsel purring betalt uenig kopi faktura',
+{'id': 'le-inkasso', 'g': 'leie', 'tittel': 'Inkassovarsel og purring', 'sok': 'inkasso inkassovarsel purring betalt uenig kopi faktura inkassobrev betalingsanmerkning gjeld',
  'tekst': [
   'Kommunen sender automatisk inkassovarsel når en faktura fortsatt er ubetalt 14 dager etter forfall. Det kommer ett varsel per faktura, på e-post eller i posten på samme måte som fakturaen, og varselet har purregebyr.',
  ],
@@ -449,7 +449,7 @@ M = [
  'pass': 'Gjeldende husleie for boligen står i [Husleiepriser](%s) (internt). Innsigelser mot regulering gis til den som har ansvaret for husleieregulering.' % INT['husleiepriser'] + ' Se BOL 2.3.1 og 3.3.2.',
  'kilde': 'Kommunens side «Husleie»; BOL 2.3.1; BOL 3.3.2; husleieloven kap. 4.'},
 
-{'id': 'le-oppsigelse', 'g': 'leie', 'tittel': 'Oppsigelse og utflytting', 'sok': 'si opp oppsigelse flytte ut utflytting nøkler vask',
+{'id': 'le-oppsigelse', 'g': 'leie', 'tittel': 'Oppsigelse og utflytting', 'sok': 'si opp oppsigelse flytte ut utflytting nøkler vask veien videre kjøpt bolig flytter',
  'tekst': [
   'Vi har mottatt oppsigelsen din. Oppsigelsestiden er tre måneder, og måneden du sier opp i, regnes med. Leieforholdet ditt avsluttes [dato]. Du betaler husleie i hele oppsigelsestiden, også hvis du flytter tidligere.',
   'Ta kontakt med oss for å avtale utflytting. Da leverer du nøklene, vasken blir godkjent, og vi går gjennom boligen sammen. Boligen skal være ren, ryddig og tømt, også boden. Les gjerne mer på [kommunens side om leiekontrakt](%s).' % L['kontrakt'],
@@ -531,7 +531,7 @@ M = [
  'pass': 'Bruk bare når du faktisk kan svare innen tidspunktet. Ikke send kvittering uten tidspunkt.',
  'kilde': 'Forvaltningsloven § 11 a (foreløpig svar).'},
 
-{'id': 'an-feil-sted', 'g': 'annet', 'tittel': 'Gjelder en annen tjeneste', 'sok': 'videresend feil adresse annen tjeneste nav',
+{'id': 'an-feil-sted', 'g': 'annet', 'tittel': 'Gjelder en annen tjeneste', 'sok': 'videresend feil adresse annen tjeneste nav økonomisk sosialhjelp gjeldsrådgivning',
  'tekst': [
   'Henvendelsen din gjelder [tema], som [tjeneste] har ansvaret for.',
  ],
