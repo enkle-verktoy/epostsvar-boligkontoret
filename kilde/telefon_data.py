@@ -187,7 +187,7 @@ Q = [
  'BOL 3.1.1; BOL 2.2.1; BOL 2.3.3', R311),
 ('bolig', 'Jeg fikk en SMS fra «FAMAC WEB»', 'famac web sms tekstmelding melding varsel beskjed avsender ukjent nummer',
  ['Meldingen er fra oss. Vi sender korte beskjeder fra Famac om befaring, brannsjekk, håndverkere eller vannstans og strømbrudd i bygget. Avsenderen vises som «FAMAC WEB», og meldingen slutter med «Hilsen Boligkontoret, Lørenskog kommune».',
-  'Leietaker kan ikke svare på SMS-en. Derfor ber meldingen dem ringe oss hvis tidspunktet ikke passer.',
+  'Leietaker kan ikke svare på SMS-en. Derfor ber meldingen dem ringe oss hvis tidspunktet ikke passer. Ta imot beskjeden, og gi den videre til den som sendte meldingen eller i den felles Teams-kanalen.',
   'SMS-en brukes bare til praktiske beskjeder. Vedtak, oppsigelse, advarsel og husleierestanse kommer alltid som brev.'],
  'BOL Famac: varsle leietakere på SMS eller e-post', RFV),
 ('bolig', 'TV, internett og parkering', 'tv internett bredbånd leverandør parkering boligark',
