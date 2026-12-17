@@ -136,13 +136,14 @@ M = [
   ('Innboforsikring', 'Du må ha innboforsikring når leieforholdet starter. Det er et krav i leiekontrakten. Innboforsikringen gir deg erstatning for det du eier, som møbler, klær og elektronikk, hvis det skjer en brann eller vannskade, også når skaden kommer fra en nabo. Vi anbefaler at du sammenligner priser og tegner forsikringen allerede nå, slik at den gjelder fra den dagen du får nøklene. Sørg for at den også dekker skadedyr.'),
   ('Borettslag godkjenner ny beboer', 'Boligen ligger i et borettslag. Når noen flytter inn i et borettslag, må styret godkjenne den nye beboeren. Det sørger vi for, og du trenger ikke gjøre noe. Styret kan bruke opptil en måned på å svare, så innflyttingsdatoen avhenger av når godkjenningen er på plass. Vi gir deg beskjed så snart vi vet datoen.'),
   ('Husleie og bostøtte', 'Husleien er [beløp] kroner i måneden. Har du lav inntekt, kan du ha rett til [bostøtte fra Husbanken](%s). Du kan sjekke om du kan få bostøtte i [bostøttekalkulatoren](%s), og søke på [husbanken.no](%s).\n\nFør du kan søke bostøtte for den nye boligen, må adressen være registrert i Folkeregisteret. Når du søker bostøtte, kommer adressen du er registrert på, opp automatisk. Meld derfor flytting på [skatteetaten.no](%s) så snart du vet innflyttingsdatoen, og oppgi den datoen i flyttemeldingen. Du kan melde flytting tidligst 31 dager før du flytter. Det tar ofte et par uker før den nye adressen er registrert.' % (L['hb_bs'], L['hb_kalk'], L['hb_bs'], L['flytte'])),
+  ('Strøm', 'Du må selv bestille strøm til boligen fra innflyttingsdagen. Er strøm ikke bestilt innen en uke etter innflytting, melder vi boligen inn på pliktstrøm hos Elvia.'),
  ],
  'pass': 'Ved innflytting åpnes stoppekranen, og leietaker skal få vist hvor den er og hvordan den brukes (BOL 2.2.1). Husleien for boligen finner du i [Husleiepriser](%s) (internt). Sjekk dato for innflytting og om boligen ligger i borettslag før du svarer.' % INT['husleiepriser'] + ' Følg innflyttingsrutinen BOL 2.2.2 Inn- og utflytting, og bruk [innflyttingsmappen](%s) (maler og utskrift) ved signering og innflytting.' % INT['innflyttingsmappe'],
  'kilde': 'BOL 2.1.1 (innsøking i borettslag); BOL 2.2.2; leiekontrakten (innboforsikring).'},
 
 {'id': 'kb-fornye', 'g': 'kb', 'tittel': 'Fornye leiekontrakt', 'sok': 'fornye ny kontrakt utløp forlenge veien videre midlertidig treårig leie privat neste steg kontrakten går ut',
  'tekst': [
-  'Ønsker du å bo videre etter at leiekontrakten går ut, må du søke om ny kontrakt. Gjør det i god tid, gjerne fire til seks måneder før kontrakten utløper.',
+  'Ønsker du å bo videre etter at leiekontrakten går ut, må du søke om ny kontrakt. Gjør det i god tid, gjerne fire til seks måneder før kontrakten utløper, og senest tre måneder før.',
   'Du bruker vanlig [søknad om kommunal bolig i KOBO](%s) og krysser av for ny kontrakt. Les gjerne mer på [kommunens side om leiekontrakt](%s).' % (L['kobo'], L['kontrakt']),
  ],
  'valg': [
@@ -163,7 +164,7 @@ M = [
 
 {'id': 'kb-klage', 'g': 'kb', 'tittel': 'Klage på vedtak om kommunal bolig', 'sok': 'klage avslag vedtak klagenemnd',
  'tekst': [
-  'Du kan klage innen tre uker fra du fikk vedtaket. Klagen må være skriftlig og underskrevet, enten på papir eller digitalt med BankID. Skriv hvilket vedtak du klager på, hvilken endring du ønsker, og hvorfor. Legg gjerne ved nye opplysninger og dokumentasjon.',
+  'Du kan klage innen tre uker fra du fikk vedtaket. Klagen må være skriftlig og underskrevet, enten på papir eller digitalt med BankID. Skriv hvilket vedtak du klager på, hvilken endring du ønsker, og hvorfor. Send klagen til Boligkontoret. Legg gjerne ved nye opplysninger og dokumentasjon.',
  ],
  'valg': [
   ('Klagen er mottatt', 'Vi har mottatt klagen din. Saken blir vurdert på nytt av den som fattet vedtaket. Hvis vedtaket blir stående, sendes klagen videre til kommunens klagenemnd, og du får beskjed om det.'),
@@ -231,7 +232,7 @@ M = [
  'tekst': [
   'Takk for at du forteller om situasjonen din. Vi kan ikke vurdere på forhånd om du kan få startlån. Vurderingen gjøres når vi har mottatt søknaden og dokumentasjonen.',
   'For å få startlån må du ha langvarige problemer med å få lån i vanlig bank, og du må ha spart det du har hatt mulighet til. Du må også kunne betjene lånet over tid og fortsatt ha nok å leve av.',
-  'På kommunens nettside kan du lese [hva vi vurderer når du søker startlån](%s). Mener du at du fyller vilkårene, kan du søke digitalt hos Husbanken: [Søk startlån (Husbanken)](%s). Der kan du også beskrive situasjonen din og legge ved dokumentasjon.' % (L['sl_vurdering'], L['hb_sl']),
+  'På kommunens nettside kan du lese [hva vi vurderer når du søker startlån](%s), og sette opp et budsjett i [budsjettverktøyet](%s). Mener du at du fyller vilkårene, kan du søke digitalt hos Husbanken: [Søk startlån (Husbanken)](%s). Der kan du også beskrive situasjonen din og legge ved dokumentasjon.' % (L['sl_vurdering'], L['forbruksbudsjett'], L['hb_sl']),
  ],
  'valg': SL_VILKAR + [
   ('Dokumentasjon som trengs', 'Vanligvis trenger vi siste skattemelding, de tre siste lønnsslippene eller dokumentasjon på ytelser fra Nav, oversikt over gjeld og egenkapital og dokumentasjon på botid. Alle voksne som skal bo i boligen, må være med i søknaden.'),
@@ -443,7 +444,7 @@ M = [
 {'id': 'le-regulering', 'g': 'leie', 'tittel': 'Endret husleie (indeksregulering)', 'sok': 'indeksregulering gjengs leie økning husleie varsel',
  'tekst': [
   'Husleien justeres hvert år. Etter ett og to år følger den prisveksten (konsumprisindeksen). Hvert tredje år justeres den etter hvordan leieprisene ellers har endret seg i markedet (gjengs leie). Du får varsel om endringen på forhånd.',
-  'Gjør endringen det vanskelig å betale husleien, kan du søke [bostøtte fra Husbanken](%s). Les gjerne mer på [kommunens side om husleie](%s).' % (L['hb_bs'], L['husleie']),
+  'Gjør endringen det vanskelig å betale husleien, kan du søke [bostøtte fra Husbanken](%s) og ta kontakt med Nav om økonomisk støtte. Les gjerne mer på [kommunens side om husleie](%s).' % (L['hb_bs'], L['husleie']),
  ],
  'valg': [
   ('Har sendt innsigelse', 'Vi har mottatt innsigelsen din og ser på saken. Du får svar fra oss.'),
@@ -520,6 +521,7 @@ M = [
  ],
  'valg': [
   ('Bodde sammen med avdøde', 'Er du ektefelle, eller barn eller barnebarn som har bodd sammen med avdøde de siste seks månedene, kan du ha rett til å overta leiekontrakten. Det gjelder også samboere som oppfyller vilkårene i husstandsfellesskapsloven. Gi beskjed til oss hvis du ønsker å bo videre.'),
+  ('Husleie etter dødsfallet', 'Husleien faktureres til og med den måneden leietakeren døde. Krav etter dødsfallet rettes mot dødsboet.'),
  ],
  'pass': 'Se BOL 2.4.2 og 3.3.5.',
  'kilde': 'Kommunens side «Leiekontrakt» (dødsbo); BOL 2.4.2; husleieloven § 8-2.'},

@@ -75,10 +75,11 @@ EN = {
   'You must have home contents insurance when the tenancy starts. This is a requirement in the tenancy agreement. Home contents insurance compensates you for what you own, such as furniture, clothes and electronics, if there is a fire or water damage, also when the damage comes from a neighbour. We recommend that you compare prices and take out the insurance now, so that it applies from the day you get the keys. Make sure it also covers pests.',
   'The home is in a housing cooperative. When someone moves into a housing cooperative, the board must approve the new resident. We will take care of this, and you do not need to do anything. The board can take up to a month to reply, so the moving-in date depends on when the approval is in place. We will let you know as soon as we know the date.',
   'The rent is NOK [amount] per month. If you have a low income, you may be entitled to [housing allowance from Husbanken](%s). %s\n\n%s' % (HB_BS, BS_KALK, FLYTT_BS),
+  'You must order electricity for the home yourself from the day you move in. If electricity has not been ordered within one week of moving in, we will register the home for default electricity supply (pliktstrøm) with Elvia.',
  ]},
 'kb-fornye': {
  'tekst': [
-  'If you want to continue living in the home after your tenancy agreement expires, you must apply for a new agreement. Do so in good time, preferably four to six months before the agreement expires.',
+  'If you want to continue living in the home after your tenancy agreement expires, you must apply for a new agreement. Do so in good time, preferably four to six months before the agreement expires, and no later than three months before.',
   'Use the ordinary [application for municipal housing in KOBO](%s) and tick the box for a new agreement. You can read more on the [municipality\'s page about tenancy agreements](%s) (in Norwegian).' % (KOBO, KONTRAKT),
  ],
  'valg': [
@@ -93,7 +94,7 @@ EN = {
  'valg': []},
 'kb-klage': {
  'tekst': [
-  'You can appeal within three weeks of receiving the decision. The appeal must be in writing and signed, either on paper or digitally with BankID. State which decision you are appealing, what change you want and why. You are welcome to attach new information and documentation.',
+  'You can appeal within three weeks of receiving the decision. The appeal must be in writing and signed, either on paper or digitally with BankID. State which decision you are appealing, what change you want and why. Send the appeal to the Housing Office (Boligkontoret). You are welcome to attach new information and documentation.',
  ],
  'valg': [
   'We have received your appeal. The case will be reviewed again by whoever made the decision. If the decision is upheld, the appeal will be forwarded to the municipality\'s appeals board, and you will be notified.',
@@ -145,7 +146,7 @@ EN = {
  'tekst': [
   'Thank you for telling us about your situation. We cannot assess in advance whether you can get a start-up loan. The assessment is made when we have received the application and the documentation.',
   'To get a start-up loan, you must have long-term difficulties getting a loan from an ordinary bank, and you must have saved what you have been able to. You must also be able to repay the loan over time and still have enough to live on.',
-  'On the municipality\'s website you can read [what we look at when you apply for a start-up loan](%s) (in Norwegian), and a [short English version](%s). If you believe you meet the conditions, you can apply digitally at Husbanken: [Søk startlån (Husbanken)](%s). There you can also describe your situation and attach documentation.' % (SL_VURD, VEI_EN, HB_SL),
+  'On the municipality\'s website you can read [what we look at when you apply for a start-up loan](%s) (in Norwegian), and a [short English version](%s). You can make a budget with our [budget tool](https://www.lorenskog.kommune.no/forbruksbudsjett), which is also available in English. If you believe you meet the conditions, you can apply digitally at Husbanken: [Søk startlån (Husbanken)](%s). There you can also describe your situation and attach documentation.' % (SL_VURD, VEI_EN, HB_SL),
  ],
  'valg': [
   BOTID_SL, BOTID_SL2, SL_KOMMUNE, SL_INNTEKT, SL_BANK, SL_STUDENT, SL_GJELD,
@@ -308,7 +309,7 @@ EN = {
 'le-regulering': {
  'tekst': [
   'The rent is adjusted every year. After one and two years, it follows price growth (the consumer price index). Every third year, it is adjusted according to how rents have otherwise changed in the market (market rent). You will be notified of the change in advance.',
-  'If the change makes it difficult to pay the rent, you can apply for [housing allowance from Husbanken](%s). You can read more on the [municipality\'s page about rent](%s) (in Norwegian).' % (HB_BS, HUSLEIE),
+  'If the change makes it difficult to pay the rent, you can apply for [housing allowance from Husbanken](%s) and contact Nav about financial support. You can read more on the [municipality\'s page about rent](%s) (in Norwegian).' % (HB_BS, HUSLEIE),
  ],
  'valg': [
   'We have received your objection and are looking into it. You will hear from us.',
@@ -367,6 +368,7 @@ EN = {
  ],
  'valg': [
   'If you are the spouse, or a child or grandchild who has lived with the deceased for the last six months, you may be entitled to take over the tenancy agreement. This also applies to cohabitants who meet the conditions of the Household Community Act. Let us know if you want to continue living in the home.',
+  'The rent is invoiced up to and including the month in which the tenant died. Claims after the death are directed to the estate.',
  ]},
 'an-mottatt': {
  'tekst': [

@@ -229,7 +229,7 @@ Q = [
  ['Oppsigelsen sendes skriftlig på e-post. Oppsigelsestiden er tre måneder, og måneden de sier opp i, teller med. Husleie betales i hele oppsigelsestiden.'],
  'BOL 3.1.1; BOL 2.2.2', R311),
 ('kontrakt', 'Jeg vil bo videre når kontrakten går ut', 'fornye kontrakt forlengelse veien videre neste steg leie privat kjøpe startlån midlertidig kontrakt',
- ['Søk om ny kontrakt 4 til 6 måneder før den går ut. Har de fått varsel om utflytting fordi kontrakten ikke er fornyet: søk på nytt, eller signer ny kontrakt hvis den er klar.',
+ ['Søk om ny kontrakt 4 til 6 måneder før den går ut, og senest 3 måneder før. Har de fått varsel om utflytting fordi kontrakten ikke er fornyet: søk på nytt, eller signer ny kontrakt hvis den er klar.',
   'Spør gjerne om de har tenkt på veien videre, og vis til [veiviseren](%s) på kommunens nettside. Den gir forslag til neste steg, enten det er å leie privat eller å kjøpe med startlån.' % L['veiviser']],
  'BOL 2.4.1; BOL 3.1.1', R311),
 ('kontrakt', 'Kan familiemedlemmer flytte inn?', 'familie flytte inn husstand',
