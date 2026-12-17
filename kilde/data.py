@@ -164,7 +164,7 @@ M = [
 
 {'id': 'kb-klage', 'g': 'kb', 'tittel': 'Klage på vedtak om kommunal bolig', 'sok': 'klage avslag vedtak klagenemnd',
  'tekst': [
-  'Du kan klage innen tre uker fra du fikk vedtaket. Klagen må være skriftlig og underskrevet, enten på papir eller digitalt med BankID. Skriv hvilket vedtak du klager på, hvilken endring du ønsker, og hvorfor. Legg gjerne ved nye opplysninger og dokumentasjon.',
+  'Du kan klage innen tre uker fra du fikk vedtaket. Klagen må være skriftlig og underskrevet. Skriv hvilket vedtak du klager på, hvilken endring du ønsker, og hvorfor. Legg gjerne ved nye opplysninger og dokumentasjon. Send klagen til Lørenskog kommune v/Boligkontoret, postboks 304, 1471 Lørenskog. Du kan også sende klagen på e-post til boligkontoret@lorenskog.kommune.no. Send ikke helseopplysninger på e-post.',
  ],
  'valg': [
   ('Klagen er mottatt', 'Vi har mottatt klagen din. Saken blir vurdert på nytt av den som fattet vedtaket. Hvis vedtaket blir stående, sendes klagen videre til kommunens klagenemnd, og du får beskjed om det.'),

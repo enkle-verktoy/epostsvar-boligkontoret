@@ -94,7 +94,7 @@ EN = {
  'valg': []},
 'kb-klage': {
  'tekst': [
-  'You can appeal within three weeks of receiving the decision. The appeal must be in writing and signed, either on paper or digitally with BankID. State which decision you are appealing, what change you want and why. You are welcome to attach new information and documentation.',
+  'You can appeal within three weeks of receiving the decision. The appeal must be in writing and signed. State which decision you are appealing, what change you want and why. You are welcome to attach new information and documentation. Send the appeal to Lørenskog kommune v/Boligkontoret, postboks 304, 1471 Lørenskog. You can also send the appeal by email to boligkontoret@lorenskog.kommune.no. Do not send health information by email.',
  ],
  'valg': [
   'We have received your appeal. The case will be reviewed again by whoever made the decision. If the decision is upheld, the appeal will be forwarded to the municipality\'s appeals board, and you will be notified.',
