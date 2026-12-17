@@ -94,7 +94,7 @@ EN = {
  'valg': []},
 'kb-klage': {
  'tekst': [
-  'You can appeal within three weeks of receiving the decision. The appeal must be in writing and signed, either on paper or digitally with BankID. State which decision you are appealing, what change you want and why. Send the appeal to the Housing Office (Boligkontoret). You are welcome to attach new information and documentation.',
+  'You can appeal within three weeks of receiving the decision. The appeal must be in writing and signed, either on paper or digitally with BankID. State which decision you are appealing, what change you want and why. You are welcome to attach new information and documentation.',
  ],
  'valg': [
   'We have received your appeal. The case will be reviewed again by whoever made the decision. If the decision is upheld, the appeal will be forwarded to the municipality\'s appeals board, and you will be notified.',
