@@ -128,7 +128,7 @@ EN = {
   NAV_TUNGT,
   'You can apply for help to find housing. Use the attached form «Søknad om hjelp til å skaffe eller beholde bolig» (application for help to find or keep housing). In section 8 of the form, describe what you have done to find housing, and attach the housing log and any rejections. If you have applied for municipal housing, that is a separate application and does not replace this one. Send the application to Nav Lørenskog, Skårersletta 61, 1473 Lørenskog, marked «NAV – søknad om boligbistand».',
   MARKED,
-  'Nav has guideline upper limits for rent based on the size of the household. A less expensive home that meets your needs is always preferable. If you receive financial support from Nav, your adviser at Nav must approve the rent before you sign the tenancy agreement.',
+  'If you can pay the rent yourself, you decide how much you want to pay. It is a good idea to make a budget first. If you need financial support from Nav for the rent, Nav has guideline upper limits based on the size of the household, and your adviser at Nav must approve the rent before you sign the tenancy agreement. A less expensive home that meets your needs is always preferable.',
   BOOPP,
  ]},
 'sl-generelt': {
