@@ -70,7 +70,7 @@ const SYN={'nøkler':'nøkkel','nøklene':'nøkkel','nøkkelen':'nøkkel','nøkk
 const STOPP=new Set(['og','i','på','til','av','for','med','om','en','et','ei','å','er','jeg','meg','vi','oss','de','du','deg','det','den','som','har','kan','skal','vil','må','hva','hvordan','hvor','når','ikke','min','mitt','mine','sin','fra','eller','at','så','the','a','to','of']);
 function sokeord(q){const o=q.split(/\s+/).filter(Boolean);const r=o.filter(x=>!STOPP.has(x)&&x.length>2);return r.length?r:o;}
 function varianter(o){const v=[o];if(SYN[o])v.push(...SYN[o].split(' ').slice(0,1));for(const s of ['ene','ane','ene','er','en','et','a','e']){if(o.length>=6&&o.endsWith(s)){v.push(o.slice(0,-s.length));break;}}return v;}
-function treff(sok,o){return varianter(o).some(x=>sok.includes(x));}
+function treff(sok,o){return varianter(o).some(x=>x.length<=4?new RegExp('(^|[^a-zæøå0-9])'+x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(sok):sok.includes(x));}
 function filtrer(){const q=norm($('sok').value.trim());const ord=sokeord(q);let n=0;
  const alle=[...document.querySelectorAll('details[data-sok]')];
  let modus=alle.some(d=>ord.every(o=>treff(d.dataset.sok,o)))?'alle':'noen';
