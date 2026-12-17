@@ -179,7 +179,7 @@ $('sok').addEventListener('input', () => {
   const ingenAlle = !!q && window.__sokmodus!=='noen' && !document.querySelector('.emne:not(.skjult)');
   if (ingenAlle) { window.__sokmodus='noen'; $('sok').dispatchEvent(new Event('input')); return; }
   const synlige = document.querySelectorAll('.emne:not(.skjult)').length;
-  $('sokinfo').textContent = !q ? '' : (synlige===0 ? 'Ingen treff. Prøv et annet ord, eller se BOL 3.1.1 i Compilo.' : (window.__sokmodus==='noen' && sokeord(q).length>1 ? 'Ingen treff på alle ordene. Viser treff på minst ett av dem.' : ''));
+  $('sokinfo').textContent = !q ? '' : (synlige===0 ? ($('snarvei').innerHTML ? '' : 'Ingen treff. Prøv et annet ord, eller se BOL 3.1.1 i Compilo.') : (window.__sokmodus==='noen' && sokeord(q).length>1 ? 'Ingen treff på alle ordene. Viser treff på minst ett av dem.' : ''));
   window.__sokmodus = undefined;
   document.querySelectorAll('.gruppe').forEach(gr => gr.classList.toggle('skjult', !gr.querySelector('.emne:not(.skjult)')));
 });
