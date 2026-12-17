@@ -22,6 +22,7 @@ L = {
  'startlan_k': K + 'startlan/',
  'vanskelig': K + 'hjelp-til-vanskeligstilte-pa-boligmarkedet/',
  'veien': K + 'veien-til-en-bolig-som-passer-deg/',
+ 'veiviser': K + 'veien-til-en-bolig-som-passer-deg/veien-til-en-bolig-som-passer-deg/',
  'sl_vurdering': K + 'veien-til-en-bolig-som-passer-deg/hva-vurderer-vi-nar-du-soker-startlan/',
  'budsjett_buffer': K + 'veien-til-en-bolig-som-passer-deg/budsjett-og-buffer/',
  'gjeld_k': K + 'veien-til-en-bolig-som-passer-deg/gjeld-derfor-lonner-det-seg-a-betale/',
@@ -146,6 +147,7 @@ M = [
  ],
  'valg': [
   ('Har fått varsel om utflytting', 'Har du fått varsel om utflytting fordi kontrakten ikke er fornyet, må du søke på nytt så raskt som mulig. Er ny kontrakt klar, må du signere den.'),
+  ('Tenke på veien videre', 'Kommunal bolig er for de fleste et tilbud for en periode. Det er lurt å tenke på veien videre i god tid. For noen er det å leie privat, for andre å kjøpe med startlån. I [veiviseren «Veien til en bolig som passer deg»](%s) kan du svare på noen spørsmål og få forslag til neste steg.' % L['veiviser']),
  ],
  'pass': 'Fornyelse behandles av Nav eller Tildelingskontoret, ikke Boligkontoret. Se BOL 2.4.1.',
  'kilde': 'Kommunens nettside «Leiekontrakt»; BOL 2.4.1; BOL 3.1.1.'},
@@ -199,7 +201,7 @@ M = [
 {'id': 'hj-finne', 'g': 'hjelp', 'tittel': 'Hjelp til å finne bolig selv (generell veiledning)', 'sok': 'boligbistand finne bolig privat leie finn depositum boliglogg markedskontakt veien videre neste steg veiviser leilighet utleier visning finn.no egeninnsats bostøtte',
  'tekst': [
   'Her er noen råd når du leter etter bolig selv:',
-  '- Lag lagrede søk med varsel på Finn.no, og ta kontakt med utleiere så fort som mulig.\n- Får du økonomisk stønad fra Nav til husleien, må du avklare husleien med veilederen din før du skriver under leiekontrakt.\n- Depositum eller kommunal garanti søker du om hos Nav.\n- Du kan ha rett til [bostøtte fra Husbanken](%s) i den nye boligen. Sjekk det i [bostøttekalkulatoren](%s).\n- Sjekk at boligen har røykvarsler, slokkeutstyr og trygg rømningsvei når du er på visning.\n- Bruk nettverket ditt, og fortell at du leter.\n- Start [boligloggen](%s) med en gang. Skriv dato, annonse, hvem du har kontaktet, visninger og svaret du fikk. Loggen kan lagres som PDF eller sendes på e-post.' % (L['hb_bs'], L['hb_kalk'], L['boliglogg_web']),
+  '- Lag lagrede søk med varsel på Finn.no, og ta kontakt med utleiere så fort som mulig.\n- Får du økonomisk stønad fra Nav til husleien, må du avklare husleien med veilederen din før du skriver under leiekontrakt.\n- Depositum eller kommunal garanti søker du om hos Nav.\n- Du kan ha rett til [bostøtte fra Husbanken](%s) i den nye boligen. Sjekk det i [bostøttekalkulatoren](%s).\n- Sjekk at boligen har røykvarsler, slokkeutstyr og trygg rømningsvei når du er på visning.\n- Bruk nettverket ditt, og fortell at du leter.\n- Start [boligloggen](%s) med en gang. Skriv dato, annonse, hvem du har kontaktet, visninger og svaret du fikk. Loggen kan lagres som PDF eller sendes på e-post.\n- På kommunens nettside kan du svare på noen spørsmål i [veiviseren «Veien til en bolig som passer deg»](%s) og få forslag til neste steg.' % (L['hb_bs'], L['hb_kalk'], L['boliglogg_web'], L['veiviser']),
   {'t': 'Prøv å finne bolig selv i minst tre uker. Finner du ikke bolig i løpet av den tiden, kan du ta kontakt med oss igjen og sende med boligloggen.', 'utenom_valg': ['hj-finne:1', 'hj-finne:2']},
  ],
  'valg': [

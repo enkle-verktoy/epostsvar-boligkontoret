@@ -82,7 +82,7 @@ Q = [
 # ---------- HJELP TIL BOLIG ----------
 ('hjelp', 'Hvem kan hjelpe meg å finne bolig?', 'boligbistand finne bolig privat marked veiledning veien videre neste steg veiviser leie boliglogg utleier finn',
  ['Følg [veiledningskortet](%s): gi generell veiledning først, så egeninnsats i minst tre uker, deretter søknad om boligbistand.' % INT['veiledningskort'],
-  '- Finn.no: lagrede søk og varsler, ta kontakt med utleiere.\n- Husleienivå: Navs veiledende [husleietak](%s). Får de økonomisk stønad, må husleien godkjennes av Nav før kontrakten signeres.\n- Depositum søkes hos Nav, ikke hos Boligkontoret.\n- De kan ha rett til bostøtte i ny bolig.\n- Start den digitale [boligloggen](%s) med en gang. Den kan lagres som PDF eller sendes på e-post.' % (INT['husleietak'], L['boliglogg_web']),
+  '- Finn.no: lagrede søk og varsler, ta kontakt med utleiere.\n- Husleienivå: Navs veiledende [husleietak](%s). Får de økonomisk stønad, må husleien godkjennes av Nav før kontrakten signeres.\n- Depositum søkes hos Nav, ikke hos Boligkontoret.\n- De kan ha rett til bostøtte i ny bolig.\n- Start den digitale [boligloggen](%s) med en gang. Den kan lagres som PDF eller sendes på e-post.\n- [Veiviseren](%s) på kommunens nettside gir forslag til neste steg.' % (INT['husleietak'], L['boliglogg_web'], L['veiviser']),
   'Er det under én måned til de står uten bolig, eller ber de tydelig om hjelp, kan [søknadsskjemaet](%s) gis med en gang. Søknaden sendes til Nav Lørenskog.' % INT['skjema_bb']],
  'Veiledningskort boligbistand; BOL 2.1.4', R311),
 ('hjelp', 'Jeg står uten sted å sove i natt', 'akutt bostedsløs midlertidig nav',
@@ -229,7 +229,8 @@ Q = [
  ['Oppsigelsen sendes skriftlig på e-post. Oppsigelsestiden er tre måneder, og måneden de sier opp i, teller med. Husleie betales i hele oppsigelsestiden.'],
  'BOL 3.1.1; BOL 2.2.2', R311),
 ('kontrakt', 'Jeg vil bo videre når kontrakten går ut', 'fornye kontrakt forlengelse veien videre neste steg leie privat kjøpe startlån midlertidig kontrakt',
- ['Søk om ny kontrakt 4 til 6 måneder før den går ut. Har de fått varsel om utflytting fordi kontrakten ikke er fornyet: søk på nytt, eller signer ny kontrakt hvis den er klar.'],
+ ['Søk om ny kontrakt 4 til 6 måneder før den går ut. Har de fått varsel om utflytting fordi kontrakten ikke er fornyet: søk på nytt, eller signer ny kontrakt hvis den er klar.',
+  'Spør gjerne om de har tenkt på veien videre, og vis til [veiviseren](%s) på kommunens nettside. Den gir forslag til neste steg, enten det er å leie privat eller å kjøpe med startlån.' % L['veiviser']],
  'BOL 2.4.1; BOL 3.1.1', R311),
 ('kontrakt', 'Kan familiemedlemmer flytte inn?', 'familie flytte inn husstand',
  ['Nei, jf. leiekontrakten punkt 6. Endringer i husstanden må avklares med Boligkontoret.'],

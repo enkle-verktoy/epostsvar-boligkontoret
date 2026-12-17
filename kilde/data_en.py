@@ -83,6 +83,7 @@ EN = {
  ],
  'valg': [
   'If you have received notice to move out because the agreement has not been renewed, you must apply again as soon as possible. If a new agreement is ready, you must sign it.',
+  'For most people, municipal housing is an offer for a period of time. It is a good idea to think about the next step in good time. For some, that means renting privately, for others buying a home with a start-up loan. Our [short English page](%s) explains the options, and the Norwegian page has a [guide](%s) where you answer a few questions and get suggestions for the next step.' % (VEI_EN, VEI_EN.replace('in-english/','veien-til-en-bolig-som-passer-deg/')),
  ]},
 'kb-bytte': {
  'tekst': [
@@ -120,7 +121,7 @@ EN = {
 'hj-finne': {
  'tekst': [
   'Here is some advice for when you are looking for housing yourself:',
-  '- Create saved searches with alerts on Finn.no, and contact landlords as quickly as possible.\n- If you receive financial support from Nav for rent, clarify the rent with your adviser before you sign a tenancy agreement.\n- You apply to Nav for a deposit or a municipal guarantee.\n- You may be entitled to [housing allowance from Husbanken](%s) in the new home. Check this in the [housing allowance calculator](%s).\n- When you go to a viewing, check that the home has smoke alarms, fire extinguishing equipment and a safe escape route.\n- Use your network, and tell people that you are looking.\n- Start the [housing log](%s) straight away. Write down the date, the advert, who you contacted, viewings and the answer you got. You can save the log as a PDF or send it by email.' % (HB_BS, HB_KALK, LOGG_EN),
+  '- Create saved searches with alerts on Finn.no, and contact landlords as quickly as possible.\n- If you receive financial support from Nav for rent, clarify the rent with your adviser before you sign a tenancy agreement.\n- You apply to Nav for a deposit or a municipal guarantee.\n- You may be entitled to [housing allowance from Husbanken](%s) in the new home. Check this in the [housing allowance calculator](%s).\n- When you go to a viewing, check that the home has smoke alarms, fire extinguishing equipment and a safe escape route.\n- Use your network, and tell people that you are looking.\n- Start the [housing log](%s) straight away. Write down the date, the advert, who you contacted, viewings and the answer you got. You can save the log as a PDF or send it by email.\n- Our [short English page about finding a home](%s) explains renting, buying and where to get help.' % (HB_BS, HB_KALK, LOGG_EN, VEI_EN),
   'Try to find housing yourself for at least three weeks. If you have not found anything in that time, you can contact us again and send the housing log.',
  ],
  'valg': [
