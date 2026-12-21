@@ -1,10 +1,10 @@
-# Bygger oppslagssidene telefon.html og enkeltvedtak.html fra bostotte_mal.html.
+# Bygger oppslagssidene telefon.html og enkeltvedtak.html fra bostotte_mal.html, og signatur.html fra signatur_mal.html.
 import json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H)
 from datetime import datetime
 from zoneinfo import ZoneInfo
 _n = datetime.now(ZoneInfo('Europe/Oslo'))
-FANER = [('./', 'E-postsvar'), ('telefon.html', 'Telefon'), ('bostotte.html', 'Bostøtte'), ('enkeltvedtak.html', 'Enkeltvedtak')]
+FANER = [('./', 'E-postsvar'), ('telefon.html', 'Telefon'), ('bostotte.html', 'Bostøtte'), ('enkeltvedtak.html', 'Enkeltvedtak'), ('signatur.html', 'Signatur')]
 OK311 = 'https://x09.ksx.no/system.php?item=34371&amp;ok=pjzhfvtb2rn0d8w'
 
 def faner(aktiv):
@@ -44,3 +44,10 @@ for side in SIDER:
     html = mal.replace('__DATA__', json.dumps(data, ensure_ascii=False)).replace('</body>', open(os.path.join(H, 'oppdater.html')).read().replace('__STEMPEL__', _n.strftime('%Y%m%d%H%M%S')) + '</body>')
     open(os.path.join(H, '..', side['fil']), 'w').write(html)
     print('ok', side['fil'], len(d.Q), 'spørsmål')
+
+# Signatur: fast side, bare fanene og oppdateringsstripen settes inn.
+mal = open(os.path.join(H, 'signatur_mal.html')).read()
+mal = re.sub(r'<nav class="faner">.*?</nav>', faner('Signatur'), mal, flags=re.S)
+html = mal.replace('</body>', open(os.path.join(H, 'oppdater.html')).read().replace('__STEMPEL__', _n.strftime('%Y%m%d%H%M%S')) + '</body>')
+open(os.path.join(H, '..', 'signatur.html'), 'w').write(html)
+print('ok signatur.html')

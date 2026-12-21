@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-postsignatur Boligkontoret</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1F4E79">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root { --bla:#1F4E79; --lysbla:#EEF3F8; --gra:#595959; --linje:#D0D7DE; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: Calibri, "Segoe UI", Arial, sans-serif; color:#222; background:#F6F8FA; font-size:15px; }
+  header { background:var(--bla); color:#fff; padding:14px 24px; }
+  header h1 { margin:0; font-size:20px; font-weight:600; }
+  header p { margin:4px 0 0; font-size:13px; opacity:.85; }
+  .faner { display:flex; gap:8px; padding:12px 24px 0; flex-wrap:wrap; }
+  .faner a { flex:0 0 auto; min-width:150px; text-align:center; border:1px solid var(--linje); border-radius:6px; padding:8px 18px; font-weight:600; color:var(--bla); background:#fff; text-decoration:none; }
+  .faner a.aktiv { background:var(--bla); color:#fff; border-color:var(--bla); }
+  main { display:grid; grid-template-columns: 360px 1fr; gap:20px; padding:20px 24px; align-items:start; max-width:1100px; }
+  @media (max-width: 860px) { main { grid-template-columns: 1fr; } }
+  .panel { background:#fff; border:1px solid var(--linje); border-radius:8px; padding:16px 18px; margin-bottom:16px; }
+  h2 { font-size:15px; color:var(--bla); margin:0 0 10px; }
+  .typevalg { display:flex; gap:8px; margin:0 0 14px; }
+  .typevalg label { flex:1; text-align:center; border:1px solid var(--linje); border-radius:6px; padding:7px 6px; font-weight:600; cursor:pointer; font-size:14px; }
+  .typevalg label:has(input:checked) { background:var(--bla); color:#fff; border-color:var(--bla); }
+  .typevalg input { display:none; }
+  .felt { margin-bottom:10px; }
+  .felt label { display:block; font-size:13px; color:var(--gra); margin-bottom:3px; }
+  .felt input { width:100%; padding:7px 9px; border:1px solid var(--linje); border-radius:6px; font:inherit; }
+  .epost { display:flex; align-items:center; gap:4px; }
+  .epost span { font-size:14px; color:var(--gra); white-space:nowrap; }
+  .skjult { display:none !important; }
+  .knapper { display:flex; gap:8px; flex-wrap:wrap; margin-top:14px; }
+  button { background:var(--bla); color:#fff; border:0; border-radius:6px; padding:8px 16px; font-size:14px; cursor:pointer; font-family:inherit; }
+  button.lys { background:#fff; color:var(--bla); border:1px solid var(--linje); }
+  button.kopiert { background:#2E7D32; color:#fff; }
+  .mangler { font-size:13px; color:#8A4B00; margin-top:8px; }
+  .forhånd { border:1px dashed var(--linje); border-radius:6px; padding:14px 16px; background:#fff; }
+  .forhånd mark { background:#FFF176; }
+  ol { margin:0; padding-left:20px; line-height:1.5; font-size:14px; }
+  .liten { font-size:13px; color:var(--gra); margin:10px 0 0; line-height:1.45; }
+  footer { font-size:12px; color:var(--gra); padding:0 24px 20px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>E-postsignatur Boligkontoret</h1>
+  <p>Fyll inn, trykk «Kopier signaturen» og lim den inn som ny signatur i Outlook. Ingenting du skriver her lagres eller sendes noe sted.</p>
+</header>
+<nav class="faner"></nav>
+<main>
+<section>
+  <div class="panel">
+    <div class="typevalg" role="radiogroup" aria-label="Type signatur">
+      <label><input type="radio" name="type" value="personlig" checked> Personlig</label>
+      <label><input type="radio" name="type" value="felles"> Boligkontoret som avsender</label>
+    </div>
+    <div id="personlig">
+      <div class="felt"><label for="navn">Fornavn og etternavn</label><input id="navn" autocomplete="off"></div>
+      <div class="felt"><label for="stilling">Stilling</label><input id="stilling" autocomplete="off" placeholder="for eksempel Boligkonsulent"></div>
+      <div class="felt"><label for="telefon">Telefon</label><input id="telefon" autocomplete="off" inputmode="tel" placeholder="for eksempel 47 69 03 18"></div>
+      <div class="felt"><label for="epost">E-post</label><div class="epost"><input id="epost" autocomplete="off" placeholder="brukernavn"><span>@lorenskog.kommune.no</span></div></div>
+    </div>
+    <div id="felles" class="skjult">
+      <div class="felt"><label for="fornavn">Fornavn (valgfritt)</label><input id="fornavn" autocomplete="off" placeholder="la stå tomt hvis du ikke vil ha navn med"></div>
+      <p class="liten">Telefon, e-post og besøksadresse er Boligkontorets egne og fylles inn av seg selv.</p>
+    </div>
+    <div class="knapper">
+      <button id="kopier">Kopier signaturen</button>
+      <button id="kopierTekst" class="lys">Kopier for mobil (ren tekst)</button>
+    </div>
+    <div id="mangler" class="mangler"></div>
+  </div>
+  <div class="panel">
+    <h2>Slik legger du den inn i Outlook</h2>
+    <ol>
+      <li>Trykk «Kopier signaturen».</li>
+      <li>I Outlook: Innstillinger › Signaturer › Ny signatur.</li>
+      <li>Kall den «Bolig – med lenker», lim inn (Ctrl+V) og lagre.</li>
+      <li>Behold din vanlige signatur som standard. Når du svarer på e-post om bolig, velger du denne under Sett inn › Signatur.</li>
+    </ol>
+    <p class="liten">På mobilen har Outlook en egen signatur uten lenker. Bruk «Kopier for mobil» og lim inn under Innstillinger › Signatur i Outlook-appen.</p>
+  </div>
+</section>
+<section class="panel">
+  <h2>Slik blir signaturen</h2>
+  <div class="forhånd" id="forhånd"></div>
+</section>
+</main>
+<footer>Lenkene i signaturen går til kommunens nettsider om bolig. Endres en lenke eller et telefonnummer, rettes det her, og alle får den nye versjonen neste gang de kopierer.</footer>
+<script>
+const L = {
+  veiviser: 'https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/veien-til-en-bolig-som-passer-deg/veien-til-en-bolig-som-passer-deg/',
+  startlan: 'https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/startlan/',
+  sokeKb: 'https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/kommunale-boliger/soke-kommunal-bolig/',
+  bostotte: 'https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/bostotte-og-okonomisk-hjelp/',
+  minSide: 'https://www.lorenskog.kommune.no/min-side/',
+  praktisk: 'https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/kommunale-boliger/praktisk-hjelp-med-kommunal-bolig/',
+  engelsk: 'https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/bolig-og-sosiale-tjenester/bolig/veien-til-en-bolig-som-passer-deg/in-english/'
+};
+const LENKER = [
+  ['Hvor står du nå? Finn neste steg i veiviseren', L.veiviser],
+  ['Startlån', L.startlan],
+  ['Søke kommunal bolig', L.sokeKb],
+  ['Bostøtte', L.bostotte],
+  ['Husleiefaktura på Min side', L.minSide],
+  ['Praktisk hjelp i kommunal bolig', L.praktisk],
+  ['In English', L.engelsk]
+];
+const BOLIGTLF = '67 49 50 41', SENTRALBORD = '67 93 40 00', FELLESEPOST = 'boligkontoret@lorenskog.kommune.no';
+const BLA = '#0563C1', GRA = '#666666', MORK = '#0F3C4B';
+const FONT = 'font-family:Calibri,Arial,sans-serif;font-size:11pt;';
+
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const type = () => document.querySelector('input[name=type]:checked').value;
+const tlfLenke = n => `<a href="tel:${n.replace(/[^\d+]/g, '')}" style="color:${BLA};text-decoration:none">${esc(n)}</a>`;
+const epostDel = () => $('epost').value.trim().replace(/@.*$/, '');
+
+function linje(innhold, ekstra) { return `<div style="margin:0;${ekstra || ''}">${innhold}</div>`; }
+const tom = () => linje('&nbsp;');
+const felt = (v, ledetekst) => v ? esc(v) : `<mark>[${ledetekst}]</mark>`;
+
+function lenkeblokk() {
+  let h = tom() + linje('<b>Finn svar og søk på nett:</b>', `color:${MORK}`);
+  for (const [t, u] of LENKER) h += linje(`<span style="color:${MORK}">› </span><a href="${u}" style="color:${BLA}">${esc(t)}</a>`);
+  return h;
+}
+const helse = () => linje('Ikke send helseopplysninger eller andre sensitive opplysninger på e-post.', `color:${GRA};font-size:9pt;padding-top:4pt`);
+
+function lagHtml(forhånd) {
+  const f = forhånd ? felt : (v => esc(v));
+  let h = linje('Vennlig hilsen') + tom();
+  if (type() === 'personlig') {
+    const tlf = $('telefon').value.trim(), ep = epostDel();
+    h += linje(`<b>${f($('navn').value.trim(), 'Fornavn Etternavn')}</b> | ${f($('stilling').value.trim(), 'Stilling')}`);
+    h += linje('Boligkontoret, Lørenskog kommune');
+    h += linje(`${tlf ? tlfLenke(tlf) : f('', 'Telefon')} <span style="color:${GRA}">| sentralbord</span> ${tlfLenke(SENTRALBORD)}`);
+    h += linje(ep ? `<a href="mailto:${esc(ep)}@lorenskog.kommune.no" style="color:#222;text-decoration:none">${esc(ep)}@lorenskog.kommune.no</a>` : f('', 'e-post') + '@lorenskog.kommune.no');
+    h += lenkeblokk();
+    h += tom() + linje(`<span style="color:${GRA}">Spørsmål? Boligkontoret:</span> ${tlfLenke(BOLIGTLF)} <span style="color:${GRA}">(hverdager kl. 10.00–14.00)</span>`);
+  } else {
+    const fn = $('fornavn').value.trim();
+    h += linje('<b>Boligkontoret</b> | Lørenskog kommune');
+    if (fn) h += linje(`v/ ${esc(fn)}`, `color:${GRA}`);
+    h += linje(`<span style="color:${GRA}">Telefon</span> ${tlfLenke(BOLIGTLF)} <span style="color:${GRA}">(hverdager kl. 10.00–14.00)</span>`);
+    h += linje(`<a href="mailto:${FELLESEPOST}" style="color:${BLA}">${FELLESEPOST}</a>`);
+    h += linje('Besøk: Rådhuset, Hasselveien 6, 1470 Lørenskog. Avtal gjerne tid først.', `color:${GRA}`);
+    h += lenkeblokk();
+  }
+  h += helse();
+  return `<div style="${FONT}color:#222">${h}</div>`;
+}
+
+function lagTekst() {
+  const r = ['Vennlig hilsen', ''];
+  if (type() === 'personlig') {
+    r.push(`${$('navn').value.trim()} | ${$('stilling').value.trim()}`, 'Boligkontoret, Lørenskog kommune',
+      `${$('telefon').value.trim()} | sentralbord ${SENTRALBORD}`, `${epostDel()}@lorenskog.kommune.no`);
+  } else {
+    r.push('Boligkontoret | Lørenskog kommune');
+    const fn = $('fornavn').value.trim(); if (fn) r.push(`v/ ${fn}`);
+    r.push(`Telefon ${BOLIGTLF} (hverdager kl. 10.00–14.00)`, FELLESEPOST);
+  }
+  return r.join('\n');
+}
+
+function mangler() {
+  if (type() !== 'personlig') return [];
+  return [['navn', 'navn'], ['stilling', 'stilling'], ['telefon', 'telefon'], ['epost', 'e-post']].filter(([id]) => !$(id).value.trim()).map(x => x[1]);
+}
+
+function oppdater() {
+  const p = type() === 'personlig';
+  $('personlig').classList.toggle('skjult', !p);
+  $('felles').classList.toggle('skjult', p);
+  $('forhånd').innerHTML = lagHtml(true);
+  $('mangler').textContent = '';
+}
+
+async function kopier(knapp, html) {
+  const m = mangler();
+  if (m.length) { $('mangler').textContent = 'Fyll inn ' + m.join(', ').replace(/, ([^,]*)$/, ' og $1') + ' først.'; return; }
+  const tekst = lagTekst();
+  try {
+    if (html) await navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([lagHtml(false)], { type: 'text/html' }), 'text/plain': new Blob([tekst], { type: 'text/plain' }) })]);
+    else await navigator.clipboard.writeText(tekst);
+  } catch (e) {
+    const d = document.createElement(html ? 'div' : 'textarea');
+    if (html) d.innerHTML = lagHtml(false); else d.value = tekst;
+    d.style.position = 'fixed'; d.style.left = '-9999px'; document.body.appendChild(d);
+    if (html) { const s = getSelection(), r = document.createRange(); r.selectNodeContents(d); s.removeAllRanges(); s.addRange(r); } else d.select();
+    document.execCommand('copy'); getSelection().removeAllRanges(); d.remove();
+  }
+  const tittel = knapp.textContent; knapp.textContent = 'Kopiert'; knapp.classList.add('kopiert');
+  setTimeout(() => { knapp.textContent = tittel; knapp.classList.remove('kopiert'); }, 1800);
+}
+
+document.querySelectorAll('input').forEach(i => i.addEventListener('input', oppdater));
+$('kopier').addEventListener('click', e => kopier(e.currentTarget, true));
+$('kopierTekst').addEventListener('click', e => kopier(e.currentTarget, false));
+oppdater();
+</script>
+</body>
+</html>

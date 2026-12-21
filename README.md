@@ -5,6 +5,7 @@ Verktøy for å sette sammen svar på henvendelser til Boligkontorets felles e-p
 - `index.html` er appen. Den bygges fra `kilde/data.py` (tekstbanken) og `kilde/mal.html`.
 - Endre tekst i `kilde/data.py`, kjør `python3 kilde/bygg.py`, og send inn begge filene.
 - `bostotte.html` er oppslagsarket om bostøtte for saksbehandlere. Det bygges fra `kilde/bostotte_data.py` med `python3 kilde/bygg_bostotte.py`.
+- `signatur.html` lager e-postsignaturen «Bolig – med lenker» ferdig utfylt. Den bygges fra `kilde/signatur_mal.html` med `python3 kilde/bygg_telefon.py`. Lenker og telefonnumre står øverst i skriptet i malen. Ingenting som skrives inn, lagres.
 - Ingen personopplysninger.
 
 ## Nytt siden sist
