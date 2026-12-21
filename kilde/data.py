@@ -220,11 +220,11 @@ M = [
  'tekst': [
   'Startlån kan hjelpe deg som har langvarige problemer med å få lån i vanlig bank til å kjøpe egen bolig. Lånet kommer fra Husbanken, men det er kommunen som behandler søknaden.',
   'Vi ser på om du er i målgruppen, om du har spart det du har hatt mulighet til, og om du kan betjene lånet over tid og fortsatt ha nok å leve av. Hver søknad vurderes individuelt, og vi kan ikke gi en forhåndsvurdering på e-post.',
-  'Du søker digitalt hos Husbanken, og søknaden går automatisk til Lørenskog kommune: [Søk startlån (Husbanken)](%s). Før du søker, kan du lese [hva vi vurderer når du søker startlån](%s) og [om budsjett og buffer](%s).' % (L['hb_sl'], L['sl_vurdering'], L['budsjett_buffer']),
+  'Før du søker, bør du lese [hva vi vurderer når du søker startlån](%s) og [om budsjett og buffer](%s). Da vet du hva søknaden må vise.\n\nNår du er klar, søker du digitalt hos Husbanken, og søknaden går automatisk til Lørenskog kommune: [Søk startlån (Husbanken)](%s).' % (L['sl_vurdering'], L['budsjett_buffer'], L['hb_sl']),
  ],
  'valg': SL_VILKAR + [
   ('Tilskudd', 'I noen saker kan startlån kombineres med tilskudd. Det vurderer vi når vi behandler søknaden, så du trenger ikke søke om det særskilt.'),
-  ('Finner ikke Lørenskog i søknaden', 'Husbanken har to ordninger: ordinært startlån og startlån til førstegangsetablerere. Lørenskog kommune er ikke med i ordningen for førstegangsetablerere, og derfor står ikke Lørenskog i listen over kommuner der. Du kan søke ordinært startlån hos oss. Velg «ordinært startlån» når du søker: [Søk startlån (Husbanken)](%s).' % L['hb_sl']),
+  ('Finner ikke Lørenskog i søknaden', 'Husbanken har to ordninger: ordinært startlån og startlån til førstegangsetablerere. Lørenskog kommune er ikke med i ordningen for førstegangsetablerere, og derfor står ikke Lørenskog i listen over kommuner der. Du kan søke ordinært startlån hos oss. Velg «ordinært startlån» når du søker.'),
  ],
  'pass': 'Ikke vurder økonomien eller utfallet på e-post, og ikke skriv «må ha fast jobb» eller at noen «må» søke i en annen kommune. Er det tydelig at et vilkår ikke er oppfylt, bruk underpunktene («kan se ut som»). Kravet er at inntekten er fast og varig (også trygd kan være det). Lenk til kommunens side og Husbanken i stedet for å forklare regelverket. Mer om vilkårene: BOL 2.5.1.',
  'kilde': 'Kommunens nettside «Startlån»; BOL 2.5.1; retningslinjer for startlån punkt 1.1, 2.3 og 2.4; BOL 3.1.1.'},

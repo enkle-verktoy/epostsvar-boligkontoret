@@ -136,12 +136,12 @@ EN = {
  'tekst': [
   'A start-up loan can help people who have long-term difficulties getting a loan from an ordinary bank to buy their own home. The loan comes from Husbanken, but the municipality processes the application.',
   'We look at whether you are in the target group, whether you have saved what you have been able to, and whether you can repay the loan over time and still have enough to live on. Each application is assessed individually, and we cannot give an advance assessment by email.',
-  'You apply digitally at Husbanken, and the application goes automatically to Lørenskog municipality: [Søk startlån (Husbanken)](%s). Before you apply, you can read our [short English page about housing and start-up loans](%s), or [what we look at when you apply for a start-up loan](%s) (in Norwegian).' % (HB_SL, VEI_EN, SL_VURD),
+  'Before you apply, you should read our [short English page about housing and start-up loans](%s), or [what we look at when you apply for a start-up loan](%s) (in Norwegian). Then you will know what the application needs to show.\n\nWhen you are ready, you apply digitally at Husbanken, and the application goes automatically to Lørenskog municipality: [Søk startlån (Husbanken)](%s).' % (VEI_EN, SL_VURD, HB_SL),
  ],
  'valg': [
   BOTID_SL, BOTID_SL2, SL_KOMMUNE, SL_INNTEKT, SL_BANK, SL_STUDENT, SL_GJELD,
   'In some cases, a start-up loan can be combined with a grant. We assess this when we process the application, so you do not need to apply for it separately.',
-  'Husbanken has two schemes: the ordinary start-up loan and the start-up loan for first-time buyers (startlån til førstegangsetablerere). Lørenskog municipality is not part of the scheme for first-time buyers, which is why Lørenskog is not on the list of municipalities there. You can apply for an ordinary start-up loan with us. Choose «ordinært startlån» when you apply: [Søk startlån (Husbanken)](https://www.husbanken.no/person/startlaan/soke-startlaan-og-tilskudd/).',
+  'Husbanken has two schemes: the ordinary start-up loan and the start-up loan for first-time buyers (startlån til førstegangsetablerere). Lørenskog municipality is not part of the scheme for first-time buyers, which is why Lørenskog is not on the list of municipalities there. You can apply for an ordinary start-up loan with us. Choose «ordinært startlån» when you apply.',
  ]},
 'sl-forklare': {
  'tekst': [
