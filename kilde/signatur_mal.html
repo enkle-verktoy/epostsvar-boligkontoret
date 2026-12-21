@@ -110,7 +110,7 @@ const LENKER = [
   ['Praktisk hjelp i kommunal bolig', L.praktisk],
   ['In English', L.engelsk]
 ];
-const BOLIGTLF = '67 49 50 41', SENTRALBORD = '67 93 40 00', FELLESEPOST = 'boligkontoret@lorenskog.kommune.no';
+const BOLIGTLF = '67 49 50 41', FELLESEPOST = 'boligkontoret@lorenskog.kommune.no';
 const BLA = '#0563C1', GRA = '#666666', MORK = '#0F3C4B';
 const FONT = 'font-family:Calibri,Arial,sans-serif;font-size:11pt;';
 
@@ -138,7 +138,7 @@ function lagHtml(forhånd) {
     const tlf = $('telefon').value.trim(), ep = epostDel();
     h += linje(`<b>${f($('navn').value.trim(), 'Fornavn Etternavn')}</b> | ${f($('stilling').value.trim(), 'Stilling')}`);
     h += linje('Boligkontoret, Lørenskog kommune');
-    h += linje(`${tlf ? tlfLenke(tlf) : f('', 'Telefon')} <span style="color:${GRA}">| sentralbord</span> ${tlfLenke(SENTRALBORD)}`);
+    h += linje(tlf ? tlfLenke(tlf) : f('', 'Telefon'));
     h += linje(ep ? `<a href="mailto:${esc(ep)}@lorenskog.kommune.no" style="color:#222;text-decoration:none">${esc(ep)}@lorenskog.kommune.no</a>` : f('', 'e-post') + '@lorenskog.kommune.no');
     h += lenkeblokk();
     h += tom() + linje(`<span style="color:${GRA}">Spørsmål? Boligkontoret:</span> ${tlfLenke(BOLIGTLF)} <span style="color:${GRA}">(hverdager kl. 10.00–14.00)</span>`);
@@ -159,7 +159,7 @@ function lagTekst() {
   const r = ['Vennlig hilsen', ''];
   if (type() === 'personlig') {
     r.push(`${$('navn').value.trim()} | ${$('stilling').value.trim()}`, 'Boligkontoret, Lørenskog kommune',
-      `${$('telefon').value.trim()} | sentralbord ${SENTRALBORD}`, `${epostDel()}@lorenskog.kommune.no`);
+      $('telefon').value.trim(), `${epostDel()}@lorenskog.kommune.no`);
   } else {
     r.push('Boligkontoret | Lørenskog kommune');
     const fn = $('fornavn').value.trim(); if (fn) r.push(`v/ ${fn}`);
