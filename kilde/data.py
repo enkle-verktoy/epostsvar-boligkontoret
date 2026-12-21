@@ -216,7 +216,7 @@ M = [
  'kilde': 'Veiledningskort for boligbistand; BOL 2.1.4; BOL 3.1.1 «Hvem kan hjelpe meg mens jeg venter?».'},
 
 # ---------------- STARTLÅN ----------------
-{'id': 'sl-generelt', 'g': 'sl', 'tittel': 'Kan jeg få startlån? Hvordan søke', 'sok': 'startlån søke målgruppe egenkapital husbanken veien videre neste steg veiviser eie kjøpe bolig kjøpe leilighet eie eller leie banken sa nei banklån egen bolig leie til eie budsjett gjeld',
+{'id': 'sl-generelt', 'g': 'sl', 'tittel': 'Kan jeg få startlån? Hvordan søke', 'sok': 'startlån søke målgruppe egenkapital husbanken veien videre neste steg veiviser eie kjøpe bolig kjøpe leilighet eie eller leie banken sa nei banklån egen bolig leie til eie budsjett gjeld førstegangsetablerer førstegangskjøper førstegangssøker finner ikke kommune listen ordinært',
  'tekst': [
   'Startlån kan hjelpe deg som har langvarige problemer med å få lån i vanlig bank til å kjøpe egen bolig. Lånet kommer fra Husbanken, men det er kommunen som behandler søknaden.',
   'Vi ser på om du er i målgruppen, om du har spart det du har hatt mulighet til, og om du kan betjene lånet over tid og fortsatt ha nok å leve av. Hver søknad vurderes individuelt, og vi kan ikke gi en forhåndsvurdering på e-post.',
@@ -224,6 +224,7 @@ M = [
  ],
  'valg': SL_VILKAR + [
   ('Tilskudd', 'I noen saker kan startlån kombineres med tilskudd. Det vurderer vi når vi behandler søknaden, så du trenger ikke søke om det særskilt.'),
+  ('Finner ikke Lørenskog i søknaden', 'Husbanken har to ordninger: ordinært startlån og startlån til førstegangsetablerere. Lørenskog kommune er ikke med i ordningen for førstegangsetablerere, og derfor står ikke Lørenskog i listen over kommuner der. Du kan søke ordinært startlån hos oss. Velg «ordinært startlån» når du søker: [Søk startlån (Husbanken)](%s).' % L['hb_sl']),
  ],
  'pass': 'Ikke vurder økonomien eller utfallet på e-post, og ikke skriv «må ha fast jobb» eller at noen «må» søke i en annen kommune. Er det tydelig at et vilkår ikke er oppfylt, bruk underpunktene («kan se ut som»). Kravet er at inntekten er fast og varig (også trygd kan være det). Lenk til kommunens side og Husbanken i stedet for å forklare regelverket. Mer om vilkårene: BOL 2.5.1.',
  'kilde': 'Kommunens nettside «Startlån»; BOL 2.5.1; retningslinjer for startlån punkt 1.1, 2.3 og 2.4; BOL 3.1.1.'},

@@ -141,6 +141,7 @@ EN = {
  'valg': [
   BOTID_SL, BOTID_SL2, SL_KOMMUNE, SL_INNTEKT, SL_BANK, SL_STUDENT, SL_GJELD,
   'In some cases, a start-up loan can be combined with a grant. We assess this when we process the application, so you do not need to apply for it separately.',
+  'Husbanken has two schemes: the ordinary start-up loan and the start-up loan for first-time buyers (startlån til førstegangsetablerere). Lørenskog municipality is not part of the scheme for first-time buyers, which is why Lørenskog is not on the list of municipalities there. You can apply for an ordinary start-up loan with us. Choose «ordinært startlån» when you apply: [Søk startlån (Husbanken)](https://www.husbanken.no/person/startlaan/soke-startlaan-og-tilskudd/).',
  ]},
 'sl-forklare': {
  'tekst': [
