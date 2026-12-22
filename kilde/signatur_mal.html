@@ -120,8 +120,9 @@ const type = () => document.querySelector('input[name=type]:checked').value;
 const tlfLenke = n => `<a href="tel:${n.replace(/[^\d+]/g, '')}" style="color:${BLA};text-decoration:none">${esc(n)}</a>`;
 const epostDel = () => $('epost').value.trim().replace(/@.*$/, '');
 
-function linje(innhold, ekstra) { return `<div style="margin:0;${ekstra || ''}">${innhold}</div>`; }
-const tom = () => linje('&nbsp;');
+// Alle linjer i ett avsnitt med <br>. Egne avsnitt per linje får avstand når e-posten leses på mobil.
+function linje(innhold, ekstra) { return (ekstra ? `<span style="${ekstra}">${innhold}</span>` : innhold) + '<br>'; }
+const tom = () => '<br>';
 const felt = (v, ledetekst) => v ? esc(v) : `<mark>[${ledetekst}]</mark>`;
 
 function lenkeblokk() {
@@ -129,7 +130,7 @@ function lenkeblokk() {
   for (const [t, u] of LENKER) h += linje(`<span style="color:${MORK}">› </span><a href="${u}" style="color:${BLA}">${esc(t)}</a>`);
   return h;
 }
-const helse = () => linje('Ikke send helseopplysninger eller andre sensitive opplysninger på e-post.', `color:${GRA};font-size:9pt;padding-top:4pt`);
+const helse = () => `<span style="color:${GRA};font-size:9pt">Ikke send helseopplysninger eller andre sensitive opplysninger på e-post.</span>`;
 
 function lagHtml(forhånd) {
   const f = forhånd ? felt : (v => esc(v));
@@ -152,7 +153,7 @@ function lagHtml(forhånd) {
     h += lenkeblokk();
   }
   h += helse();
-  return `<div style="${FONT}color:#222">${h}</div>`;
+  return `<p style="margin:0;${FONT}color:#222">${h}</p>`;
 }
 
 function lagTekst() {
