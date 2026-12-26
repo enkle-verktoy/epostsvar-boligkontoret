@@ -120,9 +120,10 @@ const type = () => document.querySelector('input[name=type]:checked').value;
 const tlfLenke = n => `<a href="tel:${n.replace(/[^\d+]/g, '')}" style="color:${BLA};text-decoration:none">${esc(n)}</a>`;
 const epostDel = () => $('epost').value.trim().replace(/@.*$/, '');
 
-// Alle linjer i ett avsnitt med <br>. Egne avsnitt per linje får avstand når e-posten leses på mobil.
-function linje(innhold, ekstra) { return (ekstra ? `<span style="${ekstra}">${innhold}</span>` : innhold) + '<br>'; }
-const tom = () => '<br>';
+// Hver linje i sin egen tabellrad. Outlook gjør avsnitt og linjeskift om til egne avsnitt, som får avstand på mobil. Tabellrader beholdes som de er.
+const TD = `padding:0;margin:0;line-height:1.35;${FONT}`;
+function linje(innhold, ekstra) { return `<tr><td style="${TD}color:#222;${ekstra || ''}">${innhold}</td></tr>`; }
+const tom = () => `<tr><td style="${TD}">&nbsp;</td></tr>`;
 const felt = (v, ledetekst) => v ? esc(v) : `<mark>[${ledetekst}]</mark>`;
 
 function lenkeblokk() {
@@ -130,7 +131,7 @@ function lenkeblokk() {
   for (const [t, u] of LENKER) h += linje(`<span style="color:${MORK}">› </span><a href="${u}" style="color:${BLA}">${esc(t)}</a>`);
   return h;
 }
-const helse = () => `<span style="color:${GRA};font-size:9pt">Ikke send helseopplysninger eller andre sensitive opplysninger på e-post.</span>`;
+const helse = () => tom() + linje('Ikke send helseopplysninger eller andre sensitive opplysninger på e-post.', `color:${GRA};font-size:9pt`);
 
 function lagHtml(forhånd) {
   const f = forhånd ? felt : (v => esc(v));
@@ -153,7 +154,7 @@ function lagHtml(forhånd) {
     h += lenkeblokk();
   }
   h += helse();
-  return `<p style="margin:0;${FONT}color:#222">${h}</p>`;
+  return `<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;border:0;margin:0">${h}</table>`;
 }
 
 function lagTekst() {
