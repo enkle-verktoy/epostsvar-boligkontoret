@@ -92,6 +92,13 @@ Q = [
 ('hjelp', 'Kan dere sende meg videre til markedskontakt?', 'markedskontakt henvisning boveileder',
  ['Nei, ikke uten vedtak. Markedskontakten bistår bare brukere med vedtak om boligbistand, og Boligkontoret henviser ikke nye henvendelser internt. Brukeren søker selv, eventuelt sammen med veileder i Nav.'],
  'Veiledningskort boligbistand', INT['veiledningskort']),
+('hjelp', 'Omsorgsbolig eller sykehjem? Eldre som planlegger boligen', 'omsorgsbolig sykehjem sykehjemsplass langtidsopphold eldre pensjonist venteliste ventetid tildelingskontoret hjemmetjenester bo hjemme lengre planlegge ergoterapeut hjelpemidler',
+ ['Omsorgsbolig og sykehjem tildeles av Tildelingskontoret etter søknad, ikke av oss. Vis til [Tildelingskontorets side](https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/tildelingskontoret/) med søknadsskjema, eller telefon 67 93 46 01 (hverdager kl. 10.00–14.00). Når de har fått søknaden, tar en fagkonsulent kontakt.',
+  'Si ikke noe om ventetid eller hvor syk man må være. Det avgjøres ved en konkret vurdering.',
+  'Til den som planlegger: De fleste ønsker å bo hjemme så lenge som mulig, og kommunen legger opp til at flest mulig skal kunne bo i egen bolig, med hjelp hjemme ved behov. Det kan være lurt å vurdere om boligen kan tilpasses, eller å flytte til noe mer lettstelt mens man kan velge selv.',
+  '- Ergoterapeutene gir råd om å tilpasse boligen eller flytte: 67 49 63 45. Se [Bo trygt hjemme lengre](https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/fysio-og-ergoterapi/teknologi-og-hjelpemidler/bo-trygt-hjemme-lenger-2/).\n- Hjelpemiddeltjenesten har drop-in onsdager kl. 13.00–15.00 i Mailandveien 26.\n- Over 62 år: [Husbankens tilskudd til aldersvennlig oppgradering](https://www.husbanken.no/person/tilskudd-til-oppgradering-av-bolig/), også for leietakere med samtykke fra utleier.',
+  'Leier innringeren kommunal bolig, er bytte av kommunal bolig aktuelt. Se «Vi får flere barn, og boligen blir for liten».'],
+ 'Tildelingskontorets side; seniorsidene; «Bo trygt hjemme lengre»', 'https://www.lorenskog.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/tildelingskontoret/'),
 
 # ---------- STARTLÅN ----------
 ('sl', 'Kan jeg få startlån?', 'startlån målgruppe vilkår botid ett år veien videre neste steg veiviser eie kjøpe bolig banken sa nei egen bolig budsjett gjeld',
