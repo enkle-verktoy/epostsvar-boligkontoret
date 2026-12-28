@@ -27,7 +27,9 @@ BS_KALK = 'You can check whether you may be entitled to housing allowance in the
 HEFTE = 'We are attaching a booklet with practical information about living in municipal housing. All new tenants now receive the booklet when they move in, so you may not have received it before. Among other things, it explains who is responsible for what, gives advice on indoor climate and fire safety, tells you what to do about pests, and what applies when you move out. Please keep it.'
 BOTID_SL = 'As a general rule, Lørenskog municipality requires that you live in Lørenskog and have lived here for at least one year. Exceptions can be made when you have a special connection to Lørenskog, for example permanent work here. We recommend that you apply for a start-up loan in the municipality where you live.'
 BOTID_SL2 = 'As a general rule, Lørenskog municipality requires that you have lived in the municipality for at least one year. Exceptions can be made when you have a strong connection to the municipality, for example because you have lived here before, have a network here that you depend on, or have permanent work in the municipality. Exceptions can also be made when there is an urgent need for a safe and stable living situation. Wanting to live in Lørenskog is not in itself grounds for an exception. This is assessed when the application is processed.'
-SL_KOMMUNE = 'As a general rule, Lørenskog municipality grants start-up loans for buying a home in Lørenskog. If you want to buy a home in another municipality, we recommend that you contact that municipality.'
+SL_KOMMUNE = 'As a general rule, Lørenskog municipality grants start-up loans for buying a home in Lørenskog. If you are considering buying a home in another municipality, we recommend that you read about start-up loans on that municipality\'s website or contact the municipality. Many municipalities require that you have lived there for a certain time before you can get a start-up loan or a grant, so it is a good idea to check which requirements apply.'
+SL_UFOR = 'Disability benefit (uføretrygd) is a fixed and permanent income, and this may mean that you are in the target group for a start-up loan. The municipality must also assess whether you can pay the loan every month over many years and still have enough to live on. This is called repayment capacity.'
+SL_MOTE = 'We recommend that you apply first. With the application and the documentation, we have a good basis for assessing your case. When we have received the application, we will contact you, either to ask for more information or to arrange a meeting if needed.'
 SL_INNTEKT = 'From what you write, it may seem that you do not have a fixed and permanent income today. It is a requirement that you can repay the loan over time. You can still apply, and we will then assess your whole situation.'
 SL_BANK = 'From what you write, it may seem that you can get a mortgage from an ordinary bank, possibly after saving a little more. We recommend that you keep saving and contact the bank to have a mortgage assessed. If the bank refuses, or offers a loan that is not large enough for a modest and suitable home, you can apply for a start-up loan and attach the bank\'s reply.'
 SL_STUDENT = 'Students and young people starting out are usually not in the target group for start-up loans, because many will be able to get a loan from an ordinary bank once they have finished their education and have a fixed income. As a student, you may have options through Lånekassen (the State Educational Loan Fund) and student housing at your place of study.'
@@ -150,8 +152,8 @@ EN = {
   'Before you apply, you should read our [short English page about housing and start-up loans](%s), or [what we look at when you apply for a start-up loan](%s) (in Norwegian). Then you will know what the application needs to show.\n\nWhen you are ready, you apply digitally at Husbanken, and the application goes automatically to Lørenskog municipality: [Søk startlån (Husbanken)](%s).' % (VEI_EN, SL_VURD, HB_SL),
  ],
  'valg': [
-  BOTID_SL, BOTID_SL2, SL_KOMMUNE, SL_INNTEKT, SL_BANK, SL_STUDENT, SL_GJELD,
-  'In some cases, a start-up loan can be combined with a grant. We assess this when we process the application, so you do not need to apply for it separately.',
+  BOTID_SL, BOTID_SL2, SL_KOMMUNE, SL_INNTEKT, SL_UFOR, SL_MOTE, SL_BANK, SL_STUDENT, SL_GJELD,
+  'You do not apply for a grant separately. If you have a permanently low income, we assess in the same application whether a grant can make it possible for you to repay a loan for a modest and suitable home in today\'s market.',
   'Husbanken has two schemes: the ordinary start-up loan and the start-up loan for first-time buyers (startlån til førstegangsetablerere). Lørenskog municipality is not part of the scheme for first-time buyers, which is why Lørenskog is not on the list of municipalities there. You can apply for an ordinary start-up loan with us. Choose «ordinært startlån» when you apply.',
  ]},
 'sl-forklare': {
@@ -161,8 +163,8 @@ EN = {
   'On the municipality\'s website you can read [what we look at when you apply for a start-up loan](%s) (in Norwegian), and a [short English version](%s). You can make a budget with our [budget tool](https://www.lorenskog.kommune.no/forbruksbudsjett), which is also available in English. If you believe you meet the conditions, you can apply digitally at Husbanken: [Søk startlån (Husbanken)](%s). There you can also describe your situation and attach documentation.' % (SL_VURD, VEI_EN, HB_SL),
  ],
  'valg': [
-  BOTID_SL, BOTID_SL2, SL_KOMMUNE, SL_INNTEKT, SL_BANK, SL_STUDENT, SL_GJELD,
-  'We usually need your latest tax return, your last three payslips or documentation of benefits from Nav, an overview of debt and equity, and documentation of how long you have lived here. All adults who will live in the home must be included in the application.',
+  BOTID_SL, BOTID_SL2, SL_KOMMUNE, SL_INNTEKT, SL_UFOR, SL_MOTE, SL_BANK, SL_STUDENT, SL_GJELD,
+  'We usually need your latest tax return, your last three payslips or documentation of benefits from Nav, an overview of debt and equity, and documentation of how long you have lived here. All adults who will live in the home must be included in the application. You can upload PDF files or take photos of the documents with your phone.',
   'Do not send documentation by email. Attach it to the application at Husbanken, so that it is saved in your case.',
  ]},
 'sl-bytte': {
