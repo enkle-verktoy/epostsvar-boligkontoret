@@ -50,6 +50,9 @@ EN = {
  'valg': [
   'We cannot say how long the waiting time will be. It depends on when a home that suits your household becomes available. Homes are allocated based on an overall assessment, in which waiting time is one of the factors.',
   'Municipal housing is intended for those who are unable to find housing on their own. We recommend that you look for housing on the private rental market while you wait for a reply. If you have a low income and high housing costs, you may be entitled to [housing allowance from Husbanken](%s). %s' % (HB_BS, BS_KALK),
+  'Information about your finances is collected from the Tax Administration. If you rent today, attach your tenancy agreement or the notice of termination. If you are applying because of your health, attach documentation of your health situation. You can also attach other documentation you think is relevant. You can take photos of the documents with your phone.',
+  'In the application you can describe why you are applying and what is important for you to be able to live safely and well, for example easy access or being close to a school. Do not send health information by email. Attach it to the application.',
+  'If a meeting is needed, we will arrange an interpreter with you.',
  ]},
 'kb-botid': {
  'tekst': [

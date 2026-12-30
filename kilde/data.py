@@ -93,7 +93,7 @@ GRUPPER = [
 # Hver modul: id, gruppe, tittel, sok (søkeord), tekst (avsnitt), valg (tilleggsavsnitt som kan krysses av), pass (intern merknad), kilde
 M = [
 # ---------------- KOMMUNAL BOLIG ----------------
-{'id': 'kb-soke', 'g': 'kb', 'tittel': 'Hvordan søke kommunal bolig', 'sok': 'søke søknad kobo papir skjema bankid kommunal bolig leilighet bolig hvordan',
+{'id': 'kb-soke', 'g': 'kb', 'tittel': 'Hvordan søke kommunal bolig', 'sok': 'søke søknad kobo papir skjema bankid kommunal bolig leilighet bolig hvordan dokumenter dokumentasjon vedlegg legge ved helse helsesituasjon adkomst område tilrettelagt tolk arabisk',
  'tekst': [
   'Kommunal bolig er et tilbud til deg som ikke klarer å skaffe deg en egnet bolig selv eller med annen offentlig hjelp. For å søke må du være over 18 år og som hovedregel ha bodd i Lørenskog de siste tre årene. Du må også ha prøvd å finne bolig selv.',
   'Du finner vilkårene og søknaden på kommunens side [Søke kommunal bolig](%s). Du søker enklest digitalt i [KOBO](%s).' % (L['kb'], L['kobo']) + ' Har du ikke BankID, kan du bruke papirskjemaet på samme side og sende det med dokumentasjon til Lørenskog kommune v/Boligkontoret, postboks 304, 1471 Lørenskog.',
@@ -102,6 +102,9 @@ M = [
  'valg': [
   ('Spør om ventetid', 'Vi kan ikke si hvor lang ventetiden blir. Det kommer an på når en bolig som passer for husstanden blir ledig. Boligene fordeles etter en samlet vurdering, der ventetid er ett av momentene.'),
   ('Har ikke prøvd det private markedet', 'Kommunal bolig er ment for dem som ikke klarer å skaffe bolig selv. Vi anbefaler at du leter etter bolig på det private leiemarkedet mens du venter på svar. Har du lav inntekt og høye boutgifter, kan du ha rett til [bostøtte fra Husbanken](%s). Du kan sjekke om du kan få bostøtte i [bostøttekalkulatoren](%s), og søke på [husbanken.no](%s).' % (L['hb_bs'], L['hb_kalk'], L['hb_bs'])),
+  ('Spør hvilke dokumenter som trengs', 'Opplysninger om økonomien din hentes fra Skatteetaten. Leier du i dag, legger du ved leiekontrakten eller oppsigelsen av leieforholdet. Søker du på grunn av helsen, legger du ved dokumentasjon på helsesituasjonen. Du kan også legge ved annen dokumentasjon du mener er relevant. Du kan ta bilder av dokumentene med mobilen.'),
+  ('Beskriver behov (helse, adkomst, område)', 'I søknaden kan du beskrive hvorfor du søker, og hva som er viktig for at du skal kunne bo trygt og godt, for eksempel enkel adkomst eller nærhet til skole. Send ikke helseopplysninger på e-post. Legg dem ved søknaden.'),
+  ('Ønsker tolk', 'Blir det behov for en samtale, avtaler vi tolk med deg.'),
  ],
  'pass': 'Kommunal bolig er ikke lovpålagt. Ikke lov bolig eller si noe om utfallet. Vedtak fattes av Nav eller Tildelingskontoret; Boligkontoret er kontaktpunkt. Ber personen om mer hjelp mens de venter, se «Hjelp til å finne bolig selv». Søknad om kommunal bolig er et eget spor og erstatter ikke søknad om boligbistand (veiledningskortet). Kommunal bolig løser ikke et akutt behov: ved akutt behov er det Nav (midlertidig botilbud) og boligbistand som gjelder, og «Hvordan søke kommunal bolig» krysses ikke av.',
  'kilde': 'BOL 3.1.1 «Søke kommunal bolig»; kommunens nettside «Søke kommunal bolig»; retningslinjer for tildeling punkt 2, 6.1 og 7.4; BOL 2.1.1.'},
