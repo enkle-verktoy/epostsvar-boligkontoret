@@ -69,7 +69,7 @@ VAKT = 'Bygg- og eiendomsvakt på telefon 91 30 11 89'
 
 
 SL_VILKAR = [
-  ('Bor ikke i Lørenskog', 'Lørenskog kommune har som hovedregel krav om at du er bosatt i Lørenskog og har bodd her i minst ett år. Det kan gjøres unntak når du har særlig tilknytning til Lørenskog, for eksempel fast arbeid her. Vi anbefaler at du søker startlån i kommunen der du bor.'),
+  ('Bor ikke i Lørenskog', 'Lørenskog kommune har som hovedregel krav om at du er bosatt i Lørenskog og har bodd her i minst ett år. Det kan gjøres unntak når du har særlig tilknytning til Lørenskog, for eksempel fast arbeid her. Vi anbefaler at du søker startlån i kommunen der du bor. Det du kan lese på våre sider om hva vi vurderer og om budsjett, kan likevel være nyttig uansett hvilken kommune du søker i.'),
   ('Har bodd i Lørenskog under ett år', 'Lørenskog kommune har som hovedregel krav om at du har bodd i kommunen i minst ett år. Det kan gjøres unntak når du har sterk tilknytning til kommunen, for eksempel fordi du har bodd her tidligere, har nettverk her som du er avhengig av, eller har fast arbeid i kommunen. Det kan også gjøres unntak når det haster å få en trygg og stabil bosituasjon. Ønsket om å bo i Lørenskog er ikke i seg selv grunnlag for unntak. Det vurderes når søknaden behandles.'),
   ('Vil kjøpe bolig utenfor Lørenskog', 'Som hovedregel gir Lørenskog kommune startlån til kjøp av bolig i Lørenskog. Vurderer du å kjøpe bolig i en annen kommune, anbefaler vi at du leser om startlån på den kommunens nettside eller tar kontakt med kommunen. Mange kommuner har krav om at du har bodd der en viss tid før du kan få startlån eller tilskudd, så det er lurt å sjekke hvilke krav som gjelder.'),
   ('Ser ikke ut til å ha fast og varig inntekt', 'Ut fra det du skriver, kan det se ut som du ikke har fast og varig inntekt i dag. Det er et vilkår at du kan betjene lånet over tid. Du kan likevel søke, og da vurderer vi hele situasjonen din.'),
@@ -236,7 +236,7 @@ M = [
  'tekst': [
   'Startlån kan hjelpe deg som har langvarige problemer med å få lån i vanlig bank til å kjøpe egen bolig. Lånet kommer fra Husbanken, men det er kommunen som behandler søknaden.',
   'Vi ser på om du er i målgruppen, om du har spart det du har hatt mulighet til, og om du kan betjene lånet over tid og fortsatt ha nok å leve av. Hver søknad vurderes individuelt, og vi kan ikke gi en forhåndsvurdering på e-post.',
-  'Før du søker, bør du lese [hva vi vurderer når du søker startlån](%s) og [om budsjett og buffer](%s). Da vet du hva søknaden må vise.\n\nNår du er klar, søker du digitalt hos Husbanken, og søknaden går automatisk til Lørenskog kommune: [Søk startlån (Husbanken)](%s).' % (L['sl_vurdering'], L['budsjett_buffer'], L['hb_sl']),
+  'Før du søker, bør du lese [hva vi vurderer når du søker startlån](%s) og [om budsjett og buffer](%s). Da vet du hva søknaden må vise.\n\nNår du er klar, søker du digitalt hos Husbanken og velger kommunen du vil søke i: [Søk startlån (Husbanken)](%s).' % (L['sl_vurdering'], L['budsjett_buffer'], L['hb_sl']),
  ],
  'valg': SL_VILKAR + [
   ('Tilskudd', 'Du søker ikke om tilskudd for seg. Har du varig lav inntekt, vurderer vi i den samme søknaden om tilskudd kan gjøre det mulig for deg å betjene lån til en nøktern og egnet bolig i dagens marked.'),
