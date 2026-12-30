@@ -125,7 +125,7 @@ M = [
 {'id': 'kb-status', 'g': 'kb', 'tittel': 'Status på søknad og venteliste', 'sok': 'status venteliste vedtak når ventetid hvor lenge kø ventelisten får jeg',
  'tekst': [
   'Har du søkt digitalt, kan du følge saken din og sende meldinger til saksbehandler i [Din søknad hos Husbanken](https://www.husbanken.no/person/).',
-  'Har du fått vedtak om kommunal bolig, står du på venteliste. Vi kontakter deg når vi har en bolig som passer for deg. Vi kan ikke si når det blir.',
+  {'t': 'Har du fått vedtak om kommunal bolig, står du på venteliste. Vi kontakter deg når vi har en bolig som passer for deg. Vi kan ikke si når det blir.', 'utenom_valg': ['kb-status:0']},
  ],
  'valg': [
   ('Har ikke fått vedtak ennå', 'Søknaden behandles av Nav eller Tildelingskontoret. Har du spørsmål om behandlingen, kan du sende en melding til saksbehandler i søknaden.'),
@@ -181,7 +181,7 @@ M = [
 # ---------------- HJELP OG AKUTT ----------------
 {'id': 'hj-akutt', 'g': 'hjelp', 'tittel': 'Står uten sted å bo', 'sok': 'akutt uten bolig natt overnatting midlertidig hjemløs bostedsløs tak sove i nødbolig',
  'tekst': [
-  'Har du ikke et sted å sove i natt, må du kontakte Nav Lørenskog med en gang. Nav har ansvaret for midlertidig overnatting. Les gjerne mer på [Har du ikke et sted å bo? (Nav)](%s) og [kontaktsiden til Nav Lørenskog](%s).' % (L['nav_ikkebolig'], L['nav_lor']),
+  {'t': 'Har du ikke et sted å sove i natt, må du kontakte Nav Lørenskog med en gang. Nav har ansvaret for midlertidig overnatting. Les gjerne mer på [Har du ikke et sted å bo? (Nav)](%s) og [kontaktsiden til Nav Lørenskog](%s).' % (L['nav_ikkebolig'], L['nav_lor']), 'utenom_valg': ['hj-akutt:4']},
  ],
  'valg': [
   ('Misfornøyd med hjelpen fra Nav', 'Vi forstår at det er tungt å stå uten fast bolig. Depositum og stønad til husleie er det Nav som avgjør, og det kan ikke vi endre. Fortell gjerne veilederen din i Nav hvordan situasjonen din er nå.', 'foran'),
