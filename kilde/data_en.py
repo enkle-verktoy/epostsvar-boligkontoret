@@ -25,7 +25,7 @@ VAKT = 'the building and property on-call service on phone 91 30 11 89'
 
 BS_KALK = 'You can check whether you may be entitled to housing allowance in the [housing allowance calculator](%s), and apply at [husbanken.no](%s).' % (HB_KALK, HB_BS)
 HEFTE = 'We are attaching a booklet with practical information about living in municipal housing. All new tenants now receive the booklet when they move in, so you may not have received it before. Among other things, it explains who is responsible for what, gives advice on indoor climate and fire safety, tells you what to do about pests, and what applies when you move out. Please keep it.'
-BOTID_SL = 'As a general rule, Lørenskog municipality requires that you live in Lørenskog and have lived here for at least one year. Exceptions can be made when you have a special connection to Lørenskog, for example permanent work here. We recommend that you apply for a start-up loan in the municipality where you live. What you can read on our pages about what we look at and about budgets may still be useful whichever municipality you apply to.'
+BOTID_SL = 'As a general rule, Lørenskog municipality requires that you live in Lørenskog and have lived here for at least one year. Exceptions can be made when you have a strong connection to Lørenskog, for example permanent work here. We recommend that you apply for a start-up loan in the municipality where you live. What you can read on our pages about what we look at and about budgets may still be useful whichever municipality you apply to.'
 BOTID_SL2 = 'As a general rule, Lørenskog municipality requires that you have lived in the municipality for at least one year. Exceptions can be made when you have a strong connection to the municipality, for example because you have lived here before, have a network here that you depend on, or have permanent work in the municipality. Exceptions can also be made when there is an urgent need for a safe and stable living situation. Wanting to live in Lørenskog is not in itself grounds for an exception. This is assessed when the application is processed.'
 SL_KOMMUNE = 'As a general rule, Lørenskog municipality grants start-up loans for buying a home in Lørenskog. If you are considering buying a home in another municipality, we recommend that you read about start-up loans on that municipality\'s website or contact the municipality. Many municipalities require that you have lived there for a certain time before you can get a start-up loan or a grant, so it is a good idea to check which requirements apply.'
 SL_UFOR = 'Disability benefit (uføretrygd) is a fixed and permanent income, and this may mean that you are in the target group for a start-up loan. The municipality must also assess whether you can pay the loan every month over many years and still have enough to live on. This is called repayment capacity.'
@@ -156,6 +156,19 @@ EN = {
   BOTID_SL, BOTID_SL2, SL_KOMMUNE, SL_INNTEKT, SL_UFOR, SL_LANG, SL_MOTE, SL_BANK, SL_STUDENT, SL_GJELD,
   'You do not apply for a grant separately. If you have a permanently low income, we assess in the same application whether a grant can make it possible for you to repay a loan for a modest and suitable home in today\'s market.',
   'Husbanken has two schemes: the ordinary start-up loan and the start-up loan for first-time buyers (startlån til førstegangsetablerere). Lørenskog municipality is not part of the scheme for first-time buyers, which is why Lørenskog is not on the list of municipalities there. You can apply for an ordinary start-up loan with us. Choose «ordinært startlån» when you apply.',
+ ]},
+'sl-utenfor': {
+ 'tekst': [
+  'As a general rule, Lørenskog municipality grants start-up loans to people who live in Lørenskog and have lived here for at least one year. Exceptions can be made when you have a strong connection to the municipality, for example because you have lived here before, have a network here that you depend on, or have permanent work here. Whether an exception should be made is assessed when we process the application.',
+  'We recommend that you contact the municipality where you live and ask what applies there. Many municipalities only grant start-up loans for homes in their own municipality.',
+  'What you can read on our pages about [what we look at when you apply for a start-up loan](%s) (in Norwegian), in our [short English page](%s), may still be useful whichever municipality you apply to.' % (SL_VURD, VEI_EN),
+ ],
+ 'valg': [
+  'If you believe you have a strong connection to Lørenskog, you can apply to us and explain the connection in the application. Attach documentation, for example an employment contract. You apply digitally at Husbanken and choose Lørenskog municipality: [Søk startlån (Husbanken)](%s).' % HB_SL,
+  'Exceptions to the residence requirement can also be made when there is an urgent need for a safe and stable living situation. We assess this when we process the application.',
+  'If you move to Lørenskog, you can apply for a start-up loan when you have lived here for one year.',
+  SL_UFOR, SL_LANG,
+  'You do not apply for a grant separately. If you have a permanently low income, we assess in the same application whether a grant can make it possible for you to repay a loan for a modest and suitable home in today\'s market.',
  ]},
 'sl-forklare': {
  'tekst': [

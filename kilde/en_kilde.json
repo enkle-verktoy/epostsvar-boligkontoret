@@ -9,8 +9,8 @@
 "hj-akutt": "93110fb45a1a69465f2dc37770ff05cf",
 "hj-miste": "a6f4cf8fdba3302f820bc441f817cb36",
 "hj-finne": "0550c03e291bee95c4f446662bedafa8",
-"sl-generelt": "ff4936c0ead98941c9ecdefcb47fb216",
-"sl-forklare": "9596cb90879cd5eb5e2bdf23e1063d22",
+"sl-generelt": "ee3250b37916ab8d8345fefa7aa0a2cc",
+"sl-forklare": "c95dc050eee03fd654d0e3737043a9d9",
 "sl-bytte": "309518e8421c30aa816bb9b6ad0bd51d",
 "sl-tilpasning": "a26c9084ec34e11fceb8fcb887304032",
 "sl-status": "8099a6afeaf6e1df2531830b608ce4de",
@@ -37,5 +37,6 @@
 "an-feil-sted": "07c3938fa56e2494bf282ddd7edf20af",
 "an-politi": "abb099798d4fec2aed15162b315e3a7b",
 "an-fullmakt": "e6fd2ff72ca0705d885d9c1c4e035c26",
-"hj-eldre": "d994f832ddbf5fceaf105ec655decc58"
+"hj-eldre": "d994f832ddbf5fceaf105ec655decc58",
+"sl-utenfor": "e596394fce2eb3226e6f27da27bed39e"
 }

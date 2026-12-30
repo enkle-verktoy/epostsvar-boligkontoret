@@ -69,7 +69,7 @@ VAKT = 'Bygg- og eiendomsvakt på telefon 91 30 11 89'
 
 
 SL_VILKAR = [
-  ('Bor ikke i Lørenskog', 'Lørenskog kommune har som hovedregel krav om at du er bosatt i Lørenskog og har bodd her i minst ett år. Det kan gjøres unntak når du har særlig tilknytning til Lørenskog, for eksempel fast arbeid her. Vi anbefaler at du søker startlån i kommunen der du bor. Det du kan lese på våre sider om hva vi vurderer og om budsjett, kan likevel være nyttig uansett hvilken kommune du søker i.'),
+  ('Bor ikke i Lørenskog', 'Lørenskog kommune har som hovedregel krav om at du er bosatt i Lørenskog og har bodd her i minst ett år. Det kan gjøres unntak når du har sterk tilknytning til Lørenskog, for eksempel fast arbeid her. Vi anbefaler at du søker startlån i kommunen der du bor. Det du kan lese på våre sider om hva vi vurderer og om budsjett, kan likevel være nyttig uansett hvilken kommune du søker i.'),
   ('Har bodd i Lørenskog under ett år', 'Lørenskog kommune har som hovedregel krav om at du har bodd i kommunen i minst ett år. Det kan gjøres unntak når du har sterk tilknytning til kommunen, for eksempel fordi du har bodd her tidligere, har nettverk her som du er avhengig av, eller har fast arbeid i kommunen. Det kan også gjøres unntak når det haster å få en trygg og stabil bosituasjon. Ønsket om å bo i Lørenskog er ikke i seg selv grunnlag for unntak. Det vurderes når søknaden behandles.'),
   ('Vil kjøpe bolig utenfor Lørenskog', 'Som hovedregel gir Lørenskog kommune startlån til kjøp av bolig i Lørenskog. Vurderer du å kjøpe bolig i en annen kommune, anbefaler vi at du leser om startlån på den kommunens nettside eller tar kontakt med kommunen. Mange kommuner har krav om at du har bodd der en viss tid før du kan få startlån eller tilskudd, så det er lurt å sjekke hvilke krav som gjelder.'),
   ('Ser ikke ut til å ha fast og varig inntekt', 'Ut fra det du skriver, kan det se ut som du ikke har fast og varig inntekt i dag. Det er et vilkår at du kan betjene lånet over tid. Du kan likevel søke, og da vurderer vi hele situasjonen din.'),
@@ -244,6 +244,22 @@ M = [
  ],
  'pass': 'Ikke vurder økonomien eller utfallet på e-post, og ikke skriv «må ha fast jobb» eller at noen «må» søke i en annen kommune. Er det tydelig at et vilkår ikke er oppfylt, bruk underpunktene («kan se ut som»). Kravet er at inntekten er fast og varig (også trygd kan være det). Lenk til kommunens side og Husbanken i stedet for å forklare regelverket. Mer om vilkårene: BOL 2.5.1.',
  'kilde': 'Kommunens nettside «Startlån»; BOL 2.5.1; retningslinjer for startlån punkt 1.1, 2.3 og 2.4; BOL 3.1.1.'},
+
+{'id': 'sl-utenfor', 'g': 'sl', 'tittel': 'Bor i en annen kommune, vil kjøpe i Lørenskog', 'sok': 'bor i annen kommune bor utenfor flytte til lørenskog kjøpe i lørenskog botid folkeregistrert registrert tilknytning nabokommune oslo rælingen lillestrøm nittedal enebakk moss',
+ 'tekst': [
+  'Lørenskog kommune gir som hovedregel startlån til deg som er bosatt i Lørenskog og har bodd her i minst ett år. Det kan gjøres unntak når du har sterk tilknytning til kommunen, for eksempel fordi du har bodd her tidligere, har nettverk her som du er avhengig av, eller har fast arbeid her. Om det skal gjøres unntak, vurderer vi når vi behandler søknaden.',
+  'Vi anbefaler at du tar kontakt med kommunen der du bor, og spør hva som gjelder der. Mange kommuner gir bare startlån til bolig i egen kommune.',
+  'Det du kan lese på våre sider om [hva vi vurderer når du søker startlån](%s) og [om budsjett og buffer](%s), kan likevel være nyttig uansett hvilken kommune du søker i.' % (L['sl_vurdering'], L['budsjett_buffer']),
+ ],
+ 'valg': [
+  ('Har tilknytning til Lørenskog', 'Mener du at du har sterk tilknytning til Lørenskog, kan du søke hos oss og forklare tilknytningen i søknaden. Legg ved dokumentasjon, for eksempel arbeidsavtale. Du søker digitalt hos Husbanken og velger Lørenskog kommune: [Søk startlån (Husbanken)](%s).' % L['hb_sl']),
+  ('Haster å få en trygg bosituasjon', 'Det kan også gjøres unntak fra kravet om botid når det haster å få en trygg og stabil bosituasjon. Det vurderer vi når vi behandler søknaden.'),
+  ('Flytter til Lørenskog først', 'Flytter du til Lørenskog, kan du søke startlån når du har bodd her i ett år.'),
+ ] + [v for v in SL_VILKAR if v[0] in ('Mottar uføretrygd', 'Lengre nedbetalingstid')] + [
+  ('Tilskudd', 'Du søker ikke om tilskudd for seg. Har du varig lav inntekt, vurderer vi i den samme søknaden om tilskudd kan gjøre det mulig for deg å betjene lån til en nøktern og egnet bolig i dagens marked.'),
+ ],
+ 'pass': 'Bruk denne modulen i stedet for «Kan jeg få startlån?» når avsender bor utenfor Lørenskog. Ikke si noe på forhånd om hvorvidt unntak fra botidskravet vil bli gitt. Det vurderes i søknaden. Ikke skriv at noen «må» søke i en annen kommune.',
+ 'kilde': 'Retningslinjer for startlån punkt 2.2 og 2.3; kommunens nettside «Hva vurderer vi når du søker startlån?».'},
 
 {'id': 'sl-forklare', 'g': 'sl', 'tittel': 'Vil forklare situasjonen før de søker', 'sok': 'forklare situasjon forhåndsvurdering før søknad vurdere meg aktuell sjanse veien videre veiviser hva vurderer dere vilkår krav kriterier ufør uføretrygd møte samtale tolk dokumentasjon bilde pdf nedbetalingstid løpetid 50 år etableringstilskudd',
  'tekst': [
